@@ -1,0 +1,1150 @@
+{
+  "id": "game-event-tracker",
+  "film": 5,
+  "title": "Automated Game Event Tracker",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "totalFrames": 900,
+  "scenes": [
+    {
+      "start": 0,
+      "end": 28,
+      "headline": "EVENT DROP.",
+      "label": "GAME EVENTS",
+      "layout": "punch",
+      "theme": "dark",
+      "board": "Oversized headline lands with a compact overshoot; concentric rings and graphic marks support the type.",
+      "bridge": "push: 23–34"
+    },
+    {
+      "start": 28,
+      "end": 56,
+      "headline": "CATCH THE DATES.",
+      "label": "DATE EXTRACTION",
+      "layout": "roll",
+      "theme": "red",
+      "board": "Oversized word-stagger type rises through per-word masks, with a thematic icon and graphic rule.",
+      "bridge": "push: 51–62"
+    },
+    {
+      "start": 56,
+      "end": 113,
+      "headline": "CHECK THE EVENTS PAGE.",
+      "label": "PAGE CHECK",
+      "layout": "product",
+      "theme": "dark",
+      "board": "Large events-page illustration is scanned, with a daily-page-check pill. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+      "bridge": "expand: 108–119"
+    },
+    {
+      "start": 113,
+      "end": 169,
+      "headline": "EVERY DAY.",
+      "label": "DAILY CHECK",
+      "layout": "echo",
+      "theme": "light",
+      "board": "Repeated headline rows fill the frame; the central phrase lands inside a high-contrast rounded band.",
+      "bridge": "rise: 164–175"
+    },
+    {
+      "start": 169,
+      "end": 225,
+      "headline": "AI READS THE DATES.",
+      "label": "AI EXTRACTION",
+      "layout": "product",
+      "theme": "dark",
+      "board": "Scanned events page feeds separate AI-extracted start-date and end-date cards. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+      "bridge": "expand: 220–231"
+    },
+    {
+      "start": 225,
+      "end": 281,
+      "headline": "START.",
+      "label": "START DATE",
+      "layout": "punch",
+      "theme": "red",
+      "board": "Oversized headline lands with a compact overshoot; concentric rings and graphic marks support the type.",
+      "bridge": "push: 276–287"
+    },
+    {
+      "start": 281,
+      "end": 338,
+      "headline": "END.",
+      "label": "END DATE",
+      "layout": "roll",
+      "theme": "dark",
+      "board": "Oversized word-stagger type rises through per-word masks, with a thematic icon and graphic rule.",
+      "bridge": "push: 333–344"
+    },
+    {
+      "start": 338,
+      "end": 394,
+      "headline": "CREATE CALENDAR ENTRIES.",
+      "label": "GOOGLE CALENDAR",
+      "layout": "product",
+      "theme": "dark",
+      "board": "Event-date card feeds a Google Calendar mosaic. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+      "bridge": "expand: 389–400"
+    },
+    {
+      "start": 394,
+      "end": 450,
+      "headline": "COLOR BY EVENT TYPE.",
+      "label": "EVENT TYPES",
+      "layout": "product",
+      "theme": "light",
+      "board": "Three event-type cards use crimson, near-black and pale tones with explicit type labels. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+      "bridge": "rise: 445–456"
+    },
+    {
+      "start": 450,
+      "end": 506,
+      "headline": "SET THE REMINDERS.",
+      "label": "EVENT REMINDERS",
+      "layout": "product",
+      "theme": "dark",
+      "board": "Calendar event contains start and end fields beside a separate reminder popup. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+      "bridge": "expand: 501–512"
+    },
+    {
+      "start": 506,
+      "end": 563,
+      "headline": "DATES. ON YOUR CALENDAR.",
+      "label": "EVENTS ORGANIZED",
+      "layout": "product",
+      "theme": "dark",
+      "board": "Large calendar mosaic displays event entries, distinct types and reminder badges. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+      "bridge": "push: 558–569"
+    },
+    {
+      "start": 563,
+      "end": 675,
+      "headline": "CHECK AGAIN TOMORROW.",
+      "label": "DAILY WORKFLOW",
+      "layout": "echo",
+      "theme": "red",
+      "board": "Repeated headline rows fill the frame; the central phrase lands inside a high-contrast rounded band.",
+      "bridge": "push: 670–681"
+    },
+    {
+      "start": 675,
+      "end": 788,
+      "headline": "THE SCHEDULE KEEPS MOVING.",
+      "label": "PAGE → DATES → CALENDAR",
+      "layout": "product",
+      "theme": "dark",
+      "board": "Events page, AI start/end extraction and calendar result share a connected composition. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+      "bridge": "expand: 783–794"
+    },
+    {
+      "start": 788,
+      "end": 900,
+      "headline": "AUTOMATE THE NEXT DROP.",
+      "label": "AUTOMATION ERA",
+      "layout": "outro",
+      "theme": "dark",
+      "board": "Official faceted A symbol, masked Automation ERA wordmark, CTA and URL resolve over nested contour frames.",
+      "bridge": "End of film"
+    }
+  ],
+  "events": [
+    {
+      "id": "b1-enter",
+      "scene": 0,
+      "frame": 8,
+      "subject": "EVENT DROP."
+    },
+    {
+      "id": "b1-bridge",
+      "scene": 1,
+      "frame": 28,
+      "subject": "push into beat 2"
+    },
+    {
+      "id": "b2-enter",
+      "scene": 1,
+      "frame": 32,
+      "subject": "CATCH THE DATES."
+    },
+    {
+      "id": "b2-bridge",
+      "scene": 2,
+      "frame": 56,
+      "subject": "push into beat 3"
+    },
+    {
+      "id": "b3-enter",
+      "scene": 2,
+      "frame": 60,
+      "subject": "CHECK THE EVENTS PAGE."
+    },
+    {
+      "id": "b3-element-0",
+      "scene": 2,
+      "frame": 67,
+      "subject": "PAGE CHECK / product element 1"
+    },
+    {
+      "id": "b3-element-1",
+      "scene": 2,
+      "frame": 74,
+      "subject": "PAGE CHECK / product element 2"
+    },
+    {
+      "id": "b3-element-2",
+      "scene": 2,
+      "frame": 82,
+      "subject": "PAGE CHECK / product element 3"
+    },
+    {
+      "id": "b3-bridge",
+      "scene": 3,
+      "frame": 113,
+      "subject": "expand into beat 4"
+    },
+    {
+      "id": "b4-enter",
+      "scene": 3,
+      "frame": 123,
+      "subject": "EVERY DAY."
+    },
+    {
+      "id": "b4-bridge",
+      "scene": 4,
+      "frame": 169,
+      "subject": "rise into beat 5"
+    },
+    {
+      "id": "b5-enter",
+      "scene": 4,
+      "frame": 173,
+      "subject": "AI READS THE DATES."
+    },
+    {
+      "id": "b5-element-1",
+      "scene": 4,
+      "frame": 185,
+      "subject": "AI EXTRACTION / product element 2"
+    },
+    {
+      "id": "b5-element-2",
+      "scene": 4,
+      "frame": 189,
+      "subject": "AI EXTRACTION / product element 3"
+    },
+    {
+      "id": "b5-bridge",
+      "scene": 5,
+      "frame": 225,
+      "subject": "expand into beat 6"
+    },
+    {
+      "id": "b6-enter",
+      "scene": 5,
+      "frame": 233,
+      "subject": "START."
+    },
+    {
+      "id": "b6-bridge",
+      "scene": 6,
+      "frame": 281,
+      "subject": "push into beat 7"
+    },
+    {
+      "id": "b7-enter",
+      "scene": 6,
+      "frame": 285,
+      "subject": "END."
+    },
+    {
+      "id": "b7-bridge",
+      "scene": 7,
+      "frame": 338,
+      "subject": "push into beat 8"
+    },
+    {
+      "id": "b8-enter",
+      "scene": 7,
+      "frame": 342,
+      "subject": "CREATE CALENDAR ENTRIES."
+    },
+    {
+      "id": "b8-element-0",
+      "scene": 7,
+      "frame": 349,
+      "subject": "GOOGLE CALENDAR / product element 1"
+    },
+    {
+      "id": "b8-element-2",
+      "scene": 7,
+      "frame": 360,
+      "subject": "GOOGLE CALENDAR / product element 3"
+    },
+    {
+      "id": "b8-bridge",
+      "scene": 8,
+      "frame": 394,
+      "subject": "expand into beat 9"
+    },
+    {
+      "id": "b9-enter",
+      "scene": 8,
+      "frame": 398,
+      "subject": "COLOR BY EVENT TYPE."
+    },
+    {
+      "id": "b9-element-0",
+      "scene": 8,
+      "frame": 405,
+      "subject": "EVENT TYPES / product element 1"
+    },
+    {
+      "id": "b9-element-1",
+      "scene": 8,
+      "frame": 409,
+      "subject": "EVENT TYPES / product element 2"
+    },
+    {
+      "id": "b9-bridge",
+      "scene": 9,
+      "frame": 450,
+      "subject": "rise into beat 10"
+    },
+    {
+      "id": "b10-enter",
+      "scene": 9,
+      "frame": 454,
+      "subject": "SET THE REMINDERS."
+    },
+    {
+      "id": "b10-element-1",
+      "scene": 9,
+      "frame": 468,
+      "subject": "EVENT REMINDERS / product element 2"
+    },
+    {
+      "id": "b10-bridge",
+      "scene": 10,
+      "frame": 506,
+      "subject": "expand into beat 11"
+    },
+    {
+      "id": "b11-enter",
+      "scene": 10,
+      "frame": 510,
+      "subject": "DATES. ON YOUR CALENDAR."
+    },
+    {
+      "id": "b11-element-0",
+      "scene": 10,
+      "frame": 517,
+      "subject": "EVENTS ORGANIZED / product element 1"
+    },
+    {
+      "id": "b11-element-3",
+      "scene": 10,
+      "frame": 530,
+      "subject": "EVENTS ORGANIZED / product element 4"
+    },
+    {
+      "id": "b11-bridge",
+      "scene": 11,
+      "frame": 563,
+      "subject": "push into beat 12"
+    },
+    {
+      "id": "b12-enter",
+      "scene": 11,
+      "frame": 573,
+      "subject": "CHECK AGAIN TOMORROW."
+    },
+    {
+      "id": "b12-bridge",
+      "scene": 12,
+      "frame": 675,
+      "subject": "push into beat 13"
+    },
+    {
+      "id": "b13-enter",
+      "scene": 12,
+      "frame": 679,
+      "subject": "THE SCHEDULE KEEPS MOVING."
+    },
+    {
+      "id": "b13-element-1",
+      "scene": 12,
+      "frame": 691,
+      "subject": "PAGE → DATES → CALENDAR / product element 2"
+    },
+    {
+      "id": "b13-element-2",
+      "scene": 12,
+      "frame": 696,
+      "subject": "PAGE → DATES → CALENDAR / product element 3"
+    },
+    {
+      "id": "b13-bridge",
+      "scene": 13,
+      "frame": 788,
+      "subject": "expand into beat 14"
+    },
+    {
+      "id": "b14-enter",
+      "scene": 13,
+      "frame": 788,
+      "subject": "Nested contour reveal"
+    },
+    {
+      "id": "b14-logo",
+      "scene": 13,
+      "frame": 800,
+      "subject": "Faceted A"
+    },
+    {
+      "id": "b14-wordmark",
+      "scene": 13,
+      "frame": 813,
+      "subject": "Automation ERA"
+    },
+    {
+      "id": "b14-cta",
+      "scene": 13,
+      "frame": 830,
+      "subject": "CTA, URL and underline"
+    }
+  ],
+  "audio": {
+    "bpm": 128,
+    "seed": 494,
+    "profile": 4
+  },
+  "cues": [
+    {
+      "eventId": "b1-enter",
+      "scene": 0,
+      "subject": "EVENT DROP.",
+      "frame": 8,
+      "cue": "impact",
+      "gain": 0.42,
+      "pan": 0,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.31,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 0
+    },
+    {
+      "eventId": "b1-bridge",
+      "scene": 1,
+      "frame": 28,
+      "leadFrames": 5,
+      "cue": "swipe_down",
+      "direction": "left",
+      "durationSeconds": 0.3333333333333333,
+      "gain": 0.1,
+      "pan": -0.31,
+      "subject": "push into beat 2",
+      "pulseFrames": [
+        0
+      ],
+      "variant": 2
+    },
+    {
+      "eventId": "b2-enter",
+      "scene": 1,
+      "subject": "CATCH THE DATES.",
+      "frame": 32,
+      "cue": "type_cluster",
+      "pulseFrames": [
+        0,
+        3,
+        6
+      ],
+      "gain": 0.27,
+      "pan": -0.08,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.055,
+      "variant": 3
+    },
+    {
+      "eventId": "b2-bridge",
+      "scene": 2,
+      "frame": 56,
+      "leadFrames": 5,
+      "cue": "swipe_down",
+      "direction": "left",
+      "durationSeconds": 0.3333333333333333,
+      "gain": 0.1,
+      "pan": -0.31,
+      "subject": "push into beat 3",
+      "pulseFrames": [
+        0
+      ],
+      "variant": 1
+    },
+    {
+      "eventId": "b3-enter",
+      "scene": 2,
+      "subject": "CHECK THE EVENTS PAGE.",
+      "frame": 60,
+      "cue": "type_cluster",
+      "pulseFrames": [
+        0,
+        3,
+        6,
+        9
+      ],
+      "gain": 0.135,
+      "pan": -0.08,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.055,
+      "variant": 1
+    },
+    {
+      "eventId": "b3-element-0",
+      "scene": 2,
+      "frame": 67,
+      "subject": "PAGE CHECK / product element 1",
+      "cue": "bass_tap",
+      "gain": 0.23,
+      "pan": -0.25,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.21,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 1
+    },
+    {
+      "eventId": "b3-element-1",
+      "scene": 2,
+      "frame": 74,
+      "subject": "PAGE CHECK / product element 2",
+      "cue": "swipe_down",
+      "gain": 0.21,
+      "pan": 0.22,
+      "leadFrames": 6,
+      "durationSeconds": 0.36,
+      "direction": "down",
+      "pulseFrames": [
+        0
+      ],
+      "variant": 2
+    },
+    {
+      "eventId": "b3-element-2",
+      "scene": 2,
+      "frame": 82,
+      "subject": "PAGE CHECK / product element 3",
+      "cue": "tick",
+      "gain": 0.23,
+      "pan": 0.02,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.06,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 0
+    },
+    {
+      "eventId": "b3-bridge",
+      "scene": 3,
+      "frame": 113,
+      "leadFrames": 5,
+      "cue": "riser",
+      "direction": "out",
+      "durationSeconds": 0.3333333333333333,
+      "gain": 0.17,
+      "pan": 0,
+      "subject": "expand into beat 4",
+      "pulseFrames": [
+        0
+      ],
+      "variant": 1
+    },
+    {
+      "eventId": "b4-enter",
+      "scene": 3,
+      "subject": "EVERY DAY.",
+      "frame": 123,
+      "cue": "bass_tap",
+      "gain": 0.33,
+      "pan": 0,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.21,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 2
+    },
+    {
+      "eventId": "b4-bridge",
+      "scene": 4,
+      "frame": 169,
+      "leadFrames": 5,
+      "cue": "swipe_up",
+      "direction": "up",
+      "durationSeconds": 0.3333333333333333,
+      "gain": 0.14,
+      "pan": 0,
+      "subject": "rise into beat 5",
+      "pulseFrames": [
+        0
+      ],
+      "variant": 2
+    },
+    {
+      "eventId": "b5-enter",
+      "scene": 4,
+      "subject": "AI READS THE DATES.",
+      "frame": 173,
+      "cue": "type_cluster",
+      "pulseFrames": [
+        0,
+        3,
+        6,
+        9
+      ],
+      "gain": 0.135,
+      "pan": -0.08,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.055,
+      "variant": 1
+    },
+    {
+      "eventId": "b5-element-1",
+      "scene": 4,
+      "frame": 185,
+      "subject": "AI EXTRACTION / product element 2",
+      "cue": "pop",
+      "gain": 0.24,
+      "pan": 0.22,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.18,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 2
+    },
+    {
+      "eventId": "b5-element-2",
+      "scene": 4,
+      "frame": 189,
+      "subject": "AI EXTRACTION / product element 3",
+      "cue": "tick",
+      "gain": 0.23,
+      "pan": 0.02,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.06,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 3
+    },
+    {
+      "eventId": "b5-bridge",
+      "scene": 5,
+      "frame": 225,
+      "leadFrames": 5,
+      "cue": "riser",
+      "direction": "out",
+      "durationSeconds": 0.3333333333333333,
+      "gain": 0.17,
+      "pan": 0,
+      "subject": "expand into beat 6",
+      "pulseFrames": [
+        0
+      ],
+      "variant": 0
+    },
+    {
+      "eventId": "b6-enter",
+      "scene": 5,
+      "subject": "START.",
+      "frame": 233,
+      "cue": "impact",
+      "gain": 0.42,
+      "pan": 0,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.31,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 3
+    },
+    {
+      "eventId": "b6-bridge",
+      "scene": 6,
+      "frame": 281,
+      "leadFrames": 5,
+      "cue": "swipe_down",
+      "direction": "left",
+      "durationSeconds": 0.3333333333333333,
+      "gain": 0.1,
+      "pan": -0.31,
+      "subject": "push into beat 7",
+      "pulseFrames": [
+        0
+      ],
+      "variant": 3
+    },
+    {
+      "eventId": "b7-enter",
+      "scene": 6,
+      "subject": "END.",
+      "frame": 285,
+      "cue": "type_cluster",
+      "pulseFrames": [
+        0
+      ],
+      "gain": 0.27,
+      "pan": -0.08,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.055,
+      "variant": 1
+    },
+    {
+      "eventId": "b7-bridge",
+      "scene": 7,
+      "frame": 338,
+      "leadFrames": 5,
+      "cue": "swipe_down",
+      "direction": "left",
+      "durationSeconds": 0.3333333333333333,
+      "gain": 0.1,
+      "pan": -0.31,
+      "subject": "push into beat 8",
+      "pulseFrames": [
+        0
+      ],
+      "variant": 0
+    },
+    {
+      "eventId": "b8-enter",
+      "scene": 7,
+      "subject": "CREATE CALENDAR ENTRIES.",
+      "frame": 342,
+      "cue": "type_cluster",
+      "pulseFrames": [
+        0,
+        3,
+        6
+      ],
+      "gain": 0.135,
+      "pan": -0.08,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.055,
+      "variant": 0
+    },
+    {
+      "eventId": "b8-element-0",
+      "scene": 7,
+      "frame": 349,
+      "subject": "GOOGLE CALENDAR / product element 1",
+      "cue": "pop",
+      "gain": 0.24,
+      "pan": -0.25,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.18,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 0
+    },
+    {
+      "eventId": "b8-element-2",
+      "scene": 7,
+      "frame": 360,
+      "subject": "GOOGLE CALENDAR / product element 3",
+      "cue": "snap",
+      "gain": 0.25,
+      "pan": 0.02,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.13,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 1
+    },
+    {
+      "eventId": "b8-bridge",
+      "scene": 8,
+      "frame": 394,
+      "leadFrames": 5,
+      "cue": "riser",
+      "direction": "out",
+      "durationSeconds": 0.3333333333333333,
+      "gain": 0.17,
+      "pan": 0,
+      "subject": "expand into beat 9",
+      "pulseFrames": [
+        0
+      ],
+      "variant": 2
+    },
+    {
+      "eventId": "b9-enter",
+      "scene": 8,
+      "subject": "COLOR BY EVENT TYPE.",
+      "frame": 398,
+      "cue": "type_cluster",
+      "pulseFrames": [
+        0,
+        3,
+        6,
+        9
+      ],
+      "gain": 0.135,
+      "pan": -0.08,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.055,
+      "variant": 3
+    },
+    {
+      "eventId": "b9-element-0",
+      "scene": 8,
+      "frame": 405,
+      "subject": "EVENT TYPES / product element 1",
+      "cue": "pop",
+      "gain": 0.24,
+      "pan": -0.25,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.18,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 3
+    },
+    {
+      "eventId": "b9-element-1",
+      "scene": 8,
+      "frame": 409,
+      "subject": "EVENT TYPES / product element 2",
+      "cue": "pop_double",
+      "gain": 0.2,
+      "pan": 0.22,
+      "pulseFrames": [
+        0,
+        4
+      ],
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.18,
+      "variant": 0
+    },
+    {
+      "eventId": "b9-bridge",
+      "scene": 9,
+      "frame": 450,
+      "leadFrames": 5,
+      "cue": "swipe_up",
+      "direction": "up",
+      "durationSeconds": 0.3333333333333333,
+      "gain": 0.14,
+      "pan": 0,
+      "subject": "rise into beat 10",
+      "pulseFrames": [
+        0
+      ],
+      "variant": 2
+    },
+    {
+      "eventId": "b10-enter",
+      "scene": 9,
+      "subject": "SET THE REMINDERS.",
+      "frame": 454,
+      "cue": "type_cluster",
+      "pulseFrames": [
+        0,
+        3,
+        6
+      ],
+      "gain": 0.135,
+      "pan": -0.08,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.055,
+      "variant": 2
+    },
+    {
+      "eventId": "b10-element-1",
+      "scene": 9,
+      "frame": 468,
+      "subject": "EVENT REMINDERS / product element 2",
+      "cue": "shimmer",
+      "gain": 0.23,
+      "pan": 0.22,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.74,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 2
+    },
+    {
+      "eventId": "b10-bridge",
+      "scene": 10,
+      "frame": 506,
+      "leadFrames": 5,
+      "cue": "riser",
+      "direction": "out",
+      "durationSeconds": 0.3333333333333333,
+      "gain": 0.17,
+      "pan": 0,
+      "subject": "expand into beat 11",
+      "pulseFrames": [
+        0
+      ],
+      "variant": 2
+    },
+    {
+      "eventId": "b11-enter",
+      "scene": 10,
+      "subject": "DATES. ON YOUR CALENDAR.",
+      "frame": 510,
+      "cue": "type_cluster",
+      "pulseFrames": [
+        0,
+        3,
+        6,
+        9
+      ],
+      "gain": 0.135,
+      "pan": -0.08,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.055,
+      "variant": 1
+    },
+    {
+      "eventId": "b11-element-0",
+      "scene": 10,
+      "frame": 517,
+      "subject": "EVENTS ORGANIZED / product element 1",
+      "cue": "pop",
+      "gain": 0.24,
+      "pan": -0.25,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.18,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 0
+    },
+    {
+      "eventId": "b11-element-3",
+      "scene": 10,
+      "frame": 530,
+      "subject": "EVENTS ORGANIZED / product element 4",
+      "cue": "tick",
+      "gain": 0.23,
+      "pan": -0.15,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.06,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 1
+    },
+    {
+      "eventId": "b11-bridge",
+      "scene": 11,
+      "frame": 563,
+      "leadFrames": 5,
+      "cue": "swipe_down",
+      "direction": "left",
+      "durationSeconds": 0.3333333333333333,
+      "gain": 0.1,
+      "pan": -0.31,
+      "subject": "push into beat 12",
+      "pulseFrames": [
+        0
+      ],
+      "variant": 1
+    },
+    {
+      "eventId": "b12-enter",
+      "scene": 11,
+      "subject": "CHECK AGAIN TOMORROW.",
+      "frame": 573,
+      "cue": "snap",
+      "gain": 0.33,
+      "pan": 0,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.13,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 3
+    },
+    {
+      "eventId": "b12-bridge",
+      "scene": 12,
+      "frame": 675,
+      "leadFrames": 5,
+      "cue": "swipe_down",
+      "direction": "left",
+      "durationSeconds": 0.3333333333333333,
+      "gain": 0.1,
+      "pan": -0.31,
+      "subject": "push into beat 13",
+      "pulseFrames": [
+        0
+      ],
+      "variant": 2
+    },
+    {
+      "eventId": "b13-enter",
+      "scene": 12,
+      "subject": "THE SCHEDULE KEEPS MOVING.",
+      "frame": 679,
+      "cue": "type_cluster",
+      "pulseFrames": [
+        0,
+        3,
+        6,
+        9
+      ],
+      "gain": 0.135,
+      "pan": -0.08,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.055,
+      "variant": 0
+    },
+    {
+      "eventId": "b13-element-1",
+      "scene": 12,
+      "frame": 691,
+      "subject": "PAGE → DATES → CALENDAR / product element 2",
+      "cue": "tick",
+      "gain": 0.23,
+      "pan": 0.22,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.06,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 1
+    },
+    {
+      "eventId": "b13-element-2",
+      "scene": 12,
+      "frame": 696,
+      "subject": "PAGE → DATES → CALENDAR / product element 3",
+      "cue": "snap",
+      "gain": 0.25,
+      "pan": 0.02,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.13,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 3
+    },
+    {
+      "eventId": "b13-bridge",
+      "scene": 13,
+      "frame": 788,
+      "leadFrames": 5,
+      "cue": "riser",
+      "direction": "out",
+      "durationSeconds": 0.3333333333333333,
+      "gain": 0.25,
+      "pan": 0,
+      "subject": "expand into beat 14",
+      "pulseFrames": [
+        0
+      ],
+      "variant": 3
+    },
+    {
+      "eventId": "b14-enter",
+      "scene": 13,
+      "subject": "Nested contour reveal",
+      "frame": 788,
+      "cue": "bass_tap",
+      "gain": 0.17,
+      "pan": 0,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.21,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 1
+    },
+    {
+      "eventId": "b14-logo",
+      "scene": 13,
+      "frame": 800,
+      "cue": "impact",
+      "gain": 0.35,
+      "subject": "Faceted A",
+      "pan": 0,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.31,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 3
+    },
+    {
+      "eventId": "b14-wordmark",
+      "scene": 13,
+      "frame": 813,
+      "cue": "snap",
+      "gain": 0.18,
+      "subject": "Automation ERA",
+      "pan": 0,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.13,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 0
+    },
+    {
+      "eventId": "b14-cta",
+      "scene": 13,
+      "frame": 830,
+      "cue": "shimmer",
+      "gain": 0.33,
+      "subject": "CTA, URL and underline",
+      "pan": 0,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.74,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 0
+    }
+  ]
+}

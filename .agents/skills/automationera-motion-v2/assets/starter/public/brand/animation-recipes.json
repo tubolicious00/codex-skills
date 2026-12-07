@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "styleVersion": "2.0.0",
+  "note": "Authored deterministic starting recipes. Scale durations to FPS; preserve locked user timings. Readable settled frames follow every energetic entrance.",
+  "popup": {
+    "scale": [
+      0.78,
+      1.04,
+      1
+    ],
+    "translateY": [
+      80,
+      -4,
+      0
+    ],
+    "keyframesAt30fps": [
+      0,
+      8,
+      15
+    ],
+    "staggerFrames": [
+      2,
+      4
+    ],
+    "opacityRampFrames": 3
+  },
+  "wordRoll": {
+    "translateY": [
+      110,
+      0
+    ],
+    "rotateDegrees": [
+      6,
+      0
+    ],
+    "durationFrames": 9,
+    "staggerFrames": 3,
+    "mask": "per-word clipping rectangle"
+  },
+  "keywordPunch": {
+    "scale": [
+      0.72,
+      1.035,
+      1
+    ],
+    "durationFrames": 12,
+    "text": "1-3 words; fit the safe area except intentional decorative crops"
+  },
+  "typeEcho": {
+    "copies": 5,
+    "activeCopy": 2,
+    "spacingEm": 1,
+    "travelFrames": 10,
+    "inactiveOpacity": 0.16
+  },
+  "cardCascade": {
+    "staggerFrames": 3,
+    "depthScales": [
+      0.86,
+      0.93,
+      1
+    ],
+    "tiltDegrees": [
+      -7,
+      2,
+      6
+    ],
+    "settleFrames": 16
+  },
+  "panelExpansion": {
+    "durationFrames": 12,
+    "carrier": "visible rounded panel or selected UI control",
+    "reveal": "incoming scene exists behind expanding carrier"
+  },
+  "whipReframe": {
+    "durationFrames": 10,
+    "blurPeakPx": 7,
+    "blurOnReadingFrames": 0,
+    "rotationMaximumDegrees": 4
+  }
+}

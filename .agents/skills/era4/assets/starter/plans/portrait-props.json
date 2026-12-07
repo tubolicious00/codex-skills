@@ -1,0 +1,278 @@
+{
+  "plan": {
+    "id": "appointment-reminder-portrait",
+    "title": "Appointment reminder",
+    "film": 5,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "totalFrames": 450,
+    "audioPath": "audio/appointment-reminder-portrait/master.wav",
+    "audio": {
+      "bpm": 128,
+      "seed": 27
+    },
+    "scenes": [
+      {
+        "start": 0,
+        "end": 27,
+        "headline": "BOOKED.",
+        "label": "APPOINTMENT REMINDERS",
+        "layout": "punch",
+        "theme": "dark",
+        "board": "A sharp appointment-booking headline lands.",
+        "bridge": "push: 22–33"
+      },
+      {
+        "start": 27,
+        "end": 54,
+        "headline": "NOW WHAT?",
+        "label": "THE FOLLOW-THROUGH",
+        "layout": "roll",
+        "theme": "red",
+        "board": "A two-word masked roll introduces the follow-through.",
+        "bridge": "expand: 49–60"
+      },
+      {
+        "start": 54,
+        "end": 110,
+        "headline": "START WITH A BOOKING.",
+        "label": "ILLUSTRATED WORKFLOW",
+        "layout": "product",
+        "theme": "dark",
+        "board": "Stack three close-up booking cards in a portrait layout.",
+        "bridge": "rise: 105–116",
+        "cards": [
+          "Thursday, 10:30 AM",
+          "Booking confirmed",
+          "Reminder queued"
+        ]
+      },
+      {
+        "start": 110,
+        "end": 166,
+        "headline": "SEND A REMINDER.",
+        "label": "BEFORE THE APPOINTMENT",
+        "layout": "product",
+        "theme": "dark",
+        "board": "A stacked sequence maps a scheduled SMS action to a reminder.",
+        "bridge": "push: 161–172",
+        "cards": [
+          "Scheduled reminder",
+          "SMS · Thursday at 10:30 AM"
+        ]
+      },
+      {
+        "start": 166,
+        "end": 223,
+        "headline": "MAKE IT EASY.",
+        "label": "GIVE THEM A CHOICE",
+        "layout": "echo",
+        "theme": "light",
+        "board": "A readable middle bar punctuates five repeated lines.",
+        "bridge": "expand: 218–229"
+      },
+      {
+        "start": 223,
+        "end": 279,
+        "headline": "TWO CLEAR OPTIONS.",
+        "label": "ILLUSTRATED MESSAGE",
+        "layout": "product",
+        "theme": "dark",
+        "board": "Stack the message and its two available actions.",
+        "bridge": "rise: 274–285",
+        "cards": [
+          "See you Thursday",
+          "Confirm appointment",
+          "Choose a new time"
+        ]
+      },
+      {
+        "start": 279,
+        "end": 334,
+        "headline": "KEEP IT MOVING.",
+        "label": "BOOKING FOLLOW-THROUGH",
+        "layout": "roll",
+        "theme": "red",
+        "board": "A final word roll leads into the brand reveal.",
+        "bridge": "push: 329–340"
+      },
+      {
+        "start": 334,
+        "end": 450,
+        "headline": "BUILD YOUR NEXT MOVE.",
+        "label": "AUTOMATION ERA",
+        "layout": "outro",
+        "theme": "dark",
+        "board": "The genuine mark, wordmark and CTA resolve into a held end card.",
+        "bridge": "End of film"
+      }
+    ],
+    "events": [
+      {
+        "id": "booking-punch",
+        "scene": 0,
+        "frame": 8
+      },
+      {
+        "id": "question-roll",
+        "scene": 1,
+        "frame": 35
+      },
+      {
+        "id": "booking-time",
+        "scene": 2,
+        "frame": 61
+      },
+      {
+        "id": "booking-confirmed",
+        "scene": 2,
+        "frame": 64
+      },
+      {
+        "id": "booking-queued",
+        "scene": 2,
+        "frame": 67
+      },
+      {
+        "id": "reminder-scheduled",
+        "scene": 3,
+        "frame": 117
+      },
+      {
+        "id": "reminder-message",
+        "scene": 3,
+        "frame": 120
+      },
+      {
+        "id": "answer-band",
+        "scene": 4,
+        "frame": 176
+      },
+      {
+        "id": "sms-preview",
+        "scene": 5,
+        "frame": 230
+      },
+      {
+        "id": "confirm-action",
+        "scene": 5,
+        "frame": 233
+      },
+      {
+        "id": "choose-time",
+        "scene": 5,
+        "frame": 236
+      },
+      {
+        "id": "closing-roll",
+        "scene": 6,
+        "frame": 287
+      },
+      {
+        "id": "logo-settle",
+        "scene": 7,
+        "frame": 346
+      },
+      {
+        "id": "wordmark-settle",
+        "scene": 7,
+        "frame": 359
+      },
+      {
+        "id": "cta-settle",
+        "scene": 7,
+        "frame": 376
+      }
+    ],
+    "cues": [
+      {
+        "eventId": "booking-punch",
+        "frame": 8,
+        "cue": "impact"
+      },
+      {
+        "eventId": "question-roll",
+        "frame": 35,
+        "cue": "type_cluster",
+        "pulseFrames": [
+          0,
+          3
+        ]
+      },
+      {
+        "eventId": "booking-time",
+        "frame": 61,
+        "cue": "pop"
+      },
+      {
+        "eventId": "booking-confirmed",
+        "frame": 64,
+        "cue": "pop"
+      },
+      {
+        "eventId": "booking-queued",
+        "frame": 67,
+        "cue": "pop"
+      },
+      {
+        "eventId": "reminder-scheduled",
+        "frame": 117,
+        "cue": "pop"
+      },
+      {
+        "eventId": "reminder-message",
+        "frame": 120,
+        "cue": "pop"
+      },
+      {
+        "eventId": "answer-band",
+        "frame": 176,
+        "cue": "snap"
+      },
+      {
+        "eventId": "sms-preview",
+        "frame": 230,
+        "cue": "pop"
+      },
+      {
+        "eventId": "confirm-action",
+        "frame": 233,
+        "cue": "pop"
+      },
+      {
+        "eventId": "choose-time",
+        "frame": 236,
+        "cue": "pop"
+      },
+      {
+        "eventId": "closing-roll",
+        "frame": 287,
+        "cue": "type_cluster",
+        "pulseFrames": [
+          0,
+          3
+        ]
+      },
+      {
+        "eventId": "logo-settle",
+        "frame": 346,
+        "cue": "impact"
+      },
+      {
+        "eventId": "wordmark-settle",
+        "frame": 359,
+        "cue": "type_cluster",
+        "pulseFrames": [
+          0,
+          3
+        ]
+      },
+      {
+        "eventId": "cta-settle",
+        "frame": 376,
+        "cue": "shimmer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1142 @@
+{
+  "id": "customer-reengagement",
+  "film": 3,
+  "title": "Automated Multi-Touch Re-Engagement System",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "totalFrames": 900,
+  "scenes": [
+    {
+      "start": 0,
+      "end": 28,
+      "headline": "GONE QUIET?",
+      "label": "INACTIVE CUSTOMERS",
+      "layout": "echo",
+      "theme": "dark",
+      "board": "Repeated headline rows fill the frame; the central phrase lands inside a high-contrast rounded band.",
+      "bridge": "rise: 23–34"
+    },
+    {
+      "start": 28,
+      "end": 56,
+      "headline": "SAY HELLO.",
+      "label": "RE-ENGAGEMENT",
+      "layout": "roll",
+      "theme": "red",
+      "board": "Oversized word-stagger type rises through per-word masks, with a thematic icon and graphic rule.",
+      "bridge": "expand: 51–62"
+    },
+    {
+      "start": 56,
+      "end": 113,
+      "headline": "FIND INACTIVE CUSTOMERS.",
+      "label": "ECOMMERCE",
+      "layout": "product",
+      "theme": "dark",
+      "board": "Three illustrative inactive-customer cards arrive independently. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+      "bridge": "push: 108–119"
+    },
+    {
+      "start": 113,
+      "end": 169,
+      "headline": "FIVE TOUCHPOINTS.",
+      "label": "FIVE-STAGE SEQUENCE",
+      "layout": "product",
+      "theme": "dark",
+      "board": "Five numbered stage cards orbit a central personalized-follow-up panel. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+      "bridge": "push: 164–175"
+    },
+    {
+      "start": 169,
+      "end": 225,
+      "headline": "AI WRITES.",
+      "label": "AI EMAIL CREATION",
+      "layout": "punch",
+      "theme": "light",
+      "board": "Oversized headline lands with a compact overshoot; concentric rings and graphic marks support the type.",
+      "bridge": "expand: 220–231"
+    },
+    {
+      "start": 225,
+      "end": 281,
+      "headline": "PERSONALIZED EMAILS.",
+      "label": "EACH TOUCHPOINT",
+      "layout": "product",
+      "theme": "dark",
+      "board": "Large AI email panel receives an illustrative customer token and generated text bars. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+      "bridge": "rise: 276–287"
+    },
+    {
+      "start": 281,
+      "end": 338,
+      "headline": "STAGE ONE.",
+      "label": "01 / 05",
+      "layout": "product",
+      "theme": "dark",
+      "board": "Five-position email orbit highlights stage 01. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+      "bridge": "expand: 333–344"
+    },
+    {
+      "start": 338,
+      "end": 394,
+      "headline": "TWO. THREE.",
+      "label": "02 → 03",
+      "layout": "product",
+      "theme": "red",
+      "board": "Five-position email orbit indexes from stage 02 to stage 03. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+      "bridge": "push: 389–400"
+    },
+    {
+      "start": 394,
+      "end": 450,
+      "headline": "FOUR. FIVE.",
+      "label": "04 → 05",
+      "layout": "product",
+      "theme": "dark",
+      "board": "Five-position email orbit indexes from stage 04 to stage 05. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+      "bridge": "push: 445–456"
+    },
+    {
+      "start": 450,
+      "end": 506,
+      "headline": "TRACK EVERY TOUCH.",
+      "label": "OUTREACH STATUS",
+      "layout": "roll",
+      "theme": "light",
+      "board": "Oversized word-stagger type rises through per-word masks, with a thematic icon and graphic rule.",
+      "bridge": "expand: 501–512"
+    },
+    {
+      "start": 506,
+      "end": 563,
+      "headline": "STATUS. RECORDED.",
+      "label": "AUTOMATIC TRACKING",
+      "layout": "product",
+      "theme": "dark",
+      "board": "Large outreach-status sheet records all five sequence stages. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+      "bridge": "rise: 558–569"
+    },
+    {
+      "start": 563,
+      "end": 675,
+      "headline": "FOLLOW-UP. IN MOTION.",
+      "label": "MAKE.COM",
+      "layout": "echo",
+      "theme": "red",
+      "board": "Repeated headline rows fill the frame; the central phrase lands inside a high-contrast rounded band.",
+      "bridge": "expand: 670–681"
+    },
+    {
+      "start": 675,
+      "end": 788,
+      "headline": "A SEQUENCE WITH MEMORY.",
+      "label": "OUTREACH STATUS SAVED",
+      "layout": "product",
+      "theme": "dark",
+      "board": "Five stage pills feed a large saved-outreach-status card. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+      "bridge": "push: 783–794"
+    },
+    {
+      "start": 788,
+      "end": 900,
+      "headline": "RECONNECT WITH AUTOMATION.",
+      "label": "AUTOMATION ERA",
+      "layout": "outro",
+      "theme": "dark",
+      "board": "Official faceted A symbol, masked Automation ERA wordmark, CTA and URL resolve over nested contour frames.",
+      "bridge": "End of film"
+    }
+  ],
+  "events": [
+    {
+      "id": "b1-enter",
+      "scene": 0,
+      "frame": 10,
+      "subject": "GONE QUIET?"
+    },
+    {
+      "id": "b1-bridge",
+      "scene": 1,
+      "frame": 28,
+      "subject": "rise into beat 2"
+    },
+    {
+      "id": "b2-enter",
+      "scene": 1,
+      "frame": 32,
+      "subject": "SAY HELLO."
+    },
+    {
+      "id": "b2-bridge",
+      "scene": 2,
+      "frame": 56,
+      "subject": "expand into beat 3"
+    },
+    {
+      "id": "b3-enter",
+      "scene": 2,
+      "frame": 60,
+      "subject": "FIND INACTIVE CUSTOMERS."
+    },
+    {
+      "id": "b3-element-0",
+      "scene": 2,
+      "frame": 67,
+      "subject": "ECOMMERCE / product element 1"
+    },
+    {
+      "id": "b3-element-2",
+      "scene": 2,
+      "frame": 75,
+      "subject": "ECOMMERCE / product element 3"
+    },
+    {
+      "id": "b3-bridge",
+      "scene": 3,
+      "frame": 113,
+      "subject": "push into beat 4"
+    },
+    {
+      "id": "b4-enter",
+      "scene": 3,
+      "frame": 117,
+      "subject": "FIVE TOUCHPOINTS."
+    },
+    {
+      "id": "b4-element-0",
+      "scene": 3,
+      "frame": 124,
+      "subject": "FIVE-STAGE SEQUENCE / product element 1"
+    },
+    {
+      "id": "b4-element-5",
+      "scene": 3,
+      "frame": 144,
+      "subject": "FIVE-STAGE SEQUENCE / product element 6"
+    },
+    {
+      "id": "b4-bridge",
+      "scene": 4,
+      "frame": 169,
+      "subject": "push into beat 5"
+    },
+    {
+      "id": "b5-enter",
+      "scene": 4,
+      "frame": 177,
+      "subject": "AI WRITES."
+    },
+    {
+      "id": "b5-bridge",
+      "scene": 5,
+      "frame": 225,
+      "subject": "expand into beat 6"
+    },
+    {
+      "id": "b6-enter",
+      "scene": 5,
+      "frame": 229,
+      "subject": "PERSONALIZED EMAILS."
+    },
+    {
+      "id": "b6-element-0",
+      "scene": 5,
+      "frame": 236,
+      "subject": "EACH TOUCHPOINT / product element 1"
+    },
+    {
+      "id": "b6-element-2",
+      "scene": 5,
+      "frame": 246,
+      "subject": "EACH TOUCHPOINT / product element 3"
+    },
+    {
+      "id": "b6-bridge",
+      "scene": 6,
+      "frame": 281,
+      "subject": "rise into beat 7"
+    },
+    {
+      "id": "b7-enter",
+      "scene": 6,
+      "frame": 285,
+      "subject": "STAGE ONE."
+    },
+    {
+      "id": "b7-element-1",
+      "scene": 6,
+      "frame": 297,
+      "subject": "01 / 05 / product element 2"
+    },
+    {
+      "id": "b7-bridge",
+      "scene": 7,
+      "frame": 338,
+      "subject": "expand into beat 8"
+    },
+    {
+      "id": "b8-enter",
+      "scene": 7,
+      "frame": 342,
+      "subject": "TWO. THREE."
+    },
+    {
+      "id": "b8-element-0",
+      "scene": 7,
+      "frame": 349,
+      "subject": "02 → 03 / product element 1"
+    },
+    {
+      "id": "b8-element-2",
+      "scene": 7,
+      "frame": 372,
+      "subject": "02 → 03 / product element 3"
+    },
+    {
+      "id": "b8-bridge",
+      "scene": 8,
+      "frame": 394,
+      "subject": "push into beat 9"
+    },
+    {
+      "id": "b9-enter",
+      "scene": 8,
+      "frame": 398,
+      "subject": "FOUR. FIVE."
+    },
+    {
+      "id": "b9-element-2",
+      "scene": 8,
+      "frame": 428,
+      "subject": "04 → 05 / product element 3"
+    },
+    {
+      "id": "b9-bridge",
+      "scene": 9,
+      "frame": 450,
+      "subject": "push into beat 10"
+    },
+    {
+      "id": "b10-enter",
+      "scene": 9,
+      "frame": 454,
+      "subject": "TRACK EVERY TOUCH."
+    },
+    {
+      "id": "b10-bridge",
+      "scene": 10,
+      "frame": 506,
+      "subject": "expand into beat 11"
+    },
+    {
+      "id": "b11-enter",
+      "scene": 10,
+      "frame": 510,
+      "subject": "STATUS. RECORDED."
+    },
+    {
+      "id": "b11-element-0",
+      "scene": 10,
+      "frame": 517,
+      "subject": "AUTOMATIC TRACKING / product element 1"
+    },
+    {
+      "id": "b11-element-5",
+      "scene": 10,
+      "frame": 537,
+      "subject": "AUTOMATIC TRACKING / product element 6"
+    },
+    {
+      "id": "b11-bridge",
+      "scene": 11,
+      "frame": 563,
+      "subject": "rise into beat 12"
+    },
+    {
+      "id": "b12-enter",
+      "scene": 11,
+      "frame": 573,
+      "subject": "FOLLOW-UP. IN MOTION."
+    },
+    {
+      "id": "b12-bridge",
+      "scene": 12,
+      "frame": 675,
+      "subject": "expand into beat 13"
+    },
+    {
+      "id": "b13-enter",
+      "scene": 12,
+      "frame": 679,
+      "subject": "A SEQUENCE WITH MEMORY."
+    },
+    {
+      "id": "b13-element-0",
+      "scene": 12,
+      "frame": 686,
+      "subject": "OUTREACH STATUS SAVED / product element 1"
+    },
+    {
+      "id": "b13-element-5",
+      "scene": 12,
+      "frame": 708,
+      "subject": "OUTREACH STATUS SAVED / product element 6"
+    },
+    {
+      "id": "b13-bridge",
+      "scene": 13,
+      "frame": 788,
+      "subject": "push into beat 14"
+    },
+    {
+      "id": "b14-enter",
+      "scene": 13,
+      "frame": 788,
+      "subject": "Nested contour reveal"
+    },
+    {
+      "id": "b14-logo",
+      "scene": 13,
+      "frame": 800,
+      "subject": "Faceted A"
+    },
+    {
+      "id": "b14-wordmark",
+      "scene": 13,
+      "frame": 813,
+      "subject": "Automation ERA"
+    },
+    {
+      "id": "b14-cta",
+      "scene": 13,
+      "frame": 830,
+      "subject": "CTA, URL and underline"
+    }
+  ],
+  "audio": {
+    "bpm": 128,
+    "seed": 268,
+    "profile": 2
+  },
+  "cues": [
+    {
+      "eventId": "b1-enter",
+      "scene": 0,
+      "subject": "GONE QUIET?",
+      "frame": 10,
+      "cue": "bass_tap",
+      "gain": 0.33,
+      "pan": 0,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.21,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 0
+    },
+    {
+      "eventId": "b1-bridge",
+      "scene": 1,
+      "frame": 28,
+      "leadFrames": 5,
+      "cue": "swipe_up",
+      "direction": "up",
+      "durationSeconds": 0.3333333333333333,
+      "gain": 0.14,
+      "pan": 0,
+      "subject": "rise into beat 2",
+      "pulseFrames": [
+        0
+      ],
+      "variant": 3
+    },
+    {
+      "eventId": "b2-enter",
+      "scene": 1,
+      "subject": "SAY HELLO.",
+      "frame": 32,
+      "cue": "type_cluster",
+      "pulseFrames": [
+        0,
+        3
+      ],
+      "gain": 0.27,
+      "pan": -0.08,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.055,
+      "variant": 3
+    },
+    {
+      "eventId": "b2-bridge",
+      "scene": 2,
+      "frame": 56,
+      "leadFrames": 5,
+      "cue": "riser",
+      "direction": "out",
+      "durationSeconds": 0.3333333333333333,
+      "gain": 0.17,
+      "pan": 0,
+      "subject": "expand into beat 3",
+      "pulseFrames": [
+        0
+      ],
+      "variant": 1
+    },
+    {
+      "eventId": "b3-enter",
+      "scene": 2,
+      "subject": "FIND INACTIVE CUSTOMERS.",
+      "frame": 60,
+      "cue": "type_cluster",
+      "pulseFrames": [
+        0,
+        3,
+        6
+      ],
+      "gain": 0.135,
+      "pan": -0.08,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.055,
+      "variant": 1
+    },
+    {
+      "eventId": "b3-element-0",
+      "scene": 2,
+      "frame": 67,
+      "subject": "ECOMMERCE / product element 1",
+      "cue": "pop",
+      "gain": 0.24,
+      "pan": -0.25,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.18,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 0
+    },
+    {
+      "eventId": "b3-element-2",
+      "scene": 2,
+      "frame": 75,
+      "subject": "ECOMMERCE / product element 3",
+      "cue": "tick",
+      "gain": 0.23,
+      "pan": 0.02,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.06,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 2
+    },
+    {
+      "eventId": "b3-bridge",
+      "scene": 3,
+      "frame": 113,
+      "leadFrames": 5,
+      "cue": "swipe_down",
+      "direction": "left",
+      "durationSeconds": 0.3333333333333333,
+      "gain": 0.1,
+      "pan": -0.31,
+      "subject": "push into beat 4",
+      "pulseFrames": [
+        0
+      ],
+      "variant": 2
+    },
+    {
+      "eventId": "b4-enter",
+      "scene": 3,
+      "subject": "FIVE TOUCHPOINTS.",
+      "frame": 117,
+      "cue": "type_cluster",
+      "pulseFrames": [
+        0,
+        3
+      ],
+      "gain": 0.135,
+      "pan": -0.08,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.055,
+      "variant": 3
+    },
+    {
+      "eventId": "b4-element-0",
+      "scene": 3,
+      "frame": 124,
+      "subject": "FIVE-STAGE SEQUENCE / product element 1",
+      "cue": "tick",
+      "gain": 0.23,
+      "pan": -0.25,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.06,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 1
+    },
+    {
+      "eventId": "b4-element-5",
+      "scene": 3,
+      "frame": 144,
+      "subject": "FIVE-STAGE SEQUENCE / product element 6",
+      "cue": "snap",
+      "gain": 0.25,
+      "pan": 0,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.13,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 0
+    },
+    {
+      "eventId": "b4-bridge",
+      "scene": 4,
+      "frame": 169,
+      "leadFrames": 5,
+      "cue": "swipe_down",
+      "direction": "left",
+      "durationSeconds": 0.3333333333333333,
+      "gain": 0.1,
+      "pan": -0.31,
+      "subject": "push into beat 5",
+      "pulseFrames": [
+        0
+      ],
+      "variant": 2
+    },
+    {
+      "eventId": "b5-enter",
+      "scene": 4,
+      "subject": "AI WRITES.",
+      "frame": 177,
+      "cue": "snap",
+      "gain": 0.42,
+      "pan": 0,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.13,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 1
+    },
+    {
+      "eventId": "b5-bridge",
+      "scene": 5,
+      "frame": 225,
+      "leadFrames": 5,
+      "cue": "riser",
+      "direction": "out",
+      "durationSeconds": 0.3333333333333333,
+      "gain": 0.17,
+      "pan": 0,
+      "subject": "expand into beat 6",
+      "pulseFrames": [
+        0
+      ],
+      "variant": 2
+    },
+    {
+      "eventId": "b6-enter",
+      "scene": 5,
+      "subject": "PERSONALIZED EMAILS.",
+      "frame": 229,
+      "cue": "type_cluster",
+      "pulseFrames": [
+        0,
+        3
+      ],
+      "gain": 0.135,
+      "pan": -0.08,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.055,
+      "variant": 0
+    },
+    {
+      "eventId": "b6-element-0",
+      "scene": 5,
+      "frame": 236,
+      "subject": "EACH TOUCHPOINT / product element 1",
+      "cue": "pop",
+      "gain": 0.24,
+      "pan": -0.25,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.18,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 1
+    },
+    {
+      "eventId": "b6-element-2",
+      "scene": 5,
+      "frame": 246,
+      "subject": "EACH TOUCHPOINT / product element 3",
+      "cue": "tick",
+      "gain": 0.23,
+      "pan": 0.02,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.06,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 3
+    },
+    {
+      "eventId": "b6-bridge",
+      "scene": 6,
+      "frame": 281,
+      "leadFrames": 5,
+      "cue": "swipe_up",
+      "direction": "up",
+      "durationSeconds": 0.3333333333333333,
+      "gain": 0.14,
+      "pan": 0,
+      "subject": "rise into beat 7",
+      "pulseFrames": [
+        0
+      ],
+      "variant": 3
+    },
+    {
+      "eventId": "b7-enter",
+      "scene": 6,
+      "subject": "STAGE ONE.",
+      "frame": 285,
+      "cue": "type_cluster",
+      "pulseFrames": [
+        0,
+        3
+      ],
+      "gain": 0.135,
+      "pan": -0.08,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.055,
+      "variant": 3
+    },
+    {
+      "eventId": "b7-element-1",
+      "scene": 6,
+      "frame": 297,
+      "subject": "01 / 05 / product element 2",
+      "cue": "pop",
+      "gain": 0.24,
+      "pan": 0.22,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.18,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 2
+    },
+    {
+      "eventId": "b7-bridge",
+      "scene": 7,
+      "frame": 338,
+      "leadFrames": 5,
+      "cue": "riser",
+      "direction": "out",
+      "durationSeconds": 0.3333333333333333,
+      "gain": 0.17,
+      "pan": 0,
+      "subject": "expand into beat 8",
+      "pulseFrames": [
+        0
+      ],
+      "variant": 0
+    },
+    {
+      "eventId": "b8-enter",
+      "scene": 7,
+      "subject": "TWO. THREE.",
+      "frame": 342,
+      "cue": "type_cluster",
+      "pulseFrames": [
+        0,
+        3
+      ],
+      "gain": 0.135,
+      "pan": -0.08,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.055,
+      "variant": 0
+    },
+    {
+      "eventId": "b8-element-0",
+      "scene": 7,
+      "frame": 349,
+      "subject": "02 → 03 / product element 1",
+      "cue": "bass_tap",
+      "gain": 0.23,
+      "pan": -0.25,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.21,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 3
+    },
+    {
+      "eventId": "b8-element-2",
+      "scene": 7,
+      "frame": 372,
+      "subject": "02 → 03 / product element 3",
+      "cue": "tick",
+      "gain": 0.23,
+      "pan": 0.02,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.06,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 0
+    },
+    {
+      "eventId": "b8-bridge",
+      "scene": 8,
+      "frame": 394,
+      "leadFrames": 5,
+      "cue": "swipe_down",
+      "direction": "left",
+      "durationSeconds": 0.3333333333333333,
+      "gain": 0.1,
+      "pan": -0.31,
+      "subject": "push into beat 9",
+      "pulseFrames": [
+        0
+      ],
+      "variant": 3
+    },
+    {
+      "eventId": "b9-enter",
+      "scene": 8,
+      "subject": "FOUR. FIVE.",
+      "frame": 398,
+      "cue": "type_cluster",
+      "pulseFrames": [
+        0,
+        3
+      ],
+      "gain": 0.135,
+      "pan": -0.08,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.055,
+      "variant": 2
+    },
+    {
+      "eventId": "b9-element-2",
+      "scene": 8,
+      "frame": 428,
+      "subject": "04 → 05 / product element 3",
+      "cue": "snap",
+      "gain": 0.25,
+      "pan": 0.02,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.13,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 1
+    },
+    {
+      "eventId": "b9-bridge",
+      "scene": 9,
+      "frame": 450,
+      "leadFrames": 5,
+      "cue": "swipe_down",
+      "direction": "left",
+      "durationSeconds": 0.3333333333333333,
+      "gain": 0.1,
+      "pan": -0.31,
+      "subject": "push into beat 10",
+      "pulseFrames": [
+        0
+      ],
+      "variant": 1
+    },
+    {
+      "eventId": "b10-enter",
+      "scene": 9,
+      "subject": "TRACK EVERY TOUCH.",
+      "frame": 454,
+      "cue": "type_cluster",
+      "pulseFrames": [
+        0,
+        3,
+        6
+      ],
+      "gain": 0.27,
+      "pan": -0.08,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.055,
+      "variant": 1
+    },
+    {
+      "eventId": "b10-bridge",
+      "scene": 10,
+      "frame": 506,
+      "leadFrames": 5,
+      "cue": "riser",
+      "direction": "out",
+      "durationSeconds": 0.3333333333333333,
+      "gain": 0.17,
+      "pan": 0,
+      "subject": "expand into beat 11",
+      "pulseFrames": [
+        0
+      ],
+      "variant": 2
+    },
+    {
+      "eventId": "b11-enter",
+      "scene": 10,
+      "subject": "STATUS. RECORDED.",
+      "frame": 510,
+      "cue": "type_cluster",
+      "pulseFrames": [
+        0,
+        3
+      ],
+      "gain": 0.135,
+      "pan": -0.08,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.055,
+      "variant": 1
+    },
+    {
+      "eventId": "b11-element-0",
+      "scene": 10,
+      "frame": 517,
+      "subject": "AUTOMATIC TRACKING / product element 1",
+      "cue": "pop",
+      "gain": 0.24,
+      "pan": -0.25,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.18,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 0
+    },
+    {
+      "eventId": "b11-element-5",
+      "scene": 10,
+      "frame": 537,
+      "subject": "AUTOMATIC TRACKING / product element 6",
+      "cue": "tick",
+      "gain": 0.23,
+      "pan": 0,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.06,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 1
+    },
+    {
+      "eventId": "b11-bridge",
+      "scene": 11,
+      "frame": 563,
+      "leadFrames": 5,
+      "cue": "swipe_up",
+      "direction": "up",
+      "durationSeconds": 0.3333333333333333,
+      "gain": 0.14,
+      "pan": 0,
+      "subject": "rise into beat 12",
+      "pulseFrames": [
+        0
+      ],
+      "variant": 0
+    },
+    {
+      "eventId": "b12-enter",
+      "scene": 11,
+      "subject": "FOLLOW-UP. IN MOTION.",
+      "frame": 573,
+      "cue": "snap",
+      "gain": 0.33,
+      "pan": 0,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.13,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 1
+    },
+    {
+      "eventId": "b12-bridge",
+      "scene": 12,
+      "frame": 675,
+      "leadFrames": 5,
+      "cue": "riser",
+      "direction": "out",
+      "durationSeconds": 0.3333333333333333,
+      "gain": 0.17,
+      "pan": 0,
+      "subject": "expand into beat 13",
+      "pulseFrames": [
+        0
+      ],
+      "variant": 0
+    },
+    {
+      "eventId": "b13-enter",
+      "scene": 12,
+      "subject": "A SEQUENCE WITH MEMORY.",
+      "frame": 679,
+      "cue": "type_cluster",
+      "pulseFrames": [
+        0,
+        3,
+        6,
+        9
+      ],
+      "gain": 0.135,
+      "pan": -0.08,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.055,
+      "variant": 1
+    },
+    {
+      "eventId": "b13-element-0",
+      "scene": 12,
+      "frame": 686,
+      "subject": "OUTREACH STATUS SAVED / product element 1",
+      "cue": "pop",
+      "gain": 0.24,
+      "pan": -0.25,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.18,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 0
+    },
+    {
+      "eventId": "b13-element-5",
+      "scene": 12,
+      "frame": 708,
+      "subject": "OUTREACH STATUS SAVED / product element 6",
+      "cue": "snap",
+      "gain": 0.25,
+      "pan": 0,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.13,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 0
+    },
+    {
+      "eventId": "b13-bridge",
+      "scene": 13,
+      "frame": 788,
+      "leadFrames": 5,
+      "cue": "swipe_down",
+      "direction": "left",
+      "durationSeconds": 0.3333333333333333,
+      "gain": 0.25,
+      "pan": -0.31,
+      "subject": "push into beat 14",
+      "pulseFrames": [
+        0
+      ],
+      "variant": 0
+    },
+    {
+      "eventId": "b14-enter",
+      "scene": 13,
+      "subject": "Nested contour reveal",
+      "frame": 788,
+      "cue": "bass_tap",
+      "gain": 0.17,
+      "pan": 0,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.21,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 2
+    },
+    {
+      "eventId": "b14-logo",
+      "scene": 13,
+      "frame": 800,
+      "cue": "impact",
+      "gain": 0.35,
+      "subject": "Faceted A",
+      "pan": 0,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.31,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 3
+    },
+    {
+      "eventId": "b14-wordmark",
+      "scene": 13,
+      "frame": 813,
+      "cue": "snap",
+      "gain": 0.18,
+      "subject": "Automation ERA",
+      "pan": 0,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.13,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 2
+    },
+    {
+      "eventId": "b14-cta",
+      "scene": 13,
+      "frame": 830,
+      "cue": "shimmer",
+      "gain": 0.33,
+      "subject": "CTA, URL and underline",
+      "pan": 0,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.74,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 3
+    }
+  ]
+}

@@ -1,0 +1,1139 @@
+{
+  "id": "solar-speed-to-lead",
+  "film": 1,
+  "title": "Solar Speed to Lead Response System",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "totalFrames": 900,
+  "scenes": [
+    {
+      "start": 0,
+      "end": 28,
+      "headline": "LEAD. LANDED.",
+      "label": "FORM RECEIVED",
+      "layout": "roll",
+      "theme": "dark",
+      "board": "Oversized word-stagger type rises through per-word masks, with a thematic icon and graphic rule.",
+      "bridge": "push: 23–34"
+    },
+    {
+      "start": 28,
+      "end": 56,
+      "headline": "MOVE.",
+      "label": "RESPONSE FLOW",
+      "layout": "punch",
+      "theme": "red",
+      "board": "Oversized headline lands with a compact overshoot; concentric rings and graphic marks support the type.",
+      "bridge": "expand: 51–62"
+    },
+    {
+      "start": 56,
+      "end": 113,
+      "headline": "ONE FORM.",
+      "label": "GOHIGHLEVEL",
+      "layout": "product",
+      "theme": "dark",
+      "board": "Large solar inquiry form, abstract lead fields, submit popup and expanding signal rings. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+      "bridge": "rise: 108–119"
+    },
+    {
+      "start": 113,
+      "end": 169,
+      "headline": "TRIGGER THE RESPONSE.",
+      "label": "INTAKE → OUTREACH",
+      "layout": "product",
+      "theme": "light",
+      "board": "Three independently arriving SMS, email and call-attempt cards linked by a crimson rail. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+      "bridge": "expand: 164–175"
+    },
+    {
+      "start": 169,
+      "end": 225,
+      "headline": "SMS.",
+      "label": "MESSAGE TRIGGERED",
+      "layout": "punch",
+      "theme": "red",
+      "board": "Oversized headline lands with a compact overshoot; concentric rings and graphic marks support the type.",
+      "bridge": "push: 220–231"
+    },
+    {
+      "start": 225,
+      "end": 281,
+      "headline": "EMAIL.",
+      "label": "EMAIL TRIGGERED",
+      "layout": "product",
+      "theme": "dark",
+      "board": "Large email-response card layered over the prior SMS card, with an email-triggered pill. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+      "bridge": "push: 276–287"
+    },
+    {
+      "start": 281,
+      "end": 338,
+      "headline": "CALL ATTEMPT.",
+      "label": "OUTBOUND ATTEMPT",
+      "layout": "product",
+      "theme": "dark",
+      "board": "Large call-attempt card with a phone symbol, signal rings and outbound-attempt wording. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+      "bridge": "expand: 333–344"
+    },
+    {
+      "start": 338,
+      "end": 394,
+      "headline": "STILL UNBOOKED?",
+      "label": "CONDITIONAL FOLLOW-UP",
+      "layout": "echo",
+      "theme": "light",
+      "board": "Repeated headline rows fill the frame; the central phrase lands inside a high-contrast rounded band.",
+      "bridge": "rise: 389–400"
+    },
+    {
+      "start": 394,
+      "end": 450,
+      "headline": "15 MINUTES.",
+      "label": "IF STILL UNBOOKED",
+      "layout": "product",
+      "theme": "dark",
+      "board": "15-minute clock and three-row escalation tower; conditional unbooked status remains visible. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+      "bridge": "expand: 445–456"
+    },
+    {
+      "start": 450,
+      "end": 506,
+      "headline": "60 MINUTES.",
+      "label": "IF STILL UNBOOKED",
+      "layout": "product",
+      "theme": "red",
+      "board": "60-minute clock and three-row escalation tower; conditional unbooked status remains visible. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+      "bridge": "push: 501–512"
+    },
+    {
+      "start": 506,
+      "end": 563,
+      "headline": "24 HOURS.",
+      "label": "IF STILL UNBOOKED",
+      "layout": "product",
+      "theme": "dark",
+      "board": "24-hour clock and three-row escalation tower; conditional unbooked status remains visible. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+      "bridge": "push: 558–569"
+    },
+    {
+      "start": 563,
+      "end": 675,
+      "headline": "KEEP NURTURING.",
+      "label": "UNRESPONSIVE → NURTURE",
+      "layout": "echo",
+      "theme": "red",
+      "board": "Repeated headline rows fill the frame; the central phrase lands inside a high-contrast rounded band.",
+      "bridge": "expand: 670–681"
+    },
+    {
+      "start": 675,
+      "end": 788,
+      "headline": "BOOKING. DETAILS PREFILLED.",
+      "label": "PREFILLED BOOKING LINK",
+      "layout": "product",
+      "theme": "dark",
+      "board": "Large booking-link card, independently arriving prefilled fields and booking-link button. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+      "bridge": "rise: 783–794"
+    },
+    {
+      "start": 788,
+      "end": 900,
+      "headline": "BUILD YOUR NEXT MOVE.",
+      "label": "AUTOMATION ERA",
+      "layout": "outro",
+      "theme": "dark",
+      "board": "Official faceted A symbol, masked Automation ERA wordmark, CTA and URL resolve over nested contour frames.",
+      "bridge": "End of film"
+    }
+  ],
+  "events": [
+    {
+      "id": "b1-enter",
+      "scene": 0,
+      "frame": 4,
+      "subject": "LEAD. LANDED."
+    },
+    {
+      "id": "b1-bridge",
+      "scene": 1,
+      "frame": 28,
+      "subject": "push into beat 2"
+    },
+    {
+      "id": "b2-enter",
+      "scene": 1,
+      "frame": 36,
+      "subject": "MOVE."
+    },
+    {
+      "id": "b2-bridge",
+      "scene": 2,
+      "frame": 56,
+      "subject": "expand into beat 3"
+    },
+    {
+      "id": "b3-enter",
+      "scene": 2,
+      "frame": 60,
+      "subject": "ONE FORM."
+    },
+    {
+      "id": "b3-element-0",
+      "scene": 2,
+      "frame": 67,
+      "subject": "GOHIGHLEVEL / product element 1"
+    },
+    {
+      "id": "b3-element-2",
+      "scene": 2,
+      "frame": 80,
+      "subject": "GOHIGHLEVEL / product element 3"
+    },
+    {
+      "id": "b3-bridge",
+      "scene": 3,
+      "frame": 113,
+      "subject": "rise into beat 4"
+    },
+    {
+      "id": "b4-enter",
+      "scene": 3,
+      "frame": 117,
+      "subject": "TRIGGER THE RESPONSE."
+    },
+    {
+      "id": "b4-element-0",
+      "scene": 3,
+      "frame": 124,
+      "subject": "INTAKE → OUTREACH / product element 1"
+    },
+    {
+      "id": "b4-element-1",
+      "scene": 3,
+      "frame": 128,
+      "subject": "INTAKE → OUTREACH / product element 2"
+    },
+    {
+      "id": "b4-bridge",
+      "scene": 4,
+      "frame": 169,
+      "subject": "expand into beat 5"
+    },
+    {
+      "id": "b5-enter",
+      "scene": 4,
+      "frame": 177,
+      "subject": "SMS."
+    },
+    {
+      "id": "b5-bridge",
+      "scene": 5,
+      "frame": 225,
+      "subject": "push into beat 6"
+    },
+    {
+      "id": "b6-enter",
+      "scene": 5,
+      "frame": 229,
+      "subject": "EMAIL."
+    },
+    {
+      "id": "b6-element-1",
+      "scene": 5,
+      "frame": 240,
+      "subject": "EMAIL TRIGGERED / product element 2"
+    },
+    {
+      "id": "b6-element-2",
+      "scene": 5,
+      "frame": 246,
+      "subject": "EMAIL TRIGGERED / product element 3"
+    },
+    {
+      "id": "b6-bridge",
+      "scene": 6,
+      "frame": 281,
+      "subject": "push into beat 7"
+    },
+    {
+      "id": "b7-enter",
+      "scene": 6,
+      "frame": 285,
+      "subject": "CALL ATTEMPT."
+    },
+    {
+      "id": "b7-element-0",
+      "scene": 6,
+      "frame": 292,
+      "subject": "OUTBOUND ATTEMPT / product element 1"
+    },
+    {
+      "id": "b7-element-2",
+      "scene": 6,
+      "frame": 302,
+      "subject": "OUTBOUND ATTEMPT / product element 3"
+    },
+    {
+      "id": "b7-bridge",
+      "scene": 7,
+      "frame": 338,
+      "subject": "expand into beat 8"
+    },
+    {
+      "id": "b8-enter",
+      "scene": 7,
+      "frame": 348,
+      "subject": "STILL UNBOOKED?"
+    },
+    {
+      "id": "b8-bridge",
+      "scene": 8,
+      "frame": 394,
+      "subject": "rise into beat 9"
+    },
+    {
+      "id": "b9-enter",
+      "scene": 8,
+      "frame": 398,
+      "subject": "15 MINUTES."
+    },
+    {
+      "id": "b9-element-1",
+      "scene": 8,
+      "frame": 409,
+      "subject": "IF STILL UNBOOKED / product element 2"
+    },
+    {
+      "id": "b9-bridge",
+      "scene": 9,
+      "frame": 450,
+      "subject": "expand into beat 10"
+    },
+    {
+      "id": "b10-enter",
+      "scene": 9,
+      "frame": 454,
+      "subject": "60 MINUTES."
+    },
+    {
+      "id": "b10-element-1",
+      "scene": 9,
+      "frame": 465,
+      "subject": "IF STILL UNBOOKED / product element 2"
+    },
+    {
+      "id": "b10-bridge",
+      "scene": 10,
+      "frame": 506,
+      "subject": "push into beat 11"
+    },
+    {
+      "id": "b11-enter",
+      "scene": 10,
+      "frame": 510,
+      "subject": "24 HOURS."
+    },
+    {
+      "id": "b11-element-1",
+      "scene": 10,
+      "frame": 521,
+      "subject": "IF STILL UNBOOKED / product element 2"
+    },
+    {
+      "id": "b11-bridge",
+      "scene": 11,
+      "frame": 563,
+      "subject": "push into beat 12"
+    },
+    {
+      "id": "b12-enter",
+      "scene": 11,
+      "frame": 573,
+      "subject": "KEEP NURTURING."
+    },
+    {
+      "id": "b12-bridge",
+      "scene": 12,
+      "frame": 675,
+      "subject": "expand into beat 13"
+    },
+    {
+      "id": "b13-enter",
+      "scene": 12,
+      "frame": 679,
+      "subject": "BOOKING. DETAILS PREFILLED."
+    },
+    {
+      "id": "b13-element-0",
+      "scene": 12,
+      "frame": 686,
+      "subject": "PREFILLED BOOKING LINK / product element 1"
+    },
+    {
+      "id": "b13-element-2",
+      "scene": 12,
+      "frame": 694,
+      "subject": "PREFILLED BOOKING LINK / product element 3"
+    },
+    {
+      "id": "b13-element-4",
+      "scene": 12,
+      "frame": 703,
+      "subject": "PREFILLED BOOKING LINK / product element 5"
+    },
+    {
+      "id": "b13-bridge",
+      "scene": 13,
+      "frame": 788,
+      "subject": "rise into beat 14"
+    },
+    {
+      "id": "b14-enter",
+      "scene": 13,
+      "frame": 788,
+      "subject": "Nested contour reveal"
+    },
+    {
+      "id": "b14-logo",
+      "scene": 13,
+      "frame": 800,
+      "subject": "Faceted A"
+    },
+    {
+      "id": "b14-wordmark",
+      "scene": 13,
+      "frame": 813,
+      "subject": "Automation ERA"
+    },
+    {
+      "id": "b14-cta",
+      "scene": 13,
+      "frame": 830,
+      "subject": "CTA, URL and underline"
+    }
+  ],
+  "audio": {
+    "bpm": 128,
+    "seed": 42,
+    "profile": 0
+  },
+  "cues": [
+    {
+      "eventId": "b1-enter",
+      "scene": 0,
+      "subject": "LEAD. LANDED.",
+      "frame": 4,
+      "cue": "type_cluster",
+      "pulseFrames": [
+        0,
+        3
+      ],
+      "gain": 0.27,
+      "pan": -0.08,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.055,
+      "variant": 0
+    },
+    {
+      "eventId": "b1-bridge",
+      "scene": 1,
+      "frame": 28,
+      "leadFrames": 5,
+      "cue": "swipe_down",
+      "direction": "left",
+      "durationSeconds": 0.3333333333333333,
+      "gain": 0.1,
+      "pan": -0.31,
+      "subject": "push into beat 2",
+      "pulseFrames": [
+        0
+      ],
+      "variant": 1
+    },
+    {
+      "eventId": "b2-enter",
+      "scene": 1,
+      "subject": "MOVE.",
+      "frame": 36,
+      "cue": "impact",
+      "gain": 0.42,
+      "pan": 0,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.31,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 3
+    },
+    {
+      "eventId": "b2-bridge",
+      "scene": 2,
+      "frame": 56,
+      "leadFrames": 5,
+      "cue": "riser",
+      "direction": "out",
+      "durationSeconds": 0.3333333333333333,
+      "gain": 0.17,
+      "pan": 0,
+      "subject": "expand into beat 3",
+      "pulseFrames": [
+        0
+      ],
+      "variant": 3
+    },
+    {
+      "eventId": "b3-enter",
+      "scene": 2,
+      "subject": "ONE FORM.",
+      "frame": 60,
+      "cue": "type_cluster",
+      "pulseFrames": [
+        0,
+        3
+      ],
+      "gain": 0.135,
+      "pan": -0.08,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.055,
+      "variant": 1
+    },
+    {
+      "eventId": "b3-element-0",
+      "scene": 2,
+      "frame": 67,
+      "subject": "GOHIGHLEVEL / product element 1",
+      "cue": "bass_tap",
+      "gain": 0.23,
+      "pan": -0.25,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.21,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 1
+    },
+    {
+      "eventId": "b3-element-2",
+      "scene": 2,
+      "frame": 80,
+      "subject": "GOHIGHLEVEL / product element 3",
+      "cue": "snap",
+      "gain": 0.25,
+      "pan": 0.02,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.13,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 0
+    },
+    {
+      "eventId": "b3-bridge",
+      "scene": 3,
+      "frame": 113,
+      "leadFrames": 5,
+      "cue": "swipe_up",
+      "direction": "up",
+      "durationSeconds": 0.3333333333333333,
+      "gain": 0.14,
+      "pan": 0,
+      "subject": "rise into beat 4",
+      "pulseFrames": [
+        0
+      ],
+      "variant": 1
+    },
+    {
+      "eventId": "b4-enter",
+      "scene": 3,
+      "subject": "TRIGGER THE RESPONSE.",
+      "frame": 117,
+      "cue": "type_cluster",
+      "pulseFrames": [
+        0,
+        3,
+        6
+      ],
+      "gain": 0.135,
+      "pan": -0.08,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.055,
+      "variant": 1
+    },
+    {
+      "eventId": "b4-element-0",
+      "scene": 3,
+      "frame": 124,
+      "subject": "INTAKE → OUTREACH / product element 1",
+      "cue": "pop",
+      "gain": 0.24,
+      "pan": -0.25,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.18,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 0
+    },
+    {
+      "eventId": "b4-element-1",
+      "scene": 3,
+      "frame": 128,
+      "subject": "INTAKE → OUTREACH / product element 2",
+      "cue": "pop_double",
+      "gain": 0.2,
+      "pan": 0.22,
+      "pulseFrames": [
+        0,
+        4
+      ],
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.18,
+      "variant": 1
+    },
+    {
+      "eventId": "b4-bridge",
+      "scene": 4,
+      "frame": 169,
+      "leadFrames": 5,
+      "cue": "riser",
+      "direction": "out",
+      "durationSeconds": 0.3333333333333333,
+      "gain": 0.17,
+      "pan": 0,
+      "subject": "expand into beat 5",
+      "pulseFrames": [
+        0
+      ],
+      "variant": 1
+    },
+    {
+      "eventId": "b5-enter",
+      "scene": 4,
+      "subject": "SMS.",
+      "frame": 177,
+      "cue": "impact",
+      "gain": 0.42,
+      "pan": 0,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.31,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 3
+    },
+    {
+      "eventId": "b5-bridge",
+      "scene": 5,
+      "frame": 225,
+      "leadFrames": 5,
+      "cue": "swipe_down",
+      "direction": "left",
+      "durationSeconds": 0.3333333333333333,
+      "gain": 0.1,
+      "pan": -0.31,
+      "subject": "push into beat 6",
+      "pulseFrames": [
+        0
+      ],
+      "variant": 1
+    },
+    {
+      "eventId": "b6-enter",
+      "scene": 5,
+      "subject": "EMAIL.",
+      "frame": 229,
+      "cue": "type_cluster",
+      "pulseFrames": [
+        0
+      ],
+      "gain": 0.135,
+      "pan": -0.08,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.055,
+      "variant": 2
+    },
+    {
+      "eventId": "b6-element-1",
+      "scene": 5,
+      "frame": 240,
+      "subject": "EMAIL TRIGGERED / product element 2",
+      "cue": "pop",
+      "gain": 0.24,
+      "pan": 0.22,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.18,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 3
+    },
+    {
+      "eventId": "b6-element-2",
+      "scene": 5,
+      "frame": 246,
+      "subject": "EMAIL TRIGGERED / product element 3",
+      "cue": "tick",
+      "gain": 0.23,
+      "pan": 0.02,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.06,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 3
+    },
+    {
+      "eventId": "b6-bridge",
+      "scene": 6,
+      "frame": 281,
+      "leadFrames": 5,
+      "cue": "swipe_down",
+      "direction": "left",
+      "durationSeconds": 0.3333333333333333,
+      "gain": 0.1,
+      "pan": -0.31,
+      "subject": "push into beat 7",
+      "pulseFrames": [
+        0
+      ],
+      "variant": 2
+    },
+    {
+      "eventId": "b7-enter",
+      "scene": 6,
+      "subject": "CALL ATTEMPT.",
+      "frame": 285,
+      "cue": "type_cluster",
+      "pulseFrames": [
+        0,
+        3
+      ],
+      "gain": 0.135,
+      "pan": -0.08,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.055,
+      "variant": 2
+    },
+    {
+      "eventId": "b7-element-0",
+      "scene": 6,
+      "frame": 292,
+      "subject": "OUTBOUND ATTEMPT / product element 1",
+      "cue": "pop",
+      "gain": 0.24,
+      "pan": -0.25,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.18,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 1
+    },
+    {
+      "eventId": "b7-element-2",
+      "scene": 6,
+      "frame": 302,
+      "subject": "OUTBOUND ATTEMPT / product element 3",
+      "cue": "tick",
+      "gain": 0.23,
+      "pan": 0.02,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.06,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 0
+    },
+    {
+      "eventId": "b7-bridge",
+      "scene": 7,
+      "frame": 338,
+      "leadFrames": 5,
+      "cue": "riser",
+      "direction": "out",
+      "durationSeconds": 0.3333333333333333,
+      "gain": 0.17,
+      "pan": 0,
+      "subject": "expand into beat 8",
+      "pulseFrames": [
+        0
+      ],
+      "variant": 1
+    },
+    {
+      "eventId": "b8-enter",
+      "scene": 7,
+      "subject": "STILL UNBOOKED?",
+      "frame": 348,
+      "cue": "bass_tap",
+      "gain": 0.33,
+      "pan": 0,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.21,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 3
+    },
+    {
+      "eventId": "b8-bridge",
+      "scene": 8,
+      "frame": 394,
+      "leadFrames": 5,
+      "cue": "swipe_up",
+      "direction": "up",
+      "durationSeconds": 0.3333333333333333,
+      "gain": 0.14,
+      "pan": 0,
+      "subject": "rise into beat 9",
+      "pulseFrames": [
+        0
+      ],
+      "variant": 3
+    },
+    {
+      "eventId": "b9-enter",
+      "scene": 8,
+      "subject": "15 MINUTES.",
+      "frame": 398,
+      "cue": "type_cluster",
+      "pulseFrames": [
+        0,
+        3
+      ],
+      "gain": 0.135,
+      "pan": -0.08,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.055,
+      "variant": 3
+    },
+    {
+      "eventId": "b9-element-1",
+      "scene": 8,
+      "frame": 409,
+      "subject": "IF STILL UNBOOKED / product element 2",
+      "cue": "tick",
+      "gain": 0.23,
+      "pan": 0.22,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.06,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 0
+    },
+    {
+      "eventId": "b9-bridge",
+      "scene": 9,
+      "frame": 450,
+      "leadFrames": 5,
+      "cue": "riser",
+      "direction": "out",
+      "durationSeconds": 0.3333333333333333,
+      "gain": 0.17,
+      "pan": 0,
+      "subject": "expand into beat 10",
+      "pulseFrames": [
+        0
+      ],
+      "variant": 1
+    },
+    {
+      "eventId": "b10-enter",
+      "scene": 9,
+      "subject": "60 MINUTES.",
+      "frame": 454,
+      "cue": "type_cluster",
+      "pulseFrames": [
+        0,
+        3
+      ],
+      "gain": 0.135,
+      "pan": -0.08,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.055,
+      "variant": 0
+    },
+    {
+      "eventId": "b10-element-1",
+      "scene": 9,
+      "frame": 465,
+      "subject": "IF STILL UNBOOKED / product element 2",
+      "cue": "bass_tap",
+      "gain": 0.23,
+      "pan": 0.22,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.21,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 0
+    },
+    {
+      "eventId": "b10-bridge",
+      "scene": 10,
+      "frame": 506,
+      "leadFrames": 5,
+      "cue": "swipe_down",
+      "direction": "left",
+      "durationSeconds": 0.3333333333333333,
+      "gain": 0.1,
+      "pan": -0.31,
+      "subject": "push into beat 11",
+      "pulseFrames": [
+        0
+      ],
+      "variant": 2
+    },
+    {
+      "eventId": "b11-enter",
+      "scene": 10,
+      "subject": "24 HOURS.",
+      "frame": 510,
+      "cue": "type_cluster",
+      "pulseFrames": [
+        0,
+        3
+      ],
+      "gain": 0.135,
+      "pan": -0.08,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.055,
+      "variant": 2
+    },
+    {
+      "eventId": "b11-element-1",
+      "scene": 10,
+      "frame": 521,
+      "subject": "IF STILL UNBOOKED / product element 2",
+      "cue": "snap",
+      "gain": 0.25,
+      "pan": 0.22,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.13,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 1
+    },
+    {
+      "eventId": "b11-bridge",
+      "scene": 11,
+      "frame": 563,
+      "leadFrames": 5,
+      "cue": "swipe_down",
+      "direction": "left",
+      "durationSeconds": 0.3333333333333333,
+      "gain": 0.1,
+      "pan": -0.31,
+      "subject": "push into beat 12",
+      "pulseFrames": [
+        0
+      ],
+      "variant": 2
+    },
+    {
+      "eventId": "b12-enter",
+      "scene": 11,
+      "subject": "KEEP NURTURING.",
+      "frame": 573,
+      "cue": "snap",
+      "gain": 0.33,
+      "pan": 0,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.13,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 0
+    },
+    {
+      "eventId": "b12-bridge",
+      "scene": 12,
+      "frame": 675,
+      "leadFrames": 5,
+      "cue": "riser",
+      "direction": "out",
+      "durationSeconds": 0.3333333333333333,
+      "gain": 0.17,
+      "pan": 0,
+      "subject": "expand into beat 13",
+      "pulseFrames": [
+        0
+      ],
+      "variant": 1
+    },
+    {
+      "eventId": "b13-enter",
+      "scene": 12,
+      "subject": "BOOKING. DETAILS PREFILLED.",
+      "frame": 679,
+      "cue": "type_cluster",
+      "pulseFrames": [
+        0,
+        3,
+        6
+      ],
+      "gain": 0.135,
+      "pan": -0.08,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.055,
+      "variant": 0
+    },
+    {
+      "eventId": "b13-element-0",
+      "scene": 12,
+      "frame": 686,
+      "subject": "PREFILLED BOOKING LINK / product element 1",
+      "cue": "pop",
+      "gain": 0.24,
+      "pan": -0.25,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.18,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 3
+    },
+    {
+      "eventId": "b13-element-2",
+      "scene": 12,
+      "frame": 694,
+      "subject": "PREFILLED BOOKING LINK / product element 3",
+      "cue": "tick",
+      "gain": 0.23,
+      "pan": 0.02,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.06,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 1
+    },
+    {
+      "eventId": "b13-element-4",
+      "scene": 12,
+      "frame": 703,
+      "subject": "PREFILLED BOOKING LINK / product element 5",
+      "cue": "snap",
+      "gain": 0.25,
+      "pan": 0.18,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.13,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 3
+    },
+    {
+      "eventId": "b13-bridge",
+      "scene": 13,
+      "frame": 788,
+      "leadFrames": 5,
+      "cue": "swipe_up",
+      "direction": "up",
+      "durationSeconds": 0.3333333333333333,
+      "gain": 0.25,
+      "pan": 0,
+      "subject": "rise into beat 14",
+      "pulseFrames": [
+        0
+      ],
+      "variant": 3
+    },
+    {
+      "eventId": "b14-enter",
+      "scene": 13,
+      "subject": "Nested contour reveal",
+      "frame": 788,
+      "cue": "bass_tap",
+      "gain": 0.17,
+      "pan": 0,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.21,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 0
+    },
+    {
+      "eventId": "b14-logo",
+      "scene": 13,
+      "frame": 800,
+      "cue": "impact",
+      "gain": 0.35,
+      "subject": "Faceted A",
+      "pan": 0,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.31,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 3
+    },
+    {
+      "eventId": "b14-wordmark",
+      "scene": 13,
+      "frame": 813,
+      "cue": "snap",
+      "gain": 0.18,
+      "subject": "Automation ERA",
+      "pan": 0,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.13,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 2
+    },
+    {
+      "eventId": "b14-cta",
+      "scene": 13,
+      "frame": 830,
+      "cue": "shimmer",
+      "gain": 0.33,
+      "subject": "CTA, URL and underline",
+      "pan": 0,
+      "direction": "center",
+      "leadFrames": 0,
+      "durationSeconds": 0.74,
+      "pulseFrames": [
+        0
+      ],
+      "variant": 3
+    }
+  ]
+}

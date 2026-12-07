@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "styleVersion": "2.0.0",
+  "references": {
+    "visual": "https://www.youtube.com/watch?v=13Bxi3lYCbk",
+    "sound": "https://www.youtube.com/watch?v=13Bxi3lYCbk",
+    "optionalContinuity": "https://www.youtube.com/watch?v=OqCt5XbN36Y",
+    "scope": "Whole Apollo film: typography, card fields, product close-ups, transformations, contrast; audio interpretation original, not transcribed."
+  },
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "durationSeconds": 30,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "sfxEnabled": true,
+    "musicMode": "original-electronic-when-delegated",
+    "voiceoverMode": "none"
+  },
+  "timingSeconds": {
+    "hookBy": 1,
+    "visualBeatRange": [
+      0.8,
+      2
+    ],
+    "uiReadBeatRange": [
+      1.5,
+      2.6
+    ],
+    "transitionRange": [
+      0.2,
+      0.47
+    ],
+    "ctaHoldRange": [
+      1.6,
+      2.5
+    ]
+  },
+  "layout": {
+    "baseWidth": 1920,
+    "baseHeight": 1080,
+    "titlePxRange": [
+      150,
+      300
+    ],
+    "bodyPxRange": [
+      44,
+      64
+    ],
+    "labelPxRange": [
+      28,
+      38
+    ],
+    "cardRadiusPxRange": [
+      28,
+      48
+    ],
+    "landscapeSafeMarginFraction": 0.06,
+    "portraitTextSafeWidthFraction": 0.8,
+    "heroWordPxRange": [
+      280,
+      500
+    ]
+  },
+  "motion": {
+    "easing": {
+      "arrival": [
+        0.16,
+        1,
+        0.3,
+        1
+      ],
+      "travel": [
+        0.65,
+        0,
+        0.35,
+        1
+      ],
+      "linear": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    "sharedAnchorRequired": true,
+    "globalCameraClock": true,
+    "blurOnlyDuringTravel": true,
+    "largeObjectOvershoot": true,
+    "maximumOvershootScale": 1.045,
+    "popupStaggerFrames": [
+      2,
+      4
+    ],
+    "typeStaggerFrames": [
+      2,
+      4
+    ],
+    "recipes": "animation-recipes.json"
+  },
+  "transitions": [
+    "shared-element",
+    "line-follow",
+    "container-expand",
+    "camera-follow",
+    "shape-morph",
+    "type-match",
+    "occlusion-wipe"
+  ],
+  "audio": {
+    "profile": "apollo-energy-original",
+    "seed": 42,
+    "intensity": "energetic",
+    "sampleRate": 48000,
+    "channels": 2,
+    "optionalMusicBpmRange": [
+      124,
+      136
+    ],
+    "sfxKinds": [
+      "pop",
+      "tick",
+      "snap",
+      "swipe",
+      "impact",
+      "shimmer",
+      "riser",
+      "type_cluster"
+    ],
+    "defaultMusicBpm": 128
+  },
+  "note": "Timing, geometry, easing, and audio recipes are authored implementation defaults, not measurements of the reference films. Explicit user input takes priority.",
+  "compositionCoverage": {
+    "minimumFamiliesPer30s": 3,
+    "minimumTypeTreatmentsPer30s": 3,
+    "minimumLargeProductCloseups": 2,
+    "minimumContrastPeaks": 1,
+    "targetVisualBeatsPer30s": [
+      14,
+      18
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Automation ERA Motion V2"
+  short_description: "Apollo V2 kinetic motion and original sound"
+  default_prompt: "Use $automationera-motion-v2 to make a 15-second vertical product promo."

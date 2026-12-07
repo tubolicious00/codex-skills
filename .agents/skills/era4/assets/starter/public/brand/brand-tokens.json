@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "styleVersion": "2.0.0",
+  "name": "Automation ERA",
+  "source": "https://automationera.netlify.app/",
+  "capturedOn": "2026-12-06",
+  "colors": {
+    "background": "#090B0E",
+    "backgroundBase": "#0E1115",
+    "surface": "#15181E",
+    "surfaceRaised": "#22272F",
+    "surfaceAlternate": "#141A22",
+    "primary": "#C91D2B",
+    "text": "#E7EBEF",
+    "textOnPrimary": "#F9FAFB",
+    "textSecondary": "#AAB3C0",
+    "border": "#272C34",
+    "logoSlate": "#171E26"
+  },
+  "typography": {
+    "display": {
+      "family": "Space Grotesk",
+      "weight": 700
+    },
+    "body": {
+      "family": "Space Grotesk",
+      "weight": 400
+    },
+    "label": {
+      "family": "JetBrains Mono",
+      "weight": 400
+    },
+    "fontManifest": "../fonts/font-manifest.json"
+  },
+  "logo": {
+    "file": "automation-era-brand.svg",
+    "viewBox": [
+      0,
+      0,
+      940,
+      840
+    ],
+    "preserveAspectRatio": true,
+    "preserveInternalColors": true,
+    "wordmark": "Automation ERA",
+    "sha256": "2dd156f993f2e511018d7432f7bb8c7747ba584c40042194ad5f206cb975459e"
+  },
+  "policy": {
+    "projectOverridesAllowed": true,
+    "refreshOnlyWhenRequested": true,
+    "colorsFrom": "Verified website CSS and logo",
+    "roleMapping": "Authored video defaults"
+  }
+}

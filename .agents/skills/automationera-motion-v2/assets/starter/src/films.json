@@ -1,0 +1,757 @@
+[
+  {
+    "id": "solar-speed-to-lead",
+    "film": 1,
+    "title": "Solar Speed to Lead Response System",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "totalFrames": 900,
+    "scenes": [
+      {
+        "start": 0,
+        "end": 28,
+        "headline": "LEAD. LANDED.",
+        "label": "FORM RECEIVED",
+        "layout": "roll",
+        "theme": "dark",
+        "board": "Oversized word-stagger type rises through per-word masks, with a thematic icon and graphic rule.",
+        "bridge": "push: 23–34"
+      },
+      {
+        "start": 28,
+        "end": 56,
+        "headline": "MOVE.",
+        "label": "RESPONSE FLOW",
+        "layout": "punch",
+        "theme": "red",
+        "board": "Oversized headline lands with a compact overshoot; concentric rings and graphic marks support the type.",
+        "bridge": "expand: 51–62"
+      },
+      {
+        "start": 56,
+        "end": 113,
+        "headline": "ONE FORM.",
+        "label": "GOHIGHLEVEL",
+        "layout": "product",
+        "theme": "dark",
+        "board": "Large solar inquiry form, abstract lead fields, submit popup and expanding signal rings. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+        "bridge": "rise: 108–119"
+      },
+      {
+        "start": 113,
+        "end": 169,
+        "headline": "TRIGGER THE RESPONSE.",
+        "label": "INTAKE → OUTREACH",
+        "layout": "product",
+        "theme": "light",
+        "board": "Three independently arriving SMS, email and call-attempt cards linked by a crimson rail. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+        "bridge": "expand: 164–175"
+      },
+      {
+        "start": 169,
+        "end": 225,
+        "headline": "SMS.",
+        "label": "MESSAGE TRIGGERED",
+        "layout": "punch",
+        "theme": "red",
+        "board": "Oversized headline lands with a compact overshoot; concentric rings and graphic marks support the type.",
+        "bridge": "push: 220–231"
+      },
+      {
+        "start": 225,
+        "end": 281,
+        "headline": "EMAIL.",
+        "label": "EMAIL TRIGGERED",
+        "layout": "product",
+        "theme": "dark",
+        "board": "Large email-response card layered over the prior SMS card, with an email-triggered pill. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+        "bridge": "push: 276–287"
+      },
+      {
+        "start": 281,
+        "end": 338,
+        "headline": "CALL ATTEMPT.",
+        "label": "OUTBOUND ATTEMPT",
+        "layout": "product",
+        "theme": "dark",
+        "board": "Large call-attempt card with a phone symbol, signal rings and outbound-attempt wording. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+        "bridge": "expand: 333–344"
+      },
+      {
+        "start": 338,
+        "end": 394,
+        "headline": "STILL UNBOOKED?",
+        "label": "CONDITIONAL FOLLOW-UP",
+        "layout": "echo",
+        "theme": "light",
+        "board": "Repeated headline rows fill the frame; the central phrase lands inside a high-contrast rounded band.",
+        "bridge": "rise: 389–400"
+      },
+      {
+        "start": 394,
+        "end": 450,
+        "headline": "15 MINUTES.",
+        "label": "IF STILL UNBOOKED",
+        "layout": "product",
+        "theme": "dark",
+        "board": "15-minute clock and three-row escalation tower; conditional unbooked status remains visible. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+        "bridge": "expand: 445–456"
+      },
+      {
+        "start": 450,
+        "end": 506,
+        "headline": "60 MINUTES.",
+        "label": "IF STILL UNBOOKED",
+        "layout": "product",
+        "theme": "red",
+        "board": "60-minute clock and three-row escalation tower; conditional unbooked status remains visible. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+        "bridge": "push: 501–512"
+      },
+      {
+        "start": 506,
+        "end": 563,
+        "headline": "24 HOURS.",
+        "label": "IF STILL UNBOOKED",
+        "layout": "product",
+        "theme": "dark",
+        "board": "24-hour clock and three-row escalation tower; conditional unbooked status remains visible. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+        "bridge": "push: 558–569"
+      },
+      {
+        "start": 563,
+        "end": 675,
+        "headline": "KEEP NURTURING.",
+        "label": "UNRESPONSIVE → NURTURE",
+        "layout": "echo",
+        "theme": "red",
+        "board": "Repeated headline rows fill the frame; the central phrase lands inside a high-contrast rounded band.",
+        "bridge": "expand: 670–681"
+      },
+      {
+        "start": 675,
+        "end": 788,
+        "headline": "BOOKING. DETAILS PREFILLED.",
+        "label": "PREFILLED BOOKING LINK",
+        "layout": "product",
+        "theme": "dark",
+        "board": "Large booking-link card, independently arriving prefilled fields and booking-link button. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+        "bridge": "rise: 783–794"
+      },
+      {
+        "start": 788,
+        "end": 900,
+        "headline": "BUILD YOUR NEXT MOVE.",
+        "label": "AUTOMATION ERA",
+        "layout": "outro",
+        "theme": "dark",
+        "board": "Official faceted A symbol, masked Automation ERA wordmark, CTA and URL resolve over nested contour frames.",
+        "bridge": "End of film"
+      }
+    ]
+  },
+  {
+    "id": "car-rental-booking",
+    "film": 2,
+    "title": "Car Rental Booking System",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "totalFrames": 900,
+    "scenes": [
+      {
+        "start": 0,
+        "end": 28,
+        "headline": "DATES. CHOSEN.",
+        "label": "RENTAL REQUEST",
+        "layout": "roll",
+        "theme": "light",
+        "board": "Oversized word-stagger type rises through per-word masks, with a thematic icon and graphic rule.",
+        "bridge": "expand: 23–34"
+      },
+      {
+        "start": 28,
+        "end": 56,
+        "headline": "CAR. AVAILABLE?",
+        "label": "CHECK THE REQUEST",
+        "layout": "punch",
+        "theme": "dark",
+        "board": "Oversized headline lands with a compact overshoot; concentric rings and graphic marks support the type.",
+        "bridge": "rise: 51–62"
+      },
+      {
+        "start": 56,
+        "end": 113,
+        "headline": "CHECK THE VEHICLE.",
+        "label": "REQUESTED VEHICLE",
+        "layout": "product",
+        "theme": "dark",
+        "board": "Requested-vehicle card and large car symbol connect to an availability-check panel. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+        "bridge": "expand: 108–119"
+      },
+      {
+        "start": 113,
+        "end": 169,
+        "headline": "CHECK THE DATES.",
+        "label": "REQUESTED DATES",
+        "layout": "product",
+        "theme": "dark",
+        "board": "Two split-flap date tiles show the requested start and end dates. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+        "bridge": "push: 164–175"
+      },
+      {
+        "start": 169,
+        "end": 225,
+        "headline": "NOT AVAILABLE?",
+        "label": "UNAVAILABLE BRANCH",
+        "layout": "echo",
+        "theme": "red",
+        "board": "Repeated headline rows fill the frame; the central phrase lands inside a high-contrast rounded band.",
+        "bridge": "push: 220–231"
+      },
+      {
+        "start": 225,
+        "end": 281,
+        "headline": "SUGGEST ALTERNATIVES.",
+        "label": "ALTERNATIVE OPTIONS",
+        "layout": "product",
+        "theme": "dark",
+        "board": "Two large alternative cards offer another vehicle or different dates. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+        "bridge": "expand: 276–287"
+      },
+      {
+        "start": 281,
+        "end": 338,
+        "headline": "CHECK AGAIN.",
+        "label": "AVAILABILITY RECHECK",
+        "layout": "product",
+        "theme": "light",
+        "board": "Alternative-request ticket follows a curved recheck rail into an availability panel. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+        "bridge": "rise: 333–344"
+      },
+      {
+        "start": 338,
+        "end": 394,
+        "headline": "FOUND A MATCH.",
+        "label": "ILLUSTRATIVE AVAILABLE PATH",
+        "layout": "punch",
+        "theme": "red",
+        "board": "Oversized headline lands with a compact overshoot; concentric rings and graphic marks support the type.",
+        "bridge": "expand: 389–400"
+      },
+      {
+        "start": 394,
+        "end": 450,
+        "headline": "CONFIRM THE BOOKING.",
+        "label": "CUSTOMER CONFIRMATION",
+        "layout": "product",
+        "theme": "dark",
+        "board": "Booking-confirmation ticket, confirmation pill and independent check badge. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+        "bridge": "push: 445–456"
+      },
+      {
+        "start": 450,
+        "end": 506,
+        "headline": "ADD TO CALENDAR.",
+        "label": "GOOGLE CALENDAR",
+        "layout": "product",
+        "theme": "dark",
+        "board": "Google Calendar closeup with a rental-booking event popping into its grid. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+        "bridge": "push: 501–512"
+      },
+      {
+        "start": 506,
+        "end": 563,
+        "headline": "LOG IN SHEETS.",
+        "label": "GOOGLE SHEETS",
+        "layout": "product",
+        "theme": "dark",
+        "board": "Google Sheets closeup with a highlighted booking row and recorded status. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+        "bridge": "expand: 558–569"
+      },
+      {
+        "start": 563,
+        "end": 675,
+        "headline": "ONE CONNECTED FLOW.",
+        "label": "MAKE.COM",
+        "layout": "echo",
+        "theme": "light",
+        "board": "Repeated headline rows fill the frame; the central phrase lands inside a high-contrast rounded band.",
+        "bridge": "rise: 670–681"
+      },
+      {
+        "start": 675,
+        "end": 788,
+        "headline": "FROM REQUEST TO RECORD.",
+        "label": "BOOKING FLOW",
+        "layout": "product",
+        "theme": "dark",
+        "board": "Request, confirmation and recorded-result cards share a connected rail. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+        "bridge": "expand: 783–794"
+      },
+      {
+        "start": 788,
+        "end": 900,
+        "headline": "AUTOMATE YOUR BOOKINGS.",
+        "label": "AUTOMATION ERA",
+        "layout": "outro",
+        "theme": "dark",
+        "board": "Official faceted A symbol, masked Automation ERA wordmark, CTA and URL resolve over nested contour frames.",
+        "bridge": "End of film"
+      }
+    ]
+  },
+  {
+    "id": "customer-reengagement",
+    "film": 3,
+    "title": "Automated Multi-Touch Re-Engagement System",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "totalFrames": 900,
+    "scenes": [
+      {
+        "start": 0,
+        "end": 28,
+        "headline": "GONE QUIET?",
+        "label": "INACTIVE CUSTOMERS",
+        "layout": "echo",
+        "theme": "dark",
+        "board": "Repeated headline rows fill the frame; the central phrase lands inside a high-contrast rounded band.",
+        "bridge": "rise: 23–34"
+      },
+      {
+        "start": 28,
+        "end": 56,
+        "headline": "SAY HELLO.",
+        "label": "RE-ENGAGEMENT",
+        "layout": "roll",
+        "theme": "red",
+        "board": "Oversized word-stagger type rises through per-word masks, with a thematic icon and graphic rule.",
+        "bridge": "expand: 51–62"
+      },
+      {
+        "start": 56,
+        "end": 113,
+        "headline": "FIND INACTIVE CUSTOMERS.",
+        "label": "ECOMMERCE",
+        "layout": "product",
+        "theme": "dark",
+        "board": "Three illustrative inactive-customer cards arrive independently. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+        "bridge": "push: 108–119"
+      },
+      {
+        "start": 113,
+        "end": 169,
+        "headline": "FIVE TOUCHPOINTS.",
+        "label": "FIVE-STAGE SEQUENCE",
+        "layout": "product",
+        "theme": "dark",
+        "board": "Five numbered stage cards orbit a central personalized-follow-up panel. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+        "bridge": "push: 164–175"
+      },
+      {
+        "start": 169,
+        "end": 225,
+        "headline": "AI WRITES.",
+        "label": "AI EMAIL CREATION",
+        "layout": "punch",
+        "theme": "light",
+        "board": "Oversized headline lands with a compact overshoot; concentric rings and graphic marks support the type.",
+        "bridge": "expand: 220–231"
+      },
+      {
+        "start": 225,
+        "end": 281,
+        "headline": "PERSONALIZED EMAILS.",
+        "label": "EACH TOUCHPOINT",
+        "layout": "product",
+        "theme": "dark",
+        "board": "Large AI email panel receives an illustrative customer token and generated text bars. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+        "bridge": "rise: 276–287"
+      },
+      {
+        "start": 281,
+        "end": 338,
+        "headline": "STAGE ONE.",
+        "label": "01 / 05",
+        "layout": "product",
+        "theme": "dark",
+        "board": "Five-position email orbit highlights stage 01. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+        "bridge": "expand: 333–344"
+      },
+      {
+        "start": 338,
+        "end": 394,
+        "headline": "TWO. THREE.",
+        "label": "02 → 03",
+        "layout": "product",
+        "theme": "red",
+        "board": "Five-position email orbit indexes from stage 02 to stage 03. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+        "bridge": "push: 389–400"
+      },
+      {
+        "start": 394,
+        "end": 450,
+        "headline": "FOUR. FIVE.",
+        "label": "04 → 05",
+        "layout": "product",
+        "theme": "dark",
+        "board": "Five-position email orbit indexes from stage 04 to stage 05. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+        "bridge": "push: 445–456"
+      },
+      {
+        "start": 450,
+        "end": 506,
+        "headline": "TRACK EVERY TOUCH.",
+        "label": "OUTREACH STATUS",
+        "layout": "roll",
+        "theme": "light",
+        "board": "Oversized word-stagger type rises through per-word masks, with a thematic icon and graphic rule.",
+        "bridge": "expand: 501–512"
+      },
+      {
+        "start": 506,
+        "end": 563,
+        "headline": "STATUS. RECORDED.",
+        "label": "AUTOMATIC TRACKING",
+        "layout": "product",
+        "theme": "dark",
+        "board": "Large outreach-status sheet records all five sequence stages. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+        "bridge": "rise: 558–569"
+      },
+      {
+        "start": 563,
+        "end": 675,
+        "headline": "FOLLOW-UP. IN MOTION.",
+        "label": "MAKE.COM",
+        "layout": "echo",
+        "theme": "red",
+        "board": "Repeated headline rows fill the frame; the central phrase lands inside a high-contrast rounded band.",
+        "bridge": "expand: 670–681"
+      },
+      {
+        "start": 675,
+        "end": 788,
+        "headline": "A SEQUENCE WITH MEMORY.",
+        "label": "OUTREACH STATUS SAVED",
+        "layout": "product",
+        "theme": "dark",
+        "board": "Five stage pills feed a large saved-outreach-status card. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+        "bridge": "push: 783–794"
+      },
+      {
+        "start": 788,
+        "end": 900,
+        "headline": "RECONNECT WITH AUTOMATION.",
+        "label": "AUTOMATION ERA",
+        "layout": "outro",
+        "theme": "dark",
+        "board": "Official faceted A symbol, masked Automation ERA wordmark, CTA and URL resolve over nested contour frames.",
+        "bridge": "End of film"
+      }
+    ]
+  },
+  {
+    "id": "website-ai-chatbot",
+    "film": 4,
+    "title": "Website AI Chatbot Agent",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "totalFrames": 900,
+    "scenes": [
+      {
+        "start": 0,
+        "end": 28,
+        "headline": "QUESTIONS?",
+        "label": "WEBSITE CONVERSATION",
+        "layout": "roll",
+        "theme": "red",
+        "board": "Oversized word-stagger type rises through per-word masks, with a thematic icon and graphic rule.",
+        "bridge": "expand: 23–34"
+      },
+      {
+        "start": 28,
+        "end": 56,
+        "headline": "ANSWERS.",
+        "label": "AI CHATBOT",
+        "layout": "punch",
+        "theme": "dark",
+        "board": "Oversized headline lands with a compact overshoot; concentric rings and graphic marks support the type.",
+        "bridge": "push: 51–62"
+      },
+      {
+        "start": 56,
+        "end": 113,
+        "headline": "START A CONVERSATION.",
+        "label": "CHAT OPEN",
+        "layout": "product",
+        "theme": "dark",
+        "board": "Large individual visitor and AI response bubbles arrive with spring motion. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+        "bridge": "push: 108–119"
+      },
+      {
+        "start": 113,
+        "end": 169,
+        "headline": "ANSWER THE QUESTION.",
+        "label": "INQUIRIES",
+        "layout": "product",
+        "theme": "light",
+        "board": "Inquiry bubble connects to a large AI-response bubble. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+        "bridge": "expand: 164–175"
+      },
+      {
+        "start": 169,
+        "end": 225,
+        "headline": "EXPLAIN YOUR SERVICES.",
+        "label": "SERVICE DETAILS",
+        "layout": "product",
+        "theme": "dark",
+        "board": "Three service-description cards arrive independently in an offset composition. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+        "bridge": "rise: 220–231"
+      },
+      {
+        "start": 225,
+        "end": 281,
+        "headline": "HANDLE THE HESITATION.",
+        "label": "OBJECTIONS",
+        "layout": "echo",
+        "theme": "red",
+        "board": "Repeated headline rows fill the frame; the central phrase lands inside a high-contrast rounded band.",
+        "bridge": "expand: 276–287"
+      },
+      {
+        "start": 281,
+        "end": 338,
+        "headline": "KEEP THE CHAT MOVING.",
+        "label": "CONVERSATIONAL CAPTURE",
+        "layout": "product",
+        "theme": "dark",
+        "board": "Four alternating visitor and chatbot bubbles stack diagonally. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+        "bridge": "push: 333–344"
+      },
+      {
+        "start": 338,
+        "end": 394,
+        "headline": "CAPTURE LEAD DETAILS.",
+        "label": "LEAD CAPTURE",
+        "layout": "product",
+        "theme": "dark",
+        "board": "Conversation bubble connects to a large lead-details card with illustrative fields. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+        "bridge": "push: 389–400"
+      },
+      {
+        "start": 394,
+        "end": 450,
+        "headline": "DETAILS. ORGANIZED.",
+        "label": "LEAD DETAILS",
+        "layout": "punch",
+        "theme": "light",
+        "board": "Oversized headline lands with a compact overshoot; concentric rings and graphic marks support the type.",
+        "bridge": "expand: 445–456"
+      },
+      {
+        "start": 450,
+        "end": 506,
+        "headline": "ROUTE THE LEAD.",
+        "label": "MAKE.COM",
+        "layout": "product",
+        "theme": "dark",
+        "board": "Lead-details panel routes through a large arrow into a Google Sheets panel. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+        "bridge": "rise: 501–512"
+      },
+      {
+        "start": 506,
+        "end": 563,
+        "headline": "SAVE TO GOOGLE SHEETS.",
+        "label": "RECORD SAVED",
+        "layout": "product",
+        "theme": "dark",
+        "board": "Google Sheets closeup receives a highlighted captured-lead row. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+        "bridge": "expand: 558–569"
+      },
+      {
+        "start": 563,
+        "end": 675,
+        "headline": "ALERT THE OWNER.",
+        "label": "EMAIL NOTIFICATION",
+        "layout": "product",
+        "theme": "dark",
+        "board": "Large owner email alert announces a captured lead; reminder badge pops independently. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+        "bridge": "push: 670–681"
+      },
+      {
+        "start": 675,
+        "end": 788,
+        "headline": "CONVERSATION. NOW A LEAD.",
+        "label": "CHAT → CAPTURE → ALERT",
+        "layout": "roll",
+        "theme": "red",
+        "board": "Oversized word-stagger type rises through per-word masks, with a thematic icon and graphic rule.",
+        "bridge": "push: 783–794"
+      },
+      {
+        "start": 788,
+        "end": 900,
+        "headline": "LET YOUR SITE RESPOND.",
+        "label": "AUTOMATION ERA",
+        "layout": "outro",
+        "theme": "dark",
+        "board": "Official faceted A symbol, masked Automation ERA wordmark, CTA and URL resolve over nested contour frames.",
+        "bridge": "End of film"
+      }
+    ]
+  },
+  {
+    "id": "game-event-tracker",
+    "film": 5,
+    "title": "Automated Game Event Tracker",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "totalFrames": 900,
+    "scenes": [
+      {
+        "start": 0,
+        "end": 28,
+        "headline": "EVENT DROP.",
+        "label": "GAME EVENTS",
+        "layout": "punch",
+        "theme": "dark",
+        "board": "Oversized headline lands with a compact overshoot; concentric rings and graphic marks support the type.",
+        "bridge": "push: 23–34"
+      },
+      {
+        "start": 28,
+        "end": 56,
+        "headline": "CATCH THE DATES.",
+        "label": "DATE EXTRACTION",
+        "layout": "roll",
+        "theme": "red",
+        "board": "Oversized word-stagger type rises through per-word masks, with a thematic icon and graphic rule.",
+        "bridge": "push: 51–62"
+      },
+      {
+        "start": 56,
+        "end": 113,
+        "headline": "CHECK THE EVENTS PAGE.",
+        "label": "PAGE CHECK",
+        "layout": "product",
+        "theme": "dark",
+        "board": "Large events-page illustration is scanned, with a daily-page-check pill. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+        "bridge": "expand: 108–119"
+      },
+      {
+        "start": 113,
+        "end": 169,
+        "headline": "EVERY DAY.",
+        "label": "DAILY CHECK",
+        "layout": "echo",
+        "theme": "light",
+        "board": "Repeated headline rows fill the frame; the central phrase lands inside a high-contrast rounded band.",
+        "bridge": "rise: 164–175"
+      },
+      {
+        "start": 169,
+        "end": 225,
+        "headline": "AI READS THE DATES.",
+        "label": "AI EXTRACTION",
+        "layout": "product",
+        "theme": "dark",
+        "board": "Scanned events page feeds separate AI-extracted start-date and end-date cards. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+        "bridge": "expand: 220–231"
+      },
+      {
+        "start": 225,
+        "end": 281,
+        "headline": "START.",
+        "label": "START DATE",
+        "layout": "punch",
+        "theme": "red",
+        "board": "Oversized headline lands with a compact overshoot; concentric rings and graphic marks support the type.",
+        "bridge": "push: 276–287"
+      },
+      {
+        "start": 281,
+        "end": 338,
+        "headline": "END.",
+        "label": "END DATE",
+        "layout": "roll",
+        "theme": "dark",
+        "board": "Oversized word-stagger type rises through per-word masks, with a thematic icon and graphic rule.",
+        "bridge": "push: 333–344"
+      },
+      {
+        "start": 338,
+        "end": 394,
+        "headline": "CREATE CALENDAR ENTRIES.",
+        "label": "GOOGLE CALENDAR",
+        "layout": "product",
+        "theme": "dark",
+        "board": "Event-date card feeds a Google Calendar mosaic. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+        "bridge": "expand: 389–400"
+      },
+      {
+        "start": 394,
+        "end": 450,
+        "headline": "COLOR BY EVENT TYPE.",
+        "label": "EVENT TYPES",
+        "layout": "product",
+        "theme": "light",
+        "board": "Three event-type cards use crimson, near-black and pale tones with explicit type labels. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+        "bridge": "rise: 445–456"
+      },
+      {
+        "start": 450,
+        "end": 506,
+        "headline": "SET THE REMINDERS.",
+        "label": "EVENT REMINDERS",
+        "layout": "product",
+        "theme": "dark",
+        "board": "Calendar event contains start and end fields beside a separate reminder popup. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+        "bridge": "expand: 501–512"
+      },
+      {
+        "start": 506,
+        "end": 563,
+        "headline": "DATES. ON YOUR CALENDAR.",
+        "label": "EVENTS ORGANIZED",
+        "layout": "product",
+        "theme": "dark",
+        "board": "Large calendar mosaic displays event entries, distinct types and reminder badges. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+        "bridge": "push: 558–569"
+      },
+      {
+        "start": 563,
+        "end": 675,
+        "headline": "CHECK AGAIN TOMORROW.",
+        "label": "DAILY WORKFLOW",
+        "layout": "echo",
+        "theme": "red",
+        "board": "Repeated headline rows fill the frame; the central phrase lands inside a high-contrast rounded band.",
+        "bridge": "push: 670–681"
+      },
+      {
+        "start": 675,
+        "end": 788,
+        "headline": "THE SCHEDULE KEEPS MOVING.",
+        "label": "PAGE → DATES → CALENDAR",
+        "layout": "product",
+        "theme": "dark",
+        "board": "Events page, AI start/end extraction and calendar result share a connected composition. Word-stagger headline above the UI; subtle 1.8% product push-in on the global frame clock.",
+        "bridge": "expand: 783–794"
+      },
+      {
+        "start": 788,
+        "end": 900,
+        "headline": "AUTOMATE THE NEXT DROP.",
+        "label": "AUTOMATION ERA",
+        "layout": "outro",
+        "theme": "dark",
+        "board": "Official faceted A symbol, masked Automation ERA wordmark, CTA and URL resolve over nested contour frames.",
+        "bridge": "End of film"
+      }
+    ]
+  }
+]

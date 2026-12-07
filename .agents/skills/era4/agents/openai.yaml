@@ -1,0 +1,4 @@
+interface:
+  display_name: "ERA4"
+  short_description: "Recreate the five Apollo V2 motion benchmarks"
+  default_prompt: "Use $era4 with my topic, script, ordered scenes, durations, and timing."
