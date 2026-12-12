@@ -1,0 +1,4 @@
+interface:
+  display_name: "Motion Style Skill Builder"
+  short_description: "Build a reusable skill from a motion reference"
+  default_prompt: "Use $motion-style-skill-builder to turn my reference video into a reusable Codex motion graphics skill."
