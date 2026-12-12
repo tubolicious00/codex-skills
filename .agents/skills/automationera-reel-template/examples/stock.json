@@ -1,0 +1,156 @@
+{
+  "title": "What will run out first?",
+  "topic": "A fictional inventory dashboard that puts low stock in view.",
+  "scenes": [
+    {
+      "kind": "headline",
+      "duration": 3.5,
+      "label": "INVENTORY",
+      "lines": [
+        "What will run",
+        "out first?"
+      ],
+      "icon": "box",
+      "tone": "dark",
+      "script": "Which item will run out first?",
+      "read": {
+        "in": 0,
+        "out": 1.9,
+        "delay": 0.08
+      }
+    },
+    {
+      "kind": "stack",
+      "duration": 5,
+      "label": "THE PROBLEM",
+      "lines": [
+        "Three stores.",
+        "Three counts."
+      ],
+      "cards": [
+        {
+          "label": "DOWNTOWN",
+          "value": "32 in stock",
+          "icon": "box"
+        },
+        {
+          "label": "WEST SIDE",
+          "value": "14 in stock",
+          "icon": "box"
+        },
+        {
+          "label": "RIVERSIDE",
+          "value": "2 left",
+          "icon": "box"
+        }
+      ],
+      "tone": "light",
+      "script": "Three stores. Three stock counts. And one shelf that's nearly empty.",
+      "read": {
+        "in": 2.11,
+        "out": 6.93,
+        "delay": 0.12
+      }
+    },
+    {
+      "kind": "route",
+      "duration": 4,
+      "label": "ONE SHARED VIEW",
+      "lines": [
+        "One dashboard."
+      ],
+      "nodes": [
+        "Downtown",
+        "West Side",
+        "Riverside"
+      ],
+      "target": "Stock dashboard",
+      "icons": [
+        "box",
+        "box",
+        "box"
+      ],
+      "tone": "crimson",
+      "script": "Every stock update feeds one dashboard.",
+      "read": {
+        "in": 7.15,
+        "out": 9.45,
+        "delay": 0.2
+      }
+    },
+    {
+      "kind": "metric",
+      "duration": 5,
+      "label": "RIVERSIDE",
+      "lines": [
+        "Low stock",
+        "moves to the top."
+      ],
+      "from": 14,
+      "to": 2,
+      "unit": "left",
+      "status": "LOW STOCK",
+      "tone": "dark",
+      "script": "The numbers change. Low stock moves to the top.",
+      "read": {
+        "in": 9.45,
+        "out": 12.21,
+        "delay": 0.2
+      }
+    },
+    {
+      "kind": "typing",
+      "duration": 5,
+      "label": "TEAM NOTE",
+      "lines": [
+        "Check the count",
+        "before reordering."
+      ],
+      "typed": [
+        "Check the shelf.",
+        "Then review the reorder."
+      ],
+      "tone": "crimson",
+      "script": "The team can check the count and decide what to reorder.",
+      "read": {
+        "in": 12.21,
+        "out": 14.88,
+        "delay": 0.2
+      }
+    },
+    {
+      "kind": "cta",
+      "duration": 5.5,
+      "label": "LET'S TALK",
+      "lines": [
+        "See what’s",
+        "running low."
+      ],
+      "keyword": "STOCK",
+      "tone": "light",
+      "script": "Want a clearer view of your stock? Message me the word STOCK.",
+      "read": {
+        "in": 15.19,
+        "out": 18.18,
+        "delay": 0.2
+      }
+    },
+    {
+      "kind": "headline",
+      "duration": 2,
+      "label": "",
+      "lines": [
+        "Take one",
+        "more look."
+      ],
+      "icon": "box",
+      "tone": "dark",
+      "script": "Take one more look.",
+      "read": {
+        "in": 18.41,
+        "out": 19.52,
+        "delay": 0.2
+      }
+    }
+  ]
+}

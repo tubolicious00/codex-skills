@@ -1,0 +1,37 @@
+{
+  "duration": 30,
+  "frames": 1800,
+  "size": [
+    540,
+    960
+  ],
+  "fps": 60,
+  "video_seam_mad": 0.6742901234567901,
+  "opening_adjacent_mad": 0.3316769547325103,
+  "audio_seam_step": 0.0038357225712388754,
+  "voice": "Sebastian / ElevenLabs v4",
+  "caption_track": "eng",
+  "example": "Seven-scene inventory dashboard",
+  "checks": {
+    "duration": "30.00s",
+    "aspect": "9:16",
+    "resolution": "540x960",
+    "fps": "60",
+    "vfr": "constant",
+    "video codec": "h264",
+    "colour": "bt709/bt709",
+    "file size": "3.7 MB",
+    "audio": "aac 2ch 48000Hz",
+    "subtitles": "1 (eng)",
+    "loudness": "-14.0 LUFS",
+    "true peak": "-2.0 dBTP",
+    "black": "0% black",
+    "frozen": "longest 3.5s: 5.05-6.00s, 6.00-8.53s, 10.02-12.52s, 21.75-22.53s, 23.97-24.52s ...",
+    "first frame": "luma 31, spread 33.5",
+    "flashes": "0",
+    "frame timing": "0 missing in 0 gaps (1800 frames, usual step 16.7 ms)",
+    "silence": "0% silent",
+    "dropouts": "0"
+  },
+  "proof_note": "540\u00d7960 review render. The production default is 1080\u00d71920."
+}

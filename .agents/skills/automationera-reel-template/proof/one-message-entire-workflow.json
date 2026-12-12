@@ -1,0 +1,184 @@
+{
+  "title": "One Message. An Entire Workflow.",
+  "verified_on": "2026-12-12",
+  "source": "Automation ERA - One Message/episode.json",
+  "final": "outputs/one-message-entire-workflow.mp4",
+  "original": "Automation ERA - One Message/exports/one-message-entire-workflow.mp4",
+  "contact_sheet": "Automation ERA - One Message/review/final-beats.jpg",
+  "hyperframes_check": "passed",
+  "video_and_audio": {
+    "file": "one-message-entire-workflow.mp4",
+    "sha256": "68f1f27ec1edba25248bc08fd2ea184d0ec74dbd5becd17f2b7ac8bac59fee51",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "duration": 30.0,
+    "video_seconds": 30.0,
+    "pixel_format": "yuv420p",
+    "frames": 900,
+    "boundary_mae": 0.5213,
+    "neighbors_mae": [
+      0.389,
+      0.3888,
+      0.3817,
+      0.5213,
+      0.4053,
+      0.4293,
+      0.5301
+    ],
+    "identical_frames": 0,
+    "largest_moves": [
+      [
+        98,
+        39.77
+      ],
+      [
+        749,
+        38.8
+      ],
+      [
+        591,
+        38.35
+      ],
+      [
+        748,
+        38.0
+      ],
+      [
+        644,
+        35.49
+      ],
+      [
+        643,
+        35.08
+      ],
+      [
+        99,
+        32.56
+      ],
+      [
+        97,
+        32.24
+      ],
+      [
+        592,
+        31.03
+      ],
+      [
+        593,
+        29.47
+      ],
+      [
+        594,
+        28.71
+      ],
+      [
+        642,
+        28.19
+      ],
+      [
+        747,
+        27.6
+      ],
+      [
+        595,
+        26.86
+      ],
+      [
+        174,
+        26.54
+      ]
+    ],
+    "luminance": [
+      28.5,
+      240.21
+    ],
+    "audio_seconds": 30.0,
+    "audio_codec": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "playable_samples": 1440000,
+    "sample_peak_db": -2.617,
+    "audio_join_step": 0.004519,
+    "head_rms": 0.38402,
+    "tail_rms": 0.077947
+  },
+  "conceptual_loop": {
+    "equal": true,
+    "equalAfterSeeking": true,
+    "sha256": "8b185cca4cf1fe738f288468b03fcde4bec6e178782e086dcaf9a919e7cdeb46",
+    "errors": []
+  },
+  "three_pass_picture_review": {
+    "seconds": 90,
+    "frames": 2700,
+    "dropped": 20,
+    "waits": [
+      0,
+      0.4437,
+      47.0348
+    ],
+    "seams": [
+      [
+        29.9,
+        35
+      ],
+      [
+        29.933333,
+        28
+      ],
+      [
+        29.966667,
+        35
+      ],
+      [
+        30,
+        35
+      ],
+      [
+        30.033333,
+        35
+      ],
+      [
+        30.066667,
+        35
+      ],
+      [
+        30.1,
+        28
+      ],
+      [
+        59.9,
+        28
+      ],
+      [
+        59.933333,
+        35
+      ],
+      [
+        59.966667,
+        35
+      ],
+      [
+        60,
+        35
+      ],
+      [
+        60.033333,
+        35
+      ],
+      [
+        60.066667,
+        28
+      ],
+      [
+        60.1,
+        35
+      ]
+    ]
+  },
+  "integrated_loudness_lufs": -13.9,
+  "true_peak_dbtp": -2.6,
+  "narration": "ElevenLabs declined Sebastian v4 generation because the available credits were below the per-take cost. The master uses original music and sound effects. The exact script is in NARRATION.md."
+}

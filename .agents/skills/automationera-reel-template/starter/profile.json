@@ -1,0 +1,22 @@
+{
+  "name": "Automation ERA",
+  "seconds": 30,
+  "fps": 60,
+  "bpm": 120,
+  "colors": {
+    "ink": "#0E1115",
+    "brand": "#C91D2B",
+    "glint": "#FF5962",
+    "paper": "#F1F3F6",
+    "text": "#E7EBEF",
+    "edge": "#93202B"
+  },
+  "narrator": {
+    "provider": "ElevenLabs",
+    "name": "Sebastian",
+    "voice_id": "CPs397O3uFoJBBgEwAcs",
+    "model_id": "eleven_v4",
+    "language": "en",
+    "direction": "Brisk, conversational, curious opening, confident explanation, upbeat CTA. Generate new narration for every episode."
+  }
+}

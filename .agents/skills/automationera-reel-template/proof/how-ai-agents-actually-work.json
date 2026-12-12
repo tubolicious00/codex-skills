@@ -1,0 +1,17 @@
+{
+  "title": "How AI Agents Actually Work",
+  "project": "Automation ERA - How AI Agents Actually Work",
+  "master": "Automation ERA - How AI Agents Actually Work/renders/how-ai-agents-actually-work.mp4",
+  "publishedCopy": "outputs/how-ai-agents-actually-work.mp4",
+  "fps": 30,
+  "frames": 900,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "duration": 30,
+  "production": "HyperFrames 0.10.22, original 120 BPM score and sound effects, captioned script",
+  "voice": "Sebastian audition excluded because ElevenLabs reported the Free plan",
+  "validated": "Three decoded repetitions and safe-area source samples",
+  "report": "Automation ERA - How AI Agents Actually Work/review/decoded-report.json"
+}

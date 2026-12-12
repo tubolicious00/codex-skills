@@ -1,0 +1,27 @@
+1
+00:00:00,080 --> 00:00:01,980
+Which item will run out first?
+
+2
+00:00:03,620 --> 00:00:08,440
+Three stores. Three stock counts. And one shelf that's nearly empty.
+
+3
+00:00:08,700 --> 00:00:11,000
+Every stock update feeds one dashboard.
+
+4
+00:00:12,700 --> 00:00:15,460
+The numbers change. Low stock moves to the top.
+
+5
+00:00:17,700 --> 00:00:20,370
+The team can check the count and decide what to reorder.
+
+6
+00:00:22,700 --> 00:00:25,690
+Want a clearer view of your stock? Message me the word STOCK.
+
+7
+00:00:28,200 --> 00:00:29,310
+Take one more look.
