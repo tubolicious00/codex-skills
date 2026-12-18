@@ -1,0 +1,14 @@
+{
+  "name": "Automation ERA",
+  "seconds": 30,
+  "fps": 60,
+  "bpm": 120,
+  "colors": {
+    "ink": "#0E1115",
+    "brand": "#C91D2B",
+    "glint": "#FF5962",
+    "paper": "#F1F3F6",
+    "text": "#E7EBEF",
+    "edge": "#93202B"
+  }
+}

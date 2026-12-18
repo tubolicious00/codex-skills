@@ -1,0 +1,16 @@
+{
+  "families": [
+    {
+      "family": "Space Grotesk",
+      "source": "https://github.com/floriankarsten/space-grotesk",
+      "license": "SpaceGrotesk-OFL.txt",
+      "files": {"500": "SpaceGrotesk-500.ttf", "700": "SpaceGrotesk-700.ttf"}
+    },
+    {
+      "family": "JetBrains Mono",
+      "source": "https://github.com/JetBrains/JetBrainsMono",
+      "license": "JetBrainsMono-OFL.txt",
+      "files": {"400": "JetBrainsMono-400.ttf"}
+    }
+  ]
+}

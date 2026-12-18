@@ -1,0 +1,121 @@
+{
+  "title": "What will run out first?",
+  "topic": "A fictional inventory dashboard that puts low stock in view.",
+  "scenes": [
+    {
+      "kind": "headline",
+      "duration": 3.5,
+      "label": "RIVERSIDE SHELF",
+      "lines": [
+        "What will run",
+        "out first?"
+      ],
+      "icon": "box",
+      "tone": "dark",
+      "script": "Which item will run out first?"
+    },
+    {
+      "kind": "stack",
+      "duration": 5,
+      "label": "THE PROBLEM",
+      "lines": [
+        "Three stores.",
+        "Three counts."
+      ],
+      "cards": [
+        {
+          "label": "DOWNTOWN",
+          "value": "32 in stock",
+          "icon": "box"
+        },
+        {
+          "label": "WEST SIDE",
+          "value": "14 in stock",
+          "icon": "box"
+        },
+        {
+          "label": "RIVERSIDE",
+          "value": "2 left",
+          "icon": "box"
+        }
+      ],
+      "tone": "light",
+      "script": "Three stores. Three stock counts. And one shelf that's nearly empty."
+    },
+    {
+      "kind": "route",
+      "duration": 4,
+      "label": "ONE SHARED VIEW",
+      "lines": [
+        "One dashboard."
+      ],
+      "nodes": [
+        "Downtown",
+        "West Side",
+        "Riverside"
+      ],
+      "target": "Stock dashboard",
+      "icons": [
+        "box",
+        "box",
+        "box"
+      ],
+      "tone": "crimson",
+      "script": "Every stock update feeds one dashboard."
+    },
+    {
+      "kind": "metric",
+      "duration": 5,
+      "label": "RIVERSIDE",
+      "lines": [
+        "Low stock",
+        "moves to the top."
+      ],
+      "from": 14,
+      "to": 2,
+      "unit": "left",
+      "status": "LOW STOCK",
+      "tone": "dark",
+      "script": "The numbers change. Low stock moves to the top."
+    },
+    {
+      "kind": "typing",
+      "duration": 5,
+      "label": "TEAM NOTE",
+      "lines": [
+        "Check the count",
+        "before reordering."
+      ],
+      "typed": [
+        "Check the shelf.",
+        "Then review the reorder."
+      ],
+      "tone": "crimson",
+      "script": "The team can check the count and decide what to reorder."
+    },
+    {
+      "kind": "headline",
+      "duration": 5.5,
+      "label": "RIVERSIDE SHELF",
+      "lines": [
+        "2 left.",
+        "Check this shelf."
+      ],
+      "icon": "box",
+      "tone": "light",
+      "script": "Riverside has two left. The team knows which shelf to check first."
+    },
+    {
+      "kind": "headline",
+      "duration": 2,
+      "label": "",
+      "lines": [
+        "Stock changes",
+        "again."
+      ],
+      "icon": "box",
+      "tone": "dark",
+      "script": "Then stock changes again."
+    }
+  ]
+}
