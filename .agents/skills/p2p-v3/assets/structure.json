@@ -1,0 +1,456 @@
+[
+  {
+    "at": 0.0,
+    "layout": "reading",
+    "paper": true,
+    "section": "THE REPEAT TEST",
+    "transition": "cut",
+    "swipe": 1.3,
+    "beats": [
+      [
+        0,
+        "",
+        "20 m",
+        0,
+        236,
+        834,
+        "hook"
+      ],
+      [
+        1.3,
+        "you measure",
+        "again.",
+        0.42,
+        158,
+        405
+      ],
+      [
+        2.8,
+        "",
+        "20 m",
+        0,
+        236,
+        834,
+        "hook"
+      ]
+    ],
+    "art": {
+      "tape": {},
+      "full": {},
+      "return": {},
+      "ridge": {}
+    },
+    "tags": [
+      "READING   /   01",
+      "READING   /   02"
+    ]
+  },
+  {
+    "at": 4.23,
+    "layout": "question",
+    "paper": false,
+    "section": "THE REPEAT TEST",
+    "transition": "zoom",
+    "swipe": null,
+    "beats": [
+      [
+        0,
+        "could both readings",
+        "be wrong?",
+        1,
+        151,
+        397
+      ]
+    ],
+    "art": {
+      "eye": {}
+    },
+    "echo": "wrong?"
+  },
+  {
+    "at": 6.83,
+    "layout": "yes",
+    "paper": true,
+    "section": "THE REPEAT TEST",
+    "transition": "slam",
+    "swipe": null,
+    "beats": [
+      [
+        0,
+        "",
+        "yes.",
+        0,
+        284,
+        990,
+        "answer"
+      ]
+    ],
+    "art": {
+      "aerial": {},
+      "ridge": {}
+    },
+    "tags": [
+      "SAME DISTANCE  /  WRONG START",
+      "R E P E A T   T E S T"
+    ]
+  },
+  {
+    "at": 8.04,
+    "layout": "offset",
+    "paper": false,
+    "section": "STARTING POINT",
+    "transition": "zoom",
+    "swipe": null,
+    "beats": [
+      [
+        0,
+        "start from the",
+        "wrong point,",
+        0.62,
+        134,
+        405
+      ],
+      [
+        1.61,
+        "and you can make",
+        "the same mistake",
+        0.41,
+        101,
+        412
+      ],
+      [
+        3.04,
+        "",
+        "twice.",
+        0,
+        217,
+        532,
+        "band"
+      ]
+    ],
+    "art": {
+      "aerial": {}
+    },
+    "value": "20 m"
+  },
+  {
+    "at": 12.3,
+    "layout": "engineers",
+    "paper": true,
+    "section": "SURVEY ACCURACY",
+    "transition": "zoom",
+    "swipe": null,
+    "beats": [
+      [
+        0,
+        "so how do",
+        "geodetic",
+        0.53,
+        144,
+        396,
+        "third",
+        "engineers",
+        1.07
+      ]
+    ],
+    "art": {
+      "profile": {},
+      "ridge": {}
+    }
+  },
+  {
+    "at": 14.16,
+    "layout": "accuracy",
+    "paper": false,
+    "section": "SURVEY ACCURACY",
+    "transition": "slam",
+    "swipe": null,
+    "beats": [
+      [
+        0,
+        "check for",
+        "accuracy?",
+        0.45,
+        164,
+        388
+      ]
+    ],
+    "art": {
+      "station": {},
+      "ridge": {}
+    },
+    "echo": "accuracy"
+  },
+  {
+    "at": 15.98,
+    "layout": "control",
+    "paper": true,
+    "section": "CONTROL POINTS",
+    "transition": "zoom",
+    "swipe": null,
+    "beats": [
+      [
+        0,
+        "they start with",
+        "control points,",
+        0.75,
+        119,
+        397
+      ]
+    ],
+    "art": {
+      "mark": {},
+      "aerial": {}
+    },
+    "echo": "CONTROL"
+  },
+  {
+    "at": 18.08,
+    "layout": "coordinates",
+    "paper": false,
+    "section": "CONTROL POINTS",
+    "transition": "slam",
+    "swipe": null,
+    "beats": [
+      [
+        0,
+        "markers with",
+        "known coordinates.",
+        0.62,
+        95,
+        411
+      ]
+    ],
+    "art": {
+      "mark": {},
+      "aerial": {}
+    }
+  },
+  {
+    "at": 20.37,
+    "layout": "leveling",
+    "paper": true,
+    "section": "INSTRUMENT SETUP",
+    "transition": "zoom",
+    "swipe": 1.02,
+    "beats": [
+      [
+        0,
+        "they center",
+        "and level",
+        0.77,
+        137,
+        357,
+        "tail",
+        "the instrument,",
+        1.28
+      ]
+    ],
+    "art": {
+      "station": {},
+      "level": {},
+      "aerial": {},
+      "ridge": {}
+    }
+  },
+  {
+    "at": 22.72,
+    "layout": "aim",
+    "paper": false,
+    "section": "ORIENTATION",
+    "transition": "zoom",
+    "swipe": null,
+    "beats": [
+      [
+        0,
+        "then aim at",
+        "another known point",
+        0.46,
+        90,
+        417
+      ],
+      [
+        1.59,
+        "to check the",
+        "direction.",
+        0.4,
+        146,
+        396
+      ]
+    ],
+    "art": {
+      "prism": {},
+      "full": {},
+      "ridge": {}
+    }
+  },
+  {
+    "at": 26.04,
+    "layout": "baseline",
+    "paper": false,
+    "section": "INDEPENDENT CHECK",
+    "transition": "zoom",
+    "swipe": null,
+    "beats": [
+      [
+        0,
+        "next, they measure",
+        "the same corner",
+        1.05,
+        115,
+        395
+      ],
+      [
+        2.15,
+        "from a",
+        "different position.",
+        0.32,
+        102,
+        406
+      ]
+    ],
+    "art": {
+      "stationA": {},
+      "stationB": {},
+      "aerial": {}
+    }
+  },
+  {
+    "at": 30.1,
+    "layout": "compare",
+    "paper": true,
+    "section": "COMPARE THE RESULTS",
+    "transition": "zoom",
+    "swipe": null,
+    "beats": [
+      [
+        0,
+        "do the two locations",
+        "agree",
+        0.86,
+        160,
+        407
+      ],
+      [
+        1.61,
+        "within the allowed",
+        "tolerance?",
+        0.56,
+        132,
+        410
+      ]
+    ],
+    "art": {
+      "aerial": {}
+    }
+  },
+  {
+    "at": 33.82,
+    "layout": "gap",
+    "paper": false,
+    "section": "COMPARE THE RESULTS",
+    "transition": "slam",
+    "swipe": null,
+    "beats": [
+      [
+        0,
+        "if the gap is",
+        "too big,",
+        0.61,
+        155,
+        394
+      ]
+    ],
+    "art": {
+      "aerial": {}
+    }
+  },
+  {
+    "at": 35.4,
+    "layout": "check",
+    "paper": true,
+    "section": "FIELD CHECK",
+    "transition": "zoom",
+    "swipe": 1.01,
+    "beats": [
+      [
+        0,
+        "they",
+        "investigate",
+        0.15,
+        140,
+        413
+      ],
+      [
+        1.01,
+        "and measure",
+        "again.",
+        0.38,
+        165,
+        412
+      ]
+    ],
+    "art": {
+      "woman": {},
+      "profile": {},
+      "ridge": {}
+    }
+  },
+  {
+    "at": 38.0,
+    "layout": "catchIt",
+    "paper": false,
+    "section": "FINAL REVIEW",
+    "transition": "slam",
+    "swipe": null,
+    "beats": [
+      [
+        0,
+        "that’s how they",
+        "catch a mistake",
+        0.52,
+        118,
+        398
+      ]
+    ],
+    "art": {
+      "house": {},
+      "aerial": {},
+      "ridge": {}
+    },
+    "echo": "check"
+  },
+  {
+    "at": 39.51,
+    "layout": "plan",
+    "paper": true,
+    "section": "FINAL REVIEW",
+    "transition": "zoom",
+    "swipe": null,
+    "beats": [
+      [
+        0,
+        "before it reaches",
+        "your plan.",
+        0.78,
+        147,
+        402
+      ]
+    ],
+    "art": {
+      "plan": {},
+      "hand": {},
+      "aerial": {}
+    }
+  },
+  {
+    "at": 41.5,
+    "layout": "end",
+    "paper": false,
+    "section": "",
+    "transition": "zoom",
+    "swipe": null,
+    "beats": [],
+    "art": {}
+  }
+]

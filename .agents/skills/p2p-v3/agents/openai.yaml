@@ -1,0 +1,4 @@
+interface:
+  display_name: "Point to Point • V3"
+  short_description: "Create survey reels with V2 camera moves and Fenrir narration"
+  default_prompt: "Use $p2p-v3 to make my topic into a 45-second Point to Point reel with fresh cutouts, the approved zooms and swipes, Fenrir, and no illustration or scale disclaimers. Run all checks."

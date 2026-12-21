@@ -1,0 +1,161 @@
+{
+  "frames": 1350,
+  "events": [
+    {
+      "kind": "swipe",
+      "contact": 39,
+      "expected": 40,
+      "observed": 40,
+      "delta": 71.35,
+      "ok": true
+    },
+    {
+      "kind": "zoom",
+      "contact": 127,
+      "expected": 127,
+      "observed": 127,
+      "delta": 91.97,
+      "ok": true
+    },
+    {
+      "kind": "slam",
+      "contact": 205,
+      "expected": 205,
+      "observed": 205,
+      "delta": 192.07,
+      "ok": true
+    },
+    {
+      "kind": "zoom",
+      "contact": 242,
+      "expected": 242,
+      "observed": 242,
+      "delta": 130.42,
+      "ok": true
+    },
+    {
+      "kind": "zoom",
+      "contact": 369,
+      "expected": 369,
+      "observed": 369,
+      "delta": 108.34,
+      "ok": true
+    },
+    {
+      "kind": "slam",
+      "contact": 425,
+      "expected": 425,
+      "observed": 425,
+      "delta": 130.78,
+      "ok": true
+    },
+    {
+      "kind": "zoom",
+      "contact": 480,
+      "expected": 480,
+      "observed": 480,
+      "delta": 158.89,
+      "ok": true
+    },
+    {
+      "kind": "slam",
+      "contact": 543,
+      "expected": 543,
+      "observed": 543,
+      "delta": 157.44,
+      "ok": true
+    },
+    {
+      "kind": "zoom",
+      "contact": 612,
+      "expected": 612,
+      "observed": 612,
+      "delta": 143.74,
+      "ok": true
+    },
+    {
+      "kind": "swipe",
+      "contact": 642,
+      "expected": 642,
+      "observed": 642,
+      "delta": 59.9,
+      "ok": true
+    },
+    {
+      "kind": "zoom",
+      "contact": 682,
+      "expected": 682,
+      "observed": 682,
+      "delta": 105.17,
+      "ok": true
+    },
+    {
+      "kind": "zoom",
+      "contact": 782,
+      "expected": 782,
+      "observed": 782,
+      "delta": 22.31,
+      "ok": true
+    },
+    {
+      "kind": "zoom",
+      "contact": 903,
+      "expected": 903,
+      "observed": 903,
+      "delta": 134.74,
+      "ok": true
+    },
+    {
+      "kind": "slam",
+      "contact": 1015,
+      "expected": 1015,
+      "observed": 1015,
+      "delta": 152.26,
+      "ok": true
+    },
+    {
+      "kind": "zoom",
+      "contact": 1062,
+      "expected": 1062,
+      "observed": 1062,
+      "delta": 115.78,
+      "ok": true
+    },
+    {
+      "kind": "swipe",
+      "contact": 1093,
+      "expected": 1093,
+      "observed": 1093,
+      "delta": 40.24,
+      "ok": true
+    },
+    {
+      "kind": "slam",
+      "contact": 1140,
+      "expected": 1140,
+      "observed": 1140,
+      "delta": 126.61,
+      "ok": true
+    },
+    {
+      "kind": "zoom",
+      "contact": 1186,
+      "expected": 1186,
+      "observed": 1186,
+      "delta": 118.63,
+      "ok": true
+    },
+    {
+      "kind": "zoom",
+      "contact": 1245,
+      "expected": 1245,
+      "observed": 1245,
+      "delta": 96.41,
+      "ok": true
+    }
+  ],
+  "matched": 19,
+  "logo_correlation": 0.99755,
+  "max_red_fraction": 0.00184,
+  "issues": []
+}

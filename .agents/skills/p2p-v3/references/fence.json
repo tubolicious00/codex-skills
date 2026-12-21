@@ -1,0 +1,666 @@
+[
+  {
+    "at": 0.0,
+    "layout": "reading",
+    "paper": true,
+    "section": "THE FENCE TEST",
+    "transition": "cut",
+    "swipe": 1.3,
+    "beats": [
+      [
+        0,
+        "",
+        "a fence.",
+        0,
+        170,
+        820,
+        "hook"
+      ],
+      [
+        1.3,
+        "you see",
+        "a line.",
+        0.42,
+        158,
+        405
+      ],
+      [
+        2.8,
+        "",
+        "your line?",
+        0,
+        148,
+        820,
+        "hook"
+      ]
+    ],
+    "art": {
+      "tape": {},
+      "full": {},
+      "return": {},
+      "ridge": {}
+    },
+    "tags": [
+      "VISIBLE EDGE",
+      "PROPERTY LIMIT"
+    ],
+    "ruler": false,
+    "pedestal": [
+      "FENCE",
+      "POST",
+      "EDGE",
+      "POST"
+    ]
+  },
+  {
+    "at": 4.23,
+    "layout": "question",
+    "paper": false,
+    "section": "THE FENCE TEST",
+    "transition": "zoom",
+    "swipe": null,
+    "beats": [
+      [
+        0,
+        "does it mark",
+        "your boundary?",
+        0.89,
+        114,
+        397
+      ]
+    ],
+    "art": {
+      "eye": {}
+    },
+    "echo": "boundary"
+  },
+  {
+    "at": 6.83,
+    "layout": "yes",
+    "paper": true,
+    "section": "THE FENCE TEST",
+    "transition": "slam",
+    "swipe": null,
+    "beats": [
+      [
+        0,
+        "",
+        "maybe.",
+        0,
+        164,
+        985,
+        "answer"
+      ]
+    ],
+    "art": {
+      "aerial": {},
+      "ridge": {}
+    },
+    "tags": [
+      "CHECK THE EVIDENCE",
+      "F I E L D   N O T E"
+    ]
+  },
+  {
+    "at": 8.04,
+    "layout": "diagram",
+    "paper": false,
+    "section": "FENCE",
+    "transition": "zoom",
+    "swipe": null,
+    "beats": [
+      [
+        0,
+        "a builder might",
+        "set a fence",
+        0.55,
+        126,
+        414
+      ],
+      [
+        1.61,
+        "inside",
+        "the property",
+        0.39,
+        124,
+        414
+      ],
+      [
+        3.04,
+        "for",
+        "access.",
+        0.26,
+        129,
+        415
+      ]
+    ],
+    "art": {
+      "aerial": {}
+    },
+    "plot": [
+      [
+        230,
+        840
+      ],
+      [
+        806,
+        840
+      ],
+      [
+        806,
+        1410
+      ],
+      [
+        230,
+        1410
+      ]
+    ],
+    "links": [
+      [
+        [
+          660,
+          840
+        ],
+        [
+          660,
+          1410
+        ],
+        0.68,
+        "dashed"
+      ],
+      [
+        [
+          668,
+          1070
+        ],
+        [
+          798,
+          1070
+        ],
+        1.85,
+        "measure"
+      ]
+    ],
+    "notes": [
+      [
+        398,
+        1100,
+        "FENCE  →",
+        0.75
+      ],
+      [
+        520,
+        782,
+        "LOT EDGE",
+        0
+      ],
+      [
+        520,
+        1499,
+        "SOLID  /  LOT LIMIT",
+        1.8
+      ]
+    ],
+    "bands": [
+      [
+        660,
+        840,
+        146,
+        570,
+        1.61,
+        false
+      ]
+    ]
+  },
+  {
+    "at": 12.3,
+    "layout": "engineers",
+    "paper": true,
+    "section": "FIELD REVIEW",
+    "transition": "zoom",
+    "swipe": null,
+    "beats": [
+      [
+        0,
+        "so what does a",
+        "geodetic",
+        0.44,
+        144,
+        396,
+        "third",
+        "engineer",
+        1.02
+      ]
+    ],
+    "art": {
+      "profile": {},
+      "ridge": {}
+    }
+  },
+  {
+    "at": 14.16,
+    "layout": "poster",
+    "paper": false,
+    "section": "FIELD REVIEW",
+    "transition": "slam",
+    "swipe": null,
+    "beats": [
+      [
+        0,
+        "look for",
+        "on site?",
+        0.44,
+        119,
+        412
+      ]
+    ],
+    "art": {
+      "hero": {},
+      "aerial": {}
+    },
+    "focus": [
+      531,
+      1000,
+      97,
+      712,
+      827,
+      "MARK"
+    ],
+    "enter": 1
+  },
+  {
+    "at": 15.98,
+    "layout": "control",
+    "paper": true,
+    "section": "BOUNDARY EVIDENCE",
+    "transition": "zoom",
+    "swipe": null,
+    "beats": [
+      [
+        0,
+        "they look for",
+        "survey marks",
+        0.61,
+        118,
+        417
+      ]
+    ],
+    "art": {
+      "mark": {},
+      "aerial": {}
+    },
+    "echo": "MARKS"
+  },
+  {
+    "at": 18.08,
+    "layout": "poster",
+    "paper": false,
+    "section": "BOUNDARY EVIDENCE",
+    "transition": "slam",
+    "swipe": null,
+    "beats": [
+      [
+        0,
+        "and compare them",
+        "with records.",
+        0.44,
+        119,
+        412
+      ]
+    ],
+    "art": {
+      "hero": {},
+      "aerial": {}
+    },
+    "focus": [
+      540,
+      1150,
+      104,
+      712,
+      850,
+      "PLAN"
+    ],
+    "enter": -1
+  },
+  {
+    "at": 20.37,
+    "layout": "leveling",
+    "paper": true,
+    "section": "FIELDWORK",
+    "transition": "zoom",
+    "swipe": 1.02,
+    "beats": [
+      [
+        0,
+        "they set up",
+        "and level",
+        0.72,
+        135,
+        358,
+        "tail",
+        "the instrument,",
+        1.28
+      ]
+    ],
+    "art": {
+      "station": {},
+      "level": {},
+      "aerial": {},
+      "ridge": {}
+    }
+  },
+  {
+    "at": 22.72,
+    "layout": "aim",
+    "paper": false,
+    "section": "FIELDWORK",
+    "transition": "zoom",
+    "swipe": null,
+    "beats": [
+      [
+        0,
+        "sight a",
+        "known point,",
+        0.49,
+        119,
+        395
+      ],
+      [
+        1.59,
+        "then check",
+        "the direction.",
+        0.4,
+        116,
+        395
+      ]
+    ],
+    "art": {
+      "prism": {},
+      "full": {},
+      "ridge": {}
+    }
+  },
+  {
+    "at": 26.04,
+    "layout": "baseline",
+    "paper": false,
+    "section": "CHECK THE CORNER",
+    "transition": "zoom",
+    "swipe": null,
+    "beats": [
+      [
+        0,
+        "they can measure",
+        "a corner",
+        0.8,
+        131,
+        399
+      ],
+      [
+        2.15,
+        "from",
+        "two positions.",
+        0.28,
+        110,
+        420
+      ]
+    ],
+    "art": {
+      "stationA": {},
+      "stationB": {},
+      "aerial": {}
+    }
+  },
+  {
+    "at": 30.1,
+    "layout": "diagram",
+    "paper": true,
+    "section": "FENCE  /  COMPARISON",
+    "transition": "zoom",
+    "swipe": null,
+    "beats": [
+      [
+        0,
+        "now compare",
+        "the fence",
+        0.58,
+        140,
+        406
+      ],
+      [
+        1.61,
+        "with the",
+        "surveyed line.",
+        0.48,
+        112,
+        403
+      ]
+    ],
+    "art": {
+      "aerial": {}
+    },
+    "plot": [
+      [
+        230,
+        840
+      ],
+      [
+        806,
+        840
+      ],
+      [
+        806,
+        1410
+      ],
+      [
+        230,
+        1410
+      ]
+    ],
+    "links": [
+      [
+        [
+          660,
+          840
+        ],
+        [
+          660,
+          1410
+        ],
+        0.4,
+        "dashed"
+      ],
+      [
+        [
+          660,
+          1050
+        ],
+        [
+          806,
+          1050
+        ],
+        1.69,
+        "measure"
+      ]
+    ],
+    "notes": [
+      [
+        438,
+        1075,
+        "FENCE  →",
+        0.5
+      ],
+      [
+        526,
+        782,
+        "PLAN VIEW",
+        0
+      ],
+      [
+        530,
+        1490,
+        "SOLID  /  LOT LIMIT",
+        1.7
+      ]
+    ]
+  },
+  {
+    "at": 33.82,
+    "layout": "diagram",
+    "paper": false,
+    "section": "FENCE  /  COMPARISON",
+    "transition": "slam",
+    "swipe": null,
+    "beats": [
+      [
+        0,
+        "if they",
+        "disagree,",
+        0.43,
+        133,
+        403
+      ]
+    ],
+    "art": {
+      "aerial": {}
+    },
+    "plot": [
+      [
+        230,
+        840
+      ],
+      [
+        806,
+        840
+      ],
+      [
+        806,
+        1410
+      ],
+      [
+        230,
+        1410
+      ]
+    ],
+    "links": [
+      [
+        [
+          660,
+          840
+        ],
+        [
+          660,
+          1410
+        ],
+        0,
+        "dashed"
+      ]
+    ],
+    "notes": [
+      [
+        421,
+        1075,
+        "GAP  →",
+        0.4
+      ]
+    ],
+    "bands": [
+      [
+        660,
+        840,
+        146,
+        570,
+        0.32,
+        true
+      ]
+    ]
+  },
+  {
+    "at": 35.4,
+    "layout": "check",
+    "paper": true,
+    "section": "NEXT STEPS",
+    "transition": "zoom",
+    "swipe": 1.01,
+    "beats": [
+      [
+        0,
+        "ask",
+        "the engineer",
+        0.14,
+        121,
+        410
+      ],
+      [
+        1.01,
+        "to explain",
+        "the findings",
+        0.32,
+        127,
+        400
+      ]
+    ],
+    "art": {
+      "woman": {},
+      "profile": {},
+      "ridge": {}
+    }
+  },
+  {
+    "at": 38.0,
+    "layout": "catchIt",
+    "paper": false,
+    "section": "NEXT STEPS",
+    "transition": "slam",
+    "swipe": null,
+    "beats": [
+      [
+        0,
+        "before moving",
+        "the fence",
+        0.56,
+        117,
+        398
+      ]
+    ],
+    "art": {
+      "house": {},
+      "aerial": {},
+      "ridge": {}
+    },
+    "echo": "check"
+  },
+  {
+    "at": 39.51,
+    "layout": "plan",
+    "paper": true,
+    "section": "NEXT STEPS",
+    "transition": "zoom",
+    "swipe": null,
+    "beats": [
+      [
+        0,
+        "or building",
+        "a new one.",
+        0.6,
+        139,
+        410
+      ]
+    ],
+    "art": {
+      "plan": {},
+      "hand": {},
+      "aerial": {}
+    }
+  },
+  {
+    "at": 41.5,
+    "layout": "end",
+    "paper": false,
+    "section": "",
+    "transition": "zoom",
+    "swipe": null,
+    "beats": [],
+    "art": {}
+  }
+]

@@ -1,0 +1,157 @@
+{
+ "fps": 30,
+ "bpm": 105,
+ "total": 1350,
+ "events": [
+  {
+   "kind": "click",
+   "f": 7,
+   "id": "survey:click:0"
+  },
+  {
+   "kind": "whoosh",
+   "f": 38,
+   "id": "survey:whoosh:0"
+  },
+  {
+   "kind": "click",
+   "f": 91,
+   "id": "survey:click:1"
+  },
+  {
+   "kind": "whoosh",
+   "f": 126,
+   "id": "survey:whoosh:1"
+  },
+  {
+   "kind": "hit",
+   "f": 128,
+   "id": "survey:hit:0"
+  },
+  {
+   "kind": "hit",
+   "f": 207,
+   "id": "survey:hit:1"
+  },
+  {
+   "kind": "whoosh",
+   "f": 242,
+   "id": "survey:whoosh:2"
+  },
+  {
+   "kind": "click",
+   "f": 271,
+   "id": "survey:click:2"
+  },
+  {
+   "kind": "click",
+   "f": 337,
+   "id": "survey:click:3"
+  },
+  {
+   "kind": "whoosh",
+   "f": 370,
+   "id": "survey:whoosh:3"
+  },
+  {
+   "kind": "hit",
+   "f": 431,
+   "id": "survey:hit:2"
+  },
+  {
+   "kind": "whoosh",
+   "f": 480,
+   "id": "survey:whoosh:4"
+  },
+  {
+   "kind": "click",
+   "f": 513,
+   "id": "survey:click:4"
+  },
+  {
+   "kind": "click",
+   "f": 577,
+   "id": "survey:click:5"
+  },
+  {
+   "kind": "whoosh",
+   "f": 611,
+   "id": "survey:whoosh:5"
+  },
+  {
+   "kind": "click",
+   "f": 649,
+   "id": "survey:click:6"
+  },
+  {
+   "kind": "whoosh",
+   "f": 682,
+   "id": "survey:whoosh:6"
+  },
+  {
+   "kind": "click",
+   "f": 748,
+   "id": "survey:click:7"
+  },
+  {
+   "kind": "whoosh",
+   "f": 781,
+   "id": "survey:whoosh:7"
+  },
+  {
+   "kind": "hit",
+   "f": 784,
+   "id": "survey:hit:3"
+  },
+  {
+   "kind": "click",
+   "f": 832,
+   "id": "survey:click:8"
+  },
+  {
+   "kind": "click",
+   "f": 878,
+   "id": "survey:click:9"
+  },
+  {
+   "kind": "whoosh",
+   "f": 903,
+   "id": "survey:whoosh:8"
+  },
+  {
+   "kind": "hit",
+   "f": 1025,
+   "id": "survey:hit:4"
+  },
+  {
+   "kind": "click",
+   "f": 1042,
+   "id": "survey:click:10"
+  },
+  {
+   "kind": "whoosh",
+   "f": 1062,
+   "id": "survey:whoosh:9"
+  },
+  {
+   "kind": "click",
+   "f": 1111,
+   "id": "survey:click:11"
+  },
+  {
+   "kind": "whoosh",
+   "f": 1185,
+   "id": "survey:whoosh:10"
+  },
+  {
+   "kind": "whoosh",
+   "f": 1245,
+   "id": "survey:whoosh:11"
+  },
+  {
+   "kind": "bell",
+   "f": 1276,
+   "id": "survey:bell:0"
+  }
+ ]
+}
