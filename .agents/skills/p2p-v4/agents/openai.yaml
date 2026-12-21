@@ -1,0 +1,4 @@
+interface:
+  display_name: "Point to Point V4"
+  short_description: "Original visuals for every Point to Point surveying reel"
+  default_prompt: "Use $p2p-v4 to make a Point to Point reel with fresh, topic-specific visuals and the reference motion style."

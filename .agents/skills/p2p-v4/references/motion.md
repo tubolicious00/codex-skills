@@ -1,0 +1,8 @@
+# Compare the performance after the storyboard is original
+
+Use the bundled stage unchanged. Compare readability and pace with the owner frames only after authoring. A picture may change in every slot. The fixed close is the brand signature.
+
+* The 45 seconds contain 1,350 frames. The camera pushes in by up to 59% over the last 0.24 seconds before a zoom. The incoming picture settles from 127% over 0.26 seconds. A slam settles from 113% over 0.19 seconds. The swipe travels up to 403 pixels on either side of its contact over 0.19 seconds per side. Nine directional copies create the streak. Look for a clear change of picture during each swipe.
+* Preserve the alternating paper and midnight fields. Keep the owner mark and section furniture clear. Use the packaged Source Sans 3 at 430 for setups and Manrope at 800 for emphases. Watch delayed second lines, very short punches and third-line holds. Shorten the phrase before changing composition. Keep signal red to a tiny real error indicator.
+* Check the tracked detail against the actual feature at entrance, rest and exit. Trace from origin to destination. Keep the strongest feature clear of captions. A new camera angle alone does not establish a new idea. Vary silhouette, perspective, scene depth and the event being explained.
+* For final encoded review inspect out/qa/encoded/pairs-1.jpg through pairs-3.jpg and every move-*.jpg. Each strip spans frames −8, −4, −2, −1, contact, +1, +3, +8. Compare the measured 19 windows against measurements.json. The report checks timing within one frame of the measured peak, minimum change, light or dark field balance, red coverage and the 44-second logo. A pass still needs visual and audio review.
