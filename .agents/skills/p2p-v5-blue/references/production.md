@@ -1,0 +1,55 @@
+# Running P2P V5 Blue
+
+Use a short fresh project path outside the installed skill, especially under Windows. Run commands yourself. Replace K with the actual folder containing SKILL.md. Use Python 3.12 x64, FFmpeg and FFprobe on PATH and a local Chromium browser. Do not pip install into the skill itself. Standard PowerShell setup from the parent of the new job follows.
+
+```powershell
+$K = Join-Path $HOME '.codex/skills/p2p-v5-blue'
+$R = Join-Path $K 'scripts/reel.py'
+python -m venv .p2p-runtime
+$py = (Resolve-Path '.p2p-runtime/Scripts/python.exe').Path
+& $py -m pip install -r "$K/scripts/requirements.txt"
+& $py $R doctor
+& $py $R init 'new-job' 'REPLACE WITH THE REQUESTED TOPIC'
+Set-Location -LiteralPath 'new-job'
+```
+
+Reuse a working environment. For an extracted ZIP set K to the extracted p2p-v5-blue folder. On macOS or Linux run the same script with the virtual environment's bin/python. Use `-m playwright install chromium` if no browser is detected or set P2P_CHROME to its executable. No Linux shell is required on Windows. The first rembg isolation may fetch the u2netp model. A transparent original requires no model download.
+
+Use `doctor --visual` for a storyboard. Full production also needs the user's installed gemini-flash-tts-voiceover and real-sound skills, Gemini credentials via environment and local listening. Discovery checks the sibling directory, CODEX_HOME/skills, ~/.codex/skills by default and ~/.agents/skills. REAL_SOUND and P2P_TTS override their skill roots. SOUND_PY can point to a separate sound interpreter. Production charges and data transfer follow the user's authorization. Never store keys in a project.
+
+## Separate accounts and temporary Cloud jobs
+
+Set K to the actual installed skill, for example REPO/.agents/skills/p2p-v5-blue. On Linux use a writable project directory outside the skill. Set R to its absolute scripts/reel.py before changing directories. Run python "$R" doctor --visual, then python "$R" init new-job "requested topic", then cd new-job. Use python "$R" ACTION thereafter.
+
+The default private folder is ~/.local/share/p2p-v2 for compatibility with earlier media records. P2P_HISTORY points to history.json for file and source fingerprints. P2P_VISUAL_HISTORY points to visuals-v4.json for planned subjects. Use absolute paths. Set both before init and keep them consistent through delivery. For independent machines transfer both records privately between sessions, or use the same persistent storage with a single writer. New storage cannot know unseen episodes. Check recent boards manually for semantic similarity and episodes made before V4. Never commit private job history, keys or receipts to the public repository.
+
+## The editing loop
+
+Run each action separately with `& $py $R ACTION` in the job directory. Stop on a nonzero result, fix the cause, repeat. A topic only labels the job. The agent supplies the new story. Each new job starts with empty shot briefs and copy. Use the [shot guide](story.md).
+
+| Action | Input and observable result |
+|---|---|
+| apply | Edit story.json first, then compile it to reel.json. Read the generated motion.md and check the highlight, entry, exit and spoken cue of every graphic. |
+| sync | Refresh shots.md, data.js and assets.json from a compiled story. Edit only story.json for captions and visuals. |
+| text | Overwrites script.txt and captions.srt. Run before final speech edits. Save custom edits before rerunning. |
+| board --draft | Inspect draft.jpg alongside shots.md before any reference photos. Missing image markers are allowed only here and in rehearsal. |
+| remember | Save selected subjects in the private history. Future jobs will reject repeated descriptions. |
+| cutouts | Inspect the alpha report and each light/dark pair under out/qa. Resolve all missing/invalid foregrounds. |
+| voice | Sends the approved narration and style to the installed Gemini helper. Writes vo.wav and out/voice.json. |
+| listen "specific finding" | Only after listening to the full take. Compare motion.md with playback and note any pronunciation, pace or brand adjustment. Enter honest verification in assets.json. |
+| seal --reviewed | After actual visual, voice, license and freshness inspection, seal the bytes. Requires CREDITS.md. |
+| check | Validates registered materials, copy, motion, cue and review dependencies. |
+| mix | Runs the external mixer, QA and AAC loudness measurement. Inspect out/qa/qa.json, stems, adds.json, loudness.json and mix.m4a. Fix all failures and assess warnings. |
+| board | Build board.jpg with full media, white/navy edge sheets and 36 master/job pairs. Open them and inspect the images. |
+| review "specific finding" | Record the actual visual and mix checks. Never run automatically on the strength of a successful command. |
+| render --reviewed | Create reel.mp4 only after the source and review checks. Reads every drawn string and decodes all frames. Refuses to overwrite. |
+
+## Review before delivery
+
+1. Cover captions and watch the first 12 seconds. Can the owner identify what changes without narration? Use [motion review](motion.md) to check the 19 transition windows. In the project load index.html and pause audio to call window.seek(seconds). Inspect mid-motion and settled frames at 360 × 640 and full size. Compare to the corresponding owner frames and reject card slides, missing foregrounds, detached lines and squeezed type.
+2. Review every foreground and background at full size. Read any baked lettering in the photos, plan, equipment and artwork. Check actual playback and captions, including translations. The text scanner cannot read pixels, judge semantics or hear words. Reject any disclaimer, label or note about the illustrative status of a visual. Replace offending artwork or remove the whole annotation. If a disclosure is legally required, choose different artwork or a different factual demonstration.
+3. For the mix, listen at phone volume as well as on headphones. Confirm each cue in motion.md, each big word, mechanical contact, whoosh peak and quiet close. If a review cannot be done, name the missing check and retain the editable work.
+4. Review out/qa/encoded/report.json, the three encoded paired sheets, 19 move strips and loudness.json. Check for flashes, cropping and lipless narration timing. The comparison checks foreground change near each contact, fixed background at the corners and the fixed logo. It does not score overall artistic similarity. For a revision archive the old export locally before rendering again.
+5. Deliver the verified master, matching SRT, script, credits and an editable archive with stage, data, images, fonts, font licenses and permitted soundtrack. Keep restricted originals, credentials, history, take receipts, proof footage and temporary files private. Follow workspace rules about placing the primary final in outputs with its original filename and verifying the copy. Never upload or send without explicit authorization.
+
+For a silent technical test, `rehearse` renders 1,350 frames and checks the camera formula, seek repeatability and encoded transitions. It can show slot markers. Keep out/rehearsal.mp4 outside deliverables. To check a finished video separately run `python scripts/compare_reference.py FILE.mp4 NEW_REPORT_FOLDER` from the skill directory, with a writable report path outside it.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "P2P V5 Blue"
+  short_description: "Surveying reels on fixed blue with white graphics"
+  default_prompt: "Use $p2p-v5-blue to create a Point to Point reel with fresh natural-color cutouts and a phrase-by-phrase motion plan."

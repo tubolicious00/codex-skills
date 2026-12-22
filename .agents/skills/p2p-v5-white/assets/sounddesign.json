@@ -1,0 +1,226 @@
+{
+  "duration": 45,
+  "cues": "out/cues.json",
+  "samples": {
+    "click": {
+      "file": "audio/assets/click.wav",
+      "start": 0.129,
+      "end": 0.32,
+      "norm_peak_db": -20,
+      "pitch": 1,
+      "fade_out": 0.04,
+      "eq": {
+        "hp": 38,
+        "lp": 10900
+      }
+    },
+    "whoosh": {
+      "file": "audio/assets/whoosh.wav",
+      "start": 0.14,
+      "end": 1.35,
+      "norm_peak_db": -21,
+      "pitch": 7,
+      "fade_out": 0.24,
+      "eq": {
+        "hp": 38,
+        "lp": 10900
+      }
+    },
+    "hit": {
+      "file": "audio/assets/hit.wav",
+      "start": 0,
+      "end": 1.25,
+      "norm_peak_db": -17,
+      "pitch": 2,
+      "fade_out": 0.4,
+      "eq": {
+        "hp": 38,
+        "lp": 10900
+      }
+    },
+    "bell": {
+      "file": "audio/assets/bell.wav",
+      "start": 0,
+      "end": 1.6,
+      "norm_peak_db": -28,
+      "pitch": 1,
+      "fade_out": 0.36,
+      "eq": {
+        "hp": 38,
+        "lp": 10900
+      }
+    },
+    "voice": {
+      "file": "vo.wav",
+      "gain_db": 0
+    }
+  },
+  "rules": [
+    {
+      "name": "click",
+      "match": {
+        "kind": "click"
+      },
+      "pool": "click",
+      "pitch": [
+        -2,
+        2
+      ],
+      "align": "attack"
+    },
+    {
+      "name": "whoosh",
+      "match": {
+        "kind": "whoosh"
+      },
+      "pool": "whoosh",
+      "pitch": [
+        -2,
+        2
+      ],
+      "align": "peak"
+    },
+    {
+      "name": "hit",
+      "match": {
+        "kind": "hit"
+      },
+      "pool": "hit",
+      "pitch": [
+        -2,
+        2
+      ],
+      "align": "attack"
+    },
+    {
+      "name": "bell",
+      "match": {
+        "kind": "bell"
+      },
+      "pool": "bell",
+      "pitch": [
+        0,
+        0
+      ],
+      "align": "peak"
+    }
+  ],
+  "pools": {
+    "click": [
+      "click"
+    ],
+    "whoosh": [
+      "whoosh"
+    ],
+    "hit": [
+      "hit"
+    ],
+    "bell": [
+      "bell"
+    ],
+    "voice": [
+      "voice"
+    ]
+  },
+  "place": [
+    {
+      "sample": "voice",
+      "at": 0,
+      "align": "start",
+      "bus": "amb"
+    }
+  ],
+  "music": {
+    "file": "audio/assets/music.wav",
+    "src_bpm": 105,
+    "target_bpm": 105,
+    "stretch": "none",
+    "gain_db": -17,
+    "eq": {
+      "hp": 38,
+      "lp": 14400,
+      "peq": [
+        [
+          2150,
+          0.95,
+          -2
+        ]
+      ]
+    },
+    "segments": [
+      {
+        "src_from": 0,
+        "src_to": 43.5,
+        "at": 0,
+        "tail_fade": 2.35
+      }
+    ]
+  },
+  "buses": {
+    "music": {
+      "auto": [
+        [
+          0,
+          1
+        ],
+        [
+          4.2,
+          1
+        ],
+        [
+          5.9,
+          -3
+        ],
+        [
+          7,
+          -4
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          15,
+          0
+        ],
+        [
+          16,
+          1
+        ],
+        [
+          20,
+          0
+        ],
+        [
+          26,
+          0
+        ],
+        [
+          30,
+          -1
+        ],
+        [
+          36,
+          0
+        ],
+        [
+          40,
+          1
+        ],
+        [
+          42,
+          -4
+        ],
+        [
+          45,
+          -6
+        ]
+      ]
+    }
+  },
+  "master": {
+    "lufs": -14,
+    "ceiling": 0.75,
+    "no_glue": true
+  }
+}
