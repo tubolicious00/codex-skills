@@ -1,0 +1,1077 @@
+# Catalog (gl-transitions@3.9.0)
+
+501 transitions. Generated from gl-transitions.json; full details (parameter hints, authors, source links) in https://cdn.jsdelivr.net/npm/gl-transitions@3.9.0/llms-full.txt.
+
+## By tag
+
+- **3d**: Accordion, AccretionDisk, Anaglyph, Blossom, BookFlip, ButterflyFlight, CardDeal, CheckerWave, Clothesline, CoinSettle, CorePunch, Crankshaft, Crumple, Cube, CurtainRise, Curtains, CylinderRoll, Deinterleave, DominoFall, Donut, Doorway, Drape, FallOver, Flutter, FoilBalloon, Gallery, GlitterDissolve, Globe, GridFlip, HerringboneFold, Inchworm, InsideCube, InvertedPageCurl, JacquardWeave, Kite, PaperFold, PaperPlane, PosterPaste, Prisms, PuzzleCube, Reassemble, RibbonTwist, Runway, SequinStroke, Shatter, Shoal, Simmer, SlitStretch, SlotReels, Sphere, SpinningTop, SplitFlap, Steamroll, Swap, Tableau, TileBlast, TriangleFlip, Tumble, Tunnel, Umbrella, Unbox, WallFlyby, WhipTilt, Wrench
+- **wipe**: ApertureWipe, ArrowWipe, BandWipe, BillowWipe, BowTie, BowTieHorizontal, BrushWipe, CircleOpen, ClockWipe, ColorPanelWipe, CurvedWipe, DiamondWipe, DirectionalWarp, DirectionalWipe, EqualizerWipe, FlameWipe, FlowDissolve, FlowerWipe, GoldenSpiral, HandPlane, HeartWipe, HilbertWipe, HorizontalClose, HorizontalOpen, InsetWipe, InterlaceWipe, IrisFold, KeyholeWipe, LeafWipe, LightWipe, LumaWipe, NailPolish, Nightfall, ParallaxPush, PlasmaDissolve, PlusWipe, PosterPaste, RadialWipe, ReededGlass, Reflow, Resurface, RingsWipe, SawtoothWipe, ScratchOff, ScreenPrintWipe, ShutterWipe, SlitScan, SnakeBlockWipe, SpiralBlockWipe, SpiralWipe, SquaresWipe, StarWipe, StaticWipe, TilesWave, UndulatingBurnOut, VerticalClose, VerticalOpen, WedgeWipe, Wind, WindowSlices, XorWipe, ZoomWipeLeft, ZoomWipeRight
+- **organic**: AirShow, Alike, BeadUp, BillowWipe, Bleach, Blossom, BrushWipe, Coalesce, ColorFields, Condensation, CryoJets, Curdle, DropHop, Dunk, FlowDissolve, FoldedInk, FurShake, GooeyWipe, GreaseSpots, Grisaille, HandPrints, HeatHaze, HeatShrink, HoneyDrip, HoneycombFill, Inchworm, InkBleed, Ladle, LavaLamp, Lichen, LichtenbergBurn, MarblingDissolve, MeltedCrayons, Orizome, OutlineFill, Physarum, PlasmaDissolve, Pound, Pupil, Recast, SandDrift, SandThrough, Shoal, SkiTracks, SmokeDissolve, Soak, SplatterWipe, StickySplit, Swim, TigerEye, Vaporize, ViscousFingers, WatercolorDissolve
+- **reveal**: AirShow, Arcing, Atom, Buffering, Centrifuge, Champagne, Chrysanthemum, CircleBurst, CirclePacking, CodeRain, CropCircles, CryoJets, Cymatics, Downburst, FlameJets, FullHouse, GlassPills, GooeyWipe, HandPrints, Highlighter, JacobsLadder, KeyholeWipe, Ladle, LaserClean, LensWipe, Lichen, LightningRift, LiquidFill, Luminol, Minesweeper, MoireWipe, OutlineFill, Physarum, PlasmaGlobe, ProjectorThrow, RainbowLanes, RodCoils, SandThrough, Sandblast, ShoreWash, SkiTracks, Somersault, SparkCurtain, Sparkler, SplatterWipe, SpotlightWipe, Tableau, TruchetWipe, Undercover, Vaporize, Venn, WaveWipe
+- **shadow**: Blossom, Bottleneck, Bounce, ButterflyFlight, CardDeal, Cleave, CoinSettle, CorePunch, Crumple, CurvedWipe, Drape, Flutter, Funnel, GoldenHour, HerringboneFold, Inchworm, IrisFold, Knead, OutlineTear, PaperFold, PaperLayers, PaperTear, PinchLift, PopIn, PosterPaste, Puzzle, ShadowPlay, Shred, SlashSplit, SlitStretch, Snapshot, SpinningTop, StopMotion, Stratify, Swim, Tableau, TileShuffle, Unbox, WaterfallWipe, Whittle, Wrench
+- **grid**: BlockCover, BlockSlide, BoxClose, Bullseyes, Captcha, Chessboard, ComicPanels, EmptySlot, FullHouse, Gliders, GridFlip, HingedSquares, LayoutGrid, LedWall, Linkup, LissajousTiles, Minesweeper, Multitude, NeonTrails, PuzzleCube, QuadtreeBlocks, RandomSquares, Rebound, SlidingGrid, SnakeBlockWipe, SpiralBlockWipe, SplitFlap, SquaresWipe, TileConveyor, TileShuffle, Toggles, Treemap, Trellis, TripleMatch, WallFlyby, WaterfallWipe, XorSquares
+- **rotate**: ApertureWipe, Atom, CardDeal, CardSwipe, Cube, DiscCascade, DominoFall, DreamyZoom, FallOver, FieldReversal, GalacticYear, GeometricCollage, HingedSquares, Honeycomb, InsideCube, Pinwheel, Prisms, Puzzle, PuzzleCube, QuadTurn, Revolve, RibbonTwist, RingSpin, Rolls, RotateScaleFade, RotateScaleVanish, Snapshot, SpectralTrails, StarTrails, Swirl, TangentMotionBlur, TileRings, Trellis, Tumble, WhipSpin, WhipTilt, Whirl
+- **slide**: Accordion, BlockSlide, Bounce, CardSwipe, Clothesline, Comb, Directional, DirectionalEased, DirectionalScaled, EchoSlide, EmptySlot, Fold, Funnel, Gallery, LayoutGrid, LeftRight, LensPush, ParallaxSlices, ShardPush, SlashSplit, SlideAwayRight, SlideProjector, Slides, SplitSlideInHorizontal, SplitSlideInOutHorizontal, SplitSlideInOutVertical, SplitSlideInVertical, SplitSlideOutHorizontal, SplitSlideOutVertical, StopMotion, StretchSlide, TangentMotionBlur, TileConveyor, TileShuffle, TopBottom, WhipPan, Whittle
+- **light**: Anodize, Arcing, Atom, BlackLight, BloomDissolve, BokehDissolve, CloudDive, DarkAdapt, Filament, FilmDissolve, Gels, GlintDissolve, GoldenHour, JacobsLadder, LaserClean, LensFlare, LightRays, LightStreaks, LightWipe, LightningFlash, Luminol, Nightfall, Overexposure, PlasmaGlobe, PrimaryLights, ProjectorThrow, ShadowPlay, SkyLanterns, SoapFilm, SparkCurtain, Spectrum, SpotlightWipe, StarTrails, Swell, WarpSpeed, WaterWindow
+- **color**: Alike, Anaglyph, Anodize, BadBytes, BlackLight, BlockCover, CircleBurst, ColorDistance, ColorPanelWipe, ColorPhase, ColorPowder, ColorWrap, CrossProcess, DarkAdapt, DuotoneFade, FadeColor, FadeGrayscale, Filament, FlashFade, Gels, GeometricCollage, Grisaille, HsvFade, HueDepth, MeltedCrayons, OffsetPrint, PhotoDevelop, PrimaryLights, QuadtreeBlocks, Recast, ShadowPlay, ToneBurst, Undercover, Venn
+- **directional**: ArrowWipe, BillowWipe, BlockSlide, CardSwipe, Clothesline, CurvedWipe, DamBreak, Directional, DirectionalEased, DirectionalScaled, DirectionalWarp, DirectionalWipe, Disintegrate, EchoSlide, FlameWipe, Gallery, Inchworm, InsideCube, LensPush, LiquidFill, Nightfall, ParallaxPush, PixelStretch, SawtoothWipe, ShoreWash, Slides, SquaresWipe, Steamroll, StretchSlide, Swim, Vaporize, WaveWipe, WhipPan, Whirlwind
+- **zoom**: BlockSlide, ComicPanels, CrossWarp, CrossZoom, DirectionalScaled, DreamyZoom, Fisheye, Headlong, ImpactFrames, KickSnare, LeftRight, Mosaic, Multitude, PopIn, Pupil, RectangleIris, Revolve, RotateScaleFade, RotateScaleVanish, SimpleZoom, SimpleZoomOut, SpectralTrails, SpeedLines, StereoViewer, TopBottom, Tunnel, Undercover, WarpSpeed, Whirl, ZoomInCircles, ZoomInOut, ZoomWipeLeft, ZoomWipeRight
+- **liquid**: BeadUp, Bleach, Buffering, Champagne, Curdle, DamBreak, Drench, DropHop, Dunk, GlassPills, GooeyWipe, HoneyDrip, HoneycombFill, JetStreams, Ladle, LavaLamp, LiquidFill, NailPolish, PointCharges, Quicksilver, ShoreWash, Simmer, SoapDrop, SoapFilm, Torsion, Undulate, Unstir, ViscousFingers
+- **retro**: Anaglyph, Ascii, CrossProcess, DitherDissolve, DoomMelt, DotMatrix, EqualizerWipe, FilmLeader, FilmStrip, Halftone, HorizontalHold, InterlaceWipe, LineFeed, LissajousTiles, OffsetPrint, Oscilloscope, PhotoDevelop, ProgressiveLoad, RadarSweep, SlideProjector, StaticFade, StereoViewer, Supergraphic, TvLostSignal, TvRoll, TvStatic, TvTurnOff, VhsTracking
+- **dissolve**: Anodize, BloomDissolve, Blueprint, BokehDissolve, CellDissolve, CloudDive, Condensation, CrossProcess, Curdle, DiffuseDissolve, DitherDissolve, FilmDissolve, GlassRelief, GlintDissolve, GlitterDissolve, GlowDissolve, MarblingDissolve, NoiseDissolve, PaintDissolve, PerlinDissolve, Pound, RandomSquares, SandDrift, SketchDissolve, SoapFilm, StippleDissolve, WatercolorDissolve
+- **distort**: AccretionDisk, Bottleneck, ButterflyWaveScrawler, Choppy, ColorCoords, CrazyParametricFun, Curdle, DisplacementMap, Fisheye, FlyEye, Funnel, GalacticYear, GravityLens, HeatHaze, JetStreams, Kaleidoscope, Ladle, LensPush, MarblingDissolve, Merger, Morph, Pound, PowerKaleido, Unstir, Whirlwind, Wormhole
+- **vertical**: Bottleneck, Bounce, CurtainRise, CylinderRoll, Drape, EqualizerWipe, FallOver, FilmStrip, Funnel, HoneyDrip, InterlaceWipe, MeltedCrayons, OutlineTear, Shred, SlideProjector, SplitSlideInOutVertical, SplitSlideInVertical, SplitSlideOutVertical, Squeeze, StaticWipe, Stratify, TopBottom, TvRoll, TvTurnOff, WhipTilt
+- **tiles**: Captcha, CardDeal, EmptySlot, GlitterDissolve, GridFlip, HingedSquares, Honeycomb, LissajousTiles, Mosaic, Puzzle, QuadTurn, Shoal, TileBlast, TileConveyor, TileRings, TileShuffle, TilesWave, Toggles, TriangleFlip, TripleMatch, TruchetWipe, Vortex, WaveTessellate, Wrench
+- **blend**: ColorCoords, ColorDistance, CrossZoom, DefocusBlur, DisplacementMap, Dreamy, Fade, FilmDissolve, Fisheye, GlitchBands, GlitchMemories, HeatHaze, Hexagonalize, Kaleidoscope, Morph, MultiplyBlend, Pixelize, Ripple, SlideAwayRight, Swirl, Undercover, WindowBlinds
+- **shape**: ApertureWipe, ArrowWipe, Atom, BowTie, BowTieHorizontal, CircleIris, DiamondWipe, EyeBlink, FlowerWipe, HeartWipe, InsetWipe, IrisFold, KeyholeWipe, LeafWipe, PlusWipe, RectangleCover, SawtoothWipe, Snowflake, Sphere, SpiralWipe, StarWipe, Venn
+- **split**: Anaglyph, Cleave, Curtains, Deinterleave, HorizontalClose, HorizontalOpen, OutlineTear, PaperTear, SlashSplit, SplitSlideInHorizontal, SplitSlideInOutHorizontal, SplitSlideInOutVertical, SplitSlideInVertical, SplitSlideOutHorizontal, SplitSlideOutVertical, StickySplit, Stratify, Subdivide, Tableau, Treemap, VerticalClose, VerticalOpen
+- **paper**: Clothesline, Crumple, Flutter, GreaseSpots, HerringboneFold, IrisFold, OutlineTear, PaperFold, PaperLayers, PaperPlane, Perforate, PosterPaste, Reflow, SlitStretch, SlitThread, Snowflake, Soak, StopMotion, Unbox, WatercolorDissolve
+- **stripes**: Accordion, BandWipe, Comb, Crankshaft, Deinterleave, DominoFall, GlassPills, KineticStripes, Knead, Prisms, RainbowLanes, ReededGlass, Reflow, Shred, Slipstream, SlotReels, Supergraphic, TidalBands, WindowBlinds, WindowSlices
+- **flip**: BookFlip, CardStunt, Deinterleave, EmptySlot, GlitterDissolve, GridFlip, QuadTurn, Reassemble, RibbonTwist, SequinStroke, SimpleFlip, Somersault, SplitFlap, Subdivide, TileRings, Toggles, TriangleFlip, Tumble, WaveTessellate
+- **radial**: Blossom, ClockWipe, CropCircles, FilmLeader, GoldenSpiral, Honeycomb, ImpactFrames, LightRays, Pinwheel, RadarSweep, RadialWipe, RingsWipe, SoapDrop, SpeedLines, SpiralWipe, Tunnel, ViscousFingers, WarpSpeed, WedgeWipe
+- **abstract**: Alike, Atom, Braid, CloudBanks, Coalesce, ColorFields, FiveTriangles, FoldedInk, Linkup, RoughToFine, SlidingGrid, Slipstream, SunDisc, Supergraphic, ThreeInks, TidalBands, TonalHills, ToneBurst
+- **geometric**: ArcLeaps, BentRays, Bullseyes, Capsules, CheckerWave, CubistSplit, EuclidSquares, FiveTriangles, Gels, GeometricCollage, HingedSquares, KineticStripes, ShardPush, ThreeInks, TileConveyor, Trellis, TriangleFlip, Whirl
+- **horizontal**: BandWipe, BowTieHorizontal, Comb, CrossWarp, Curtains, Fold, HorizontalHold, LeftRight, PaperTear, SimpleFlip, SlideAwayRight, SplitSlideInHorizontal, SplitSlideInOutHorizontal, SplitSlideOutHorizontal, StickySplit, Wind, ZoomWipeLeft, ZoomWipeRight
+- **circle**: ArcLeaps, CircleBurst, CircleIris, CircleOpen, CropCircles, DiscCascade, LensWipe, RingSpin, RingsWipe, Slipstream, SunDisc, Swell, UndulatingBurnOut, Venn, WaterDrop, XorWipe, ZoomInCircles
+- **flat**: Braid, CloudBanks, Coalesce, ColorFields, FiveTriangles, FoldedInk, Headlong, Linkup, RoughToFine, SlidingGrid, Slipstream, SunDisc, Supergraphic, ThreeInks, TidalBands, TonalHills, ToneBurst
+- **noise**: BurnThrough, Crosshatch, Curdle, Denoise, DiffuseDissolve, HeatHaze, InkBleed, LuminanceMelt, NoiseDissolve, PerlinDissolve, SmokeDissolve, StaticFade, StaticWipe, TvStatic, Vaporize, VhsTracking, Wind
+- **fade**: ColorPhase, ColorWrap, EdgeGlow, Fade, FadeColor, FadeGrayscale, Faint, FilmDissolve, FlashFade, HsvFade, MultiplyBlend, Overexposure, PhotoDevelop, RotateScaleFade, SimpleZoom, SimpleZoomOut
+- **glow**: BlackLight, BloomDissolve, Filament, GlowDissolve, LedWall, LensFlare, LightRays, LightStreaks, LightWipe, Luminol, NeonTrails, Neurons, PlasmaDissolve, PlasmaGlobe, Refraction, RodCoils
+- **graphic**: Buffering, Deinterleave, DiscCascade, Headlong, MoireWipe, Primitives, Rebound, Reflow, ScrollWaves, SpiralLines, Streamgraph, Swell, Treemap, TruchetWipe, Venn, XorWipe
+- **pattern**: Ascii, Bullseyes, Chessboard, Crosshatch, Cymatics, DitherDissolve, Girih, Halftone, Kolam, MarblingDissolve, MoireWipe, Orizome, PolkaDotsCurtain, SlitStretch, TruchetWipe
+- **water**: BeadUp, Choppy, Condensation, DamBreak, Drench, FalseReflection, LiquidFill, RainPuddle, Resurface, Shoal, ShoreWash, Soak, WaterDrop, WaterWindow, WaveWipe
+- **wave**: BillowWipe, ButterflyWaveScrawler, CardStunt, CheckerWave, Dreamy, LedWall, LiquidFill, Ripple, Swim, TilesWave, Torsion, TriangleFlip, Undulate, WaveTessellate, WaveWipe
+- **motion-blur**: CameraShake, CylinderRoll, FilmStrip, LensPush, LightStreaks, RingSpin, SlotReels, SpectralTrails, StarTrails, TangentMotionBlur, WarpSpeed, WhipPan, WhipSpin, WhipTilt
+- **blocks**: BadBytes, BlockCover, BlockSlide, EuclidSquares, InterlaceWipe, MotionDrift, ProgressiveLoad, QuadtreeBlocks, SnakeBlockWipe, SpiralBlockWipe, TwinDragons, WaterfallWipe, XorSquares
+- **game**: BoxClose, Bumpers, Captcha, EmptySlot, ForceField, FullHouse, Gliders, MarbleRace, Minesweeper, NeonTrails, Rebound, Toggles, TripleMatch
+- **squares**: BlockCover, BoxClose, Bullseyes, Chessboard, EuclidSquares, MicroBrickCascade, Primitives, RandomSquares, RoughToFine, Somersault, SquaresWipe, Whirl, XorSquares
+- **blur**: BokehDissolve, CrossZoom, DefocusBlur, Denoise, EyeBlink, Faint, FrostWipe, KickSnare, Revolve, ShadowPlay, SplitDiopter, ZoomInOut
+- **fold**: Accordion, ButterflyFlight, CurtainRise, Curtains, Drape, Fold, HerringboneFold, Knead, PaperFold, PaperPlane, PinchLift, Tableau
+- **gravity**: BrickCollapse, Craze, DamBreak, Flutter, HoneyDrip, Perforate, PinchLift, Snap, Snowflake, Unstack, WaterfallWipe, Wrench
+- **palette**: Braid, CloudBanks, Coalesce, FoldedInk, Linkup, SlidingGrid, Slipstream, SunDisc, Supergraphic, ThreeInks, TidalBands, TonalHills
+- **chromatic**: ButterflyWaveScrawler, CameraShake, CylinderRoll, FlyEye, GlitchFlicker, GlitchMemories, PixelStretch, Shockwave, SpectralTrails, Squeeze, StripDatamoshGlitch
+- **glitch**: BadBytes, ColorWrap, GlitchBands, GlitchDisplace, GlitchFlicker, GlitchMemories, Hologram, MotionDrift, StripDatamoshGlitch, TvLostSignal, VhsTracking
+- **mosaic**: CardStunt, FiveTriangles, GoldenAngle, HyperbolicMosaic, MicroBrickCascade, Mosaic, Multitude, PenroseWipe, RoughToFine, ShardPush, Shockwave
+- **poster**: Braid, DuotoneFade, Headlong, Linkup, PosterPaste, Slipstream, SunDisc, Supergraphic, ThreeInks, TidalBands, ToneBurst
+- **reflection**: Choppy, Cube, Doorway, FalseReflection, FoilBalloon, Gallery, Quicksilver, RainPuddle, Runway, Swap, WaterWindow
+- **refraction**: BeadUp, Drench, FacetedGlass, GlassPills, GlassRelief, IceFerns, LavaLamp, ReededGlass, Refraction, WaterDrop, WaterWindow
+- **spiral**: Cloisonne, GalacticYear, GoldenAngle, GoldenSpiral, Merger, Resurface, Somersault, SpiralBlockWipe, SpiralLines, Vortex, Whirl
+- **iris**: ApertureWipe, CircleIris, CircleOpen, DiamondWipe, IrisFold, KeyholeWipe, LensWipe, RectangleCover, RectangleIris, SpotlightWipe
+- **lens**: AccretionDisk, BokehDissolve, Drench, Fisheye, FlyEye, GravityLens, LensPush, LensWipe, SplitDiopter, Wormhole
+- **paint**: BrushWipe, MarblingDissolve, NailPolish, OutlineFill, PaintBucket, PaintDissolve, RainbowLanes, SplatterWipe, Unstir, WatercolorDissolve
+- **playful**: Bite, FullHouse, FurShake, Gliders, HandPrints, Kite, RainbowLanes, TripleMatch, Umbrella, Undercover
+- **push**: Cleave, Comb, Directional, DirectionalEased, DirectionalScaled, LayoutGrid, LensPush, ParallaxPush, ShardPush, SoapDrop
+- **glass**: Condensation, FacetedGlass, GlassPills, GlassRelief, LensWipe, MarbleRace, ReededGlass, Shatter, Shockwave
+- **physical**: BrickCollapse, CorePunch, Craze, DamBreak, Gape, Snap, Soak, SoapDrop, ViscousFingers
+- **bounce**: Bounce, Buffering, DropHop, PopIn, Rebound, SlideProjector, StretchSlide, Unstack
+- **dots**: Buffering, Halftone, Kolam, LedWall, Linkup, Pointillism, PolkaDotsCurtain, Swell
+- **flash**: Clapperboard, DreamyZoom, FlashFade, LightningFlash, Overexposure, SlashSplit, Snapshot, TvTurnOff
+- **geometry**: CirclePacking, Girih, GoldenSpiral, HilbertWipe, HyperbolicMosaic, PenroseWipe, Somersault, WaveTessellate
+- **ink**: FoldedInk, Highlighter, ImpactFrames, InkBleed, MarblingDissolve, ScreenPrintWipe, StippleDissolve, ThreeInks
+- **layers**: CloudBanks, PaperLayers, ParallaxSlices, RoughToFine, SlitThread, Stratify, Streamgraph, TonalHills
+- **puzzle**: Captcha, EmptySlot, FullHouse, QuadTurn, TileRings, TileShuffle, Toggles, TripleMatch
+- **rings**: Bullseyes, Bumpers, CorePunch, MoireWipe, RingSpin, RingsWipe, TileRings, Torsion
+- **swirl**: BillowWipe, FlowDissolve, JetStreams, Revolve, SoapFilm, Swirl, Unstir, Whirlwind
+- **celebration**: AirShow, Champagne, Chrysanthemum, ColorPowder, FlameJets, SparkCurtain, Sparkler
+- **film**: Clapperboard, CrossProcess, FilmBurn, FilmLeader, FilmStrip, HeatShrink, SoapFilm
+- **math**: CirclePacking, EuclidSquares, GoldenAngle, HyperbolicMosaic, SpiralLines, TwinDragons, XorSquares
+- **perspective**: Clothesline, CornerPin, Gallery, InsideCube, Runway, Tumble, WallFlyby
+- **scanlines**: GlitchFlicker, Hologram, HorizontalHold, InterlaceWipe, TvLostSignal, TvRoll, VhsTracking
+- **space**: AccretionDisk, GalacticYear, GravityLens, Merger, Reentry, WarpSpeed, Wormhole
+- **spin**: Centrifuge, CoinSettle, Globe, RotateScaleVanish, SlotReels, SpinningTop, WhipSpin
+- **stretch**: Craze, Gape, Knead, Pound, SlitStretch, StickySplit, StretchSlide
+- **burn**: BurnThrough, FilmBurn, FlameWipe, GlowDissolve, LichtenbergBurn, UndulatingBurnOut
+- **camera**: CameraShake, ParallaxPush, Runway, ShutterWipe, Viewfinder, WallFlyby
+- **cells**: Alike, CellDissolve, Cloisonne, ColorFields, FullHouse, Gliders
+- **festival**: AirShow, Champagne, ColorPowder, Drench, FlameJets, SparkCurtain
+- **fractal**: CirclePacking, HilbertWipe, LichtenbergBurn, PenroseWipe, TwinDragons, XorSquares
+- **heat**: Filament, FlameJets, HandPrints, HeatHaze, HeatShrink, RodCoils
+- **lines**: Crosshatch, Kolam, NeonTrails, Reflow, SlidingGrid, SpeedLines
+- **luma**: Bleach, CrossProcess, Filament, LumaWipe, LuminanceMelt, Stratify
+- **optical**: Quicksilver, SlitScan, Spectrum, SplitDiopter, Viewfinder, WaterWindow
+- **print**: DuotoneFade, OffsetPrint, Photocopy, ScreenPrintWipe, StippleDissolve, Woodcut
+- **roll**: CylinderRoll, Donut, HandPlane, MarbleRace, Rolls, Sphere
+- **texture**: DiffuseDissolve, FieldReversal, PaintDissolve, SandThrough, Sandblast, TigerEye
+- **warp**: ColorFields, CrossWarp, DirectionalWarp, PointCharges, SourceSink, Tunnel
+- **waves**: Choppy, Merger, ScrollWaves, Streamgraph, TidalBands, TigerEye
+- **clock**: ClockWipe, FilmLeader, RadialWipe, RingsWipe, WedgeWipe
+- **colorful**: ArcLeaps, Bullseyes, Capsules, RainbowLanes, ScrollWaves
+- **craft**: HandPlane, Kolam, MeltedCrayons, SandThrough, Sandblast
+- **curl**: Donut, FlowDissolve, HandPlane, InvertedPageCurl, SpinningTop
+- **diagonal**: Capsules, Gliders, KineticStripes, MicroBrickCascade, Shockwave
+- **fall**: BrickCollapse, Flutter, Snap, Snapshot, WaterfallWipe
+- **flow**: DamBreak, FlowDissolve, MotionDrift, Slipstream, SourceSink
+- **hexagon**: ForceField, Girih, Hexagonalize, Honeycomb, HoneycombFill
+- **impact**: CameraShake, ForceField, ImpactFrames, Pound, SnowballFight
+- **mechanical**: Clapperboard, Crankshaft, HerringboneFold, QuadTurn, TileRings
+- **metal**: Anodize, Cloisonne, Quicksilver, RodCoils, ShutterWipe
+- **nature**: ButterflyFlight, CropCircles, Downburst, Lichen, Physarum
+- **panels**: ColorPanelWipe, ComicPanels, LayoutGrid, PosterPaste, SlidingGrid
+- **parallax**: CloudBanks, HueDepth, ParallaxPush, ParallaxSlices, TonalHills
+- **pixel**: DotMatrix, Gliders, MicroBrickCascade, ProgressiveLoad, Shockwave
+- **pixelate**: DitherDissolve, Hexagonalize, InterlaceWipe, Pixelize, QuadtreeBlocks
+- **wind**: Disintegrate, JetStreams, PetalGust, SandDrift, Whirlwind
+- **art**: CubistSplit, Pointillism, StippleDissolve, Woodcut
+- **box**: InsetWipe, RectangleCover, RectangleIris, Unbox
+- **brush**: BrushWipe, Grisaille, NailPolish, PaintDissolve
+- **card**: CardDeal, CardSwipe, StrobeToss, Tumble
+- **cards**: StereoViewer, Subdivide, Toggles, WallFlyby
+- **circles**: CirclePacking, Ladle, PrimaryLights, Primitives
+- **cut**: PaperLayers, Snowflake, Subdivide, Whittle
+- **depth**: CloudDive, CorePunch, HueDepth, ParallaxPush
+- **distortion**: FacetedGlass, Refraction, Torsion, Undulate
+- **drawing**: Blueprint, BoxClose, Kolam, SketchDissolve
+- **edges**: Blueprint, EdgeGlow, OutlineFill, SketchDissolve
+- **eye**: DarkAdapt, EyeBlink, Faint, Pupil
+- **fabric**: Bleach, Drape, JacquardWeave, PinchLift
+- **fire**: BurnThrough, FlameJets, FlameWipe, Reentry
+- **flat-color**: BentRays, EuclidSquares, GoldenAngle, TwinDragons
+- **grain**: DarkAdapt, Denoise, DiffuseDissolve, Photocopy
+- **melt**: DoomMelt, HeatShrink, LuminanceMelt, MeltedCrayons
+- **motion-graphics**: CircleBurst, ColorPanelWipe, CornerPin, QuadtreeBlocks
+- **neon**: BlackLight, Bumpers, NeonTrails, Shockwave
+- **night**: Chrysanthemum, DarkAdapt, Nightfall, SkyLanterns
+- **particles**: Cymatics, Disintegrate, PetalGust, SandDrift
+- **plasma**: JacobsLadder, PlasmaDissolve, PlasmaGlobe, Reentry
+- **rainbow**: Anodize, RainbowLanes, SpectralTrails, Spectrum
+- **rhythm**: KickSnare, Knead, Subdivide, Unstack
+- **ripple**: DropHop, ForceField, Ripple, WaterDrop
+- **shapes**: Alike, Capsules, GeometricCollage, Primitives
+- **smoke**: AirShow, CryoJets, SmokeDissolve, Vaporize
+- **sparkle**: GlintDissolve, GlitterDissolve, SequinStroke, Tinsel
+- **sparks**: Chrysanthemum, LaserClean, SparkCurtain, Sparkler
+- **squeeze**: Bottleneck, Squeeze, Streamgraph, Treemap
+- **stack**: CardSwipe, Knead, Unstack, WaterfallWipe
+- **stage**: BlackLight, CryoJets, ShadowPlay, SpotlightWipe
+- **stylized**: ImpactFrames, PaperLayers, SpeedLines, SpiralLines
+- **tear**: OutlineTear, Perforate, Pound, Soak
+- **text**: Ascii, CodeRain, LineFeed, Reflow
+- **weather**: Downburst, LightningFlash, PetalGust, RainPuddle
+- **arc**: Arcing, JacobsLadder, RainbowLanes
+- **artistic**: CubistSplit, PaintDissolve, Pointillism
+- **branching**: LichtenbergBurn, LightningRift, ViscousFingers
+- **cascade**: MicroBrickCascade, Shockwave, WaterfallWipe
+- **cinema**: Clapperboard, SplitDiopter, Viewfinder
+- **comic**: ComicPanels, ImpactFrames, SpeedLines
+- **content**: GlassRelief, OutlineTear, Stratify
+- **cover**: BlockCover, FrostWipe, SmokeDissolve
+- **crack**: Craze, Snap, Wrench
+- **curve**: CurvedWipe, HilbertWipe, Supergraphic
+- **digital**: Ascii, CodeRain, ProgressiveLoad
+- **discharge**: Arcing, JacobsLadder, PlasmaGlobe
+- **displace**: ColorCoords, DisplacementMap, GlitchDisplace
+- **dust**: ColorPowder, Disintegrate, Jackhammer
+- **elastic**: Gape, PopIn, StretchSlide
+- **electricity**: Arcing, JacobsLadder, PlasmaGlobe
+- **field**: CropCircles, FieldReversal, PointCharges
+- **fireworks**: Chrysanthemum, SparkCurtain, Sparkler
+- **flicker**: GlitchFlicker, Hologram, SlideProjector
+- **fluid**: BillowWipe, FlowDissolve, InkBleed
+- **fly**: ButterflyFlight, Kite, PaperPlane
+- **foam**: Champagne, ShoreWash, WaveWipe
+- **focus**: ProjectorThrow, SlideProjector, Viewfinder
+- **fog**: Condensation, CryoJets, SmokeDissolve
+- **fragments**: Puzzle, Shatter, TileBlast
+- **glossy**: HoneyDrip, LavaLamp, Simmer
+- **growth**: Lichen, Neurons, Physarum
+- **ice**: FrostWipe, IceFerns, Resurface
+- **kaleidoscope**: Kaleidoscope, Orizome, PowerKaleido
+- **luminance**: Centrifuge, DuotoneFade, ToneBurst
+- **morph**: Alike, Morph, Recast
+- **ornament**: Cloisonne, Girih, ScrollWaves
+- **painting**: Grisaille, Pointillism, SlidingGrid
+- **pop**: PopIn, Primitives, ToneBurst
+- **rain**: CodeRain, Downburst, RainPuddle
+- **sand**: Cymatics, SandDrift, Sandblast
+- **shatter**: CubistSplit, Shatter, Vortex
+- **slices**: ParallaxSlices, Shred, WindowSlices
+- **star**: BentRays, Girih, StarWipe
+- **static**: StaticFade, StaticWipe, TvStatic
+- **streaks**: Centrifuge, PixelStretch, Reentry
+- **strobe**: EchoSlide, LightningFlash, StrobeToss
+- **triangles**: FiveTriangles, Primitives, TriangleFlip
+- **twist**: Tinsel, Torsion, Wrench
+- **zigzag**: BentRays, SawtoothWipe, SnakeBlockWipe
+- **arcade**: Bumpers, NeonTrails
+- **beat**: KickSnare, Multitude
+- **black-hole**: AccretionDisk, Merger
+- **bokeh**: BokehDissolve, Swell
+- **bricks**: BrickCollapse, Rebound
+- **bubble**: SoapFilm, SourceSink
+- **bubbles**: PointCharges, Simmer
+- **burst**: Chrysanthemum, CircleBurst
+- **chromatic-aberration**: LensPush, Refraction
+- **cinematic**: MicroBrickCascade, Shockwave
+- **clouds**: CloudBanks, CloudDive
+- **codec**: BadBytes, MotionDrift
+- **collage**: GeometricCollage, RoughToFine
+- **conformal**: PointCharges, SourceSink
+- **cracks**: Jackhammer, OutlineCrumble
+- **crystal**: FrostWipe, IceFerns
+- **cube**: Cube, InsideCube
+- **cyber**: Oscilloscope, RadarSweep
+- **datamosh**: MotionDrift, StripDatamoshGlitch
+- **day**: GoldenHour, Nightfall
+- **drip**: HoneyDrip, MeltedCrayons
+- **drop**: DropHop, TripleMatch
+- **electric**: LichtenbergBurn, LightningRift
+- **explode**: Reassemble, TileBlast
+- **falling**: MicroBrickCascade, OutlineCrumble
+- **fill**: HoneycombFill, PaintBucket
+- **flame**: FlameJets, FlameWipe
+- **flare**: LensFlare, LightStreaks
+- **foil**: FoilBalloon, ScratchOff
+- **frost**: FrostWipe, IceFerns
+- **gloss**: NailPolish, Resurface
+- **halftone**: OffsetPrint, ScreenPrintWipe
+- **hue**: HsvFade, HueDepth
+- **image-driven**: Dunk, HueDepth
+- **interlace**: Deinterleave, Girih
+- **lattice**: Girih, Trellis
+- **layout**: LayoutGrid, Treemap
+- **marbling**: Ladle, Unstir
+- **monochrome**: Grisaille, Woodcut
+- **motion**: LissajousTiles, ParallaxSlices
+- **motion-design**: Capsules, Primitives
+- **object**: Kite, Umbrella
+- **opart**: CheckerWave, KineticStripes
+- **origami**: HerringboneFold, PaperPlane
+- **overlap**: Gels, XorWipe
+- **page**: BookFlip, InvertedPageCurl
+- **petals**: Blossom, PetalGust
+- **photo**: PhotoDevelop, Snapshot
+- **pinwheel**: FiveTriangles, Pinwheel
+- **prism**: Shockwave, Spectrum
+- **projector**: ProjectorThrow, SlideProjector
+- **psychedelic**: ColorWrap, CrazyParametricFun
+- **punch**: CorePunch, KickSnare
+- **rays**: BentRays, LightRays
+- **recursive**: DiscCascade, Subdivide
+- **rotation**: FalseReflection, Vortex
+- **scale**: PopIn, Snapshot
+- **scroll**: LineFeed, ScrollWaves
+- **shake**: CameraShake, FurShake
+- **shuffle**: QuadTurn, TileShuffle
+- **silhouette**: Headlong, ShadowPlay
+- **sketch**: Blueprint, SketchDissolve
+- **sky**: CloudDive, StarTrails
+- **snow**: SkiTracks, SnowballFight
+- **sphere**: Globe, Sphere
+- **splash**: Drench, SplatterWipe
+- **spotlight**: PrimaryLights, SpotlightWipe
+- **spray**: Champagne, Luminol
+- **streak**: LensFlare, SlitScan
+- **stroke**: Highlighter, SequinStroke
+- **sun**: GoldenHour, SunDisc
+- **surface-tension**: BeadUp, SoapDrop
+- **surreal**: FalseReflection, Pupil
+- **swap**: Swap, TileShuffle
+- **symmetry**: Cymatics, FoldedInk
+- **tiling**: HyperbolicMosaic, PenroseWipe
+- **voronoi**: CellDissolve, FacetedGlass
+- **wall**: BrickCollapse, MicroBrickCascade
+- **wedge**: Cleave, WedgeWipe
+- **wood**: HandPlane, SandThrough
+- **wrap**: Globe, Sphere
+- **xor**: Gels, XorWipe
+- **abrasion**: Sandblast
+- **additive**: PrimaryLights
+- **animal**: FurShake
+- **arcs**: ArcLeaps
+- **arrow**: ArrowWipe
+- **balloon**: FoilBalloon
+- **bands**: Unstack
+- **bars**: EqualizerWipe
+- **beach**: ShoreWash
+- **bend**: Swim
+- **biology**: Neurons
+- **bite**: Bite
+- **blinds**: WindowBlinds
+- **blink**: EyeBlink
+- **blob**: GooeyWipe
+- **bloom**: BloomDissolve
+- **blot**: FoldedInk
+- **blue**: Luminol
+- **blueprint**: Blueprint
+- **boil**: Simmer
+- **boxes**: BoxClose
+- **braid**: Braid
+- **break**: Snap
+- **breath**: Condensation
+- **brick**: MicroBrickCascade
+- **canvas**: Pointillism
+- **card-stunt**: CardStunt
+- **centrifuge**: Centrifuge
+- **chart**: Streamgraph
+- **checkerboard**: CheckerWave
+- **chevron**: ArrowWipe
+- **choppy**: StopMotion
+- **circular**: GravityLens
+- **clapperboard**: Clapperboard
+- **cleaning**: LaserClean
+- **cloud**: ColorPowder
+- **cmyk**: ScreenPrintWipe
+- **coffee**: Dunk
+- **collapse**: BrickCollapse
+- **columns**: DoomMelt
+- **contour**: ToneBurst
+- **cookie**: Bite
+- **copier**: Photocopy
+- **copies**: Multitude
+- **core**: CorePunch
+- **corner**: CornerPin
+- **corruption**: BadBytes
+- **countdown**: FilmLeader
+- **crackle**: Arcing
+- **crank**: Crankshaft
+- **crater**: Jackhammer
+- **crawl**: Inchworm
+- **cross**: PlusWipe
+- **crowd**: CardStunt
+- **crt**: Oscilloscope
+- **crumble**: OutlineCrumble
+- **crumbs**: Bite
+- **cubism**: CubistSplit
+- **curtain**: Tinsel
+- **cutout**: StopMotion
+- **cylinder**: Steamroll
+- **dark**: GravityLens
+- **demolition**: Jackhammer
+- **diffusion**: Denoise
+- **diopter**: SplitDiopter
+- **dispersion**: Spectrum
+- **dither**: DotMatrix
+- **dive**: Headlong
+- **doors**: Doorway
+- **dragon**: TwinDragons
+- **dream**: FalseReflection
+- **droplets**: Condensation
+- **duotone**: DuotoneFade
+- **dye**: Orizome
+- **eat**: Bite
+- **echo**: EchoSlide
+- **energy**: ForceField
+- **engraving**: Woodcut
+- **facets**: FacetedGlass
+- **fibers**: TigerEye
+- **fibonacci**: Somersault
+- **fields**: ColorFields
+- **fish**: Shoal
+- **flight**: CloudDive
+- **flood**: PaintBucket
+- **floor**: Runway
+- **flower**: Blossom
+- **flowers**: PetalGust
+- **fly-through**: HueDepth
+- **forensic**: Luminol
+- **fur**: FurShake
+- **galaxy**: GalacticYear
+- **gallery**: Gallery
+- **generation-loss**: Photocopy
+- **generative**: Denoise
+- **glint**: LightWipe
+- **glints**: GlintDissolve
+- **globe**: Globe
+- **gold**: Cloisonne
+- **golden-ratio**: GoldenSpiral
+- **gradient-map**: DuotoneFade
+- **grayscale**: FadeGrayscale
+- **grow**: IceFerns
+- **gust**: PetalGust
+- **hand**: HandPrints
+- **handwriting**: Sparkler
+- **heart**: HeartWipe
+- **highlighter**: Highlighter
+- **hilbert**: HilbertWipe
+- **hills**: TonalHills
+- **hole**: Gape
+- **hologram**: Hologram
+- **honey**: HoneycombFill
+- **hop**: Undercover
+- **hump**: Inchworm
+- **hyperbolic**: HyperbolicMosaic
+- **illustration**: StippleDissolve
+- **inflate**: FoilBalloon
+- **interference**: MoireWipe
+- **interleave**: BandWipe
+- **iridescent**: SoapFilm
+- **jackhammer**: Jackhammer
+- **keyhole**: KeyholeWipe
+- **keystone**: ProjectorThrow
+- **kinetic**: KineticStripes
+- **kitchen**: GreaseSpots
+- **kite**: Kite
+- **knead**: Knead
+- **landscape**: TonalHills
+- **lantern**: SkyLanterns
+- **laser**: LaserClean
+- **lcd**: DotMatrix
+- **lichtenberg**: LichtenbergBurn
+- **light-leak**: FilmBurn
+- **lightning**: LightningRift
+- **line**: ArcLeaps
+- **line-art**: SpiralLines
+- **links**: Linkup
+- **linocut**: Woodcut
+- **loading**: ProgressiveLoad
+- **long-exposure**: StarTrails
+- **loops**: RodCoils
+- **macro**: Pupil
+- **magazine**: LayoutGrid
+- **magnetic**: FieldReversal
+- **magnify**: LensWipe
+- **marker**: Highlighter
+- **mask**: LumaWipe
+- **masses**: Coalesce
+- **metaball**: LavaLamp
+- **metallic**: ScratchOff
+- **mirror**: Quicksilver
+- **mobius**: SourceSink
+- **moire**: MoireWipe
+- **multiple-exposure**: StrobeToss
+- **music**: EqualizerWipe
+- **needles**: FieldReversal
+- **nested**: Whirl
+- **network**: Neurons
+- **neuron**: Neurons
+- **ocean**: WaveWipe
+- **offset**: OffsetPrint
+- **oil**: GreaseSpots
+- **open**: Umbrella
+- **oscilloscope**: Oscilloscope
+- **overprint**: ThreeInks
+- **party**: Tinsel
+- **paths**: TruchetWipe
+- **pen**: BoxClose
+- **pencil**: SketchDissolve
+- **penrose**: PenroseWipe
+- **perception**: DarkAdapt
+- **phosphor**: RadarSweep
+- **photocopy**: Photocopy
+- **photography**: SlitScan
+- **pieces**: OutlineCrumble
+- **pin**: CornerPin
+- **pinball**: Bumpers
+- **plane**: PaperPlane
+- **planes**: CubistSplit
+- **planet**: JetStreams
+- **plaster**: Jackhammer
+- **plastic**: HeatShrink
+- **play**: SnowballFight
+- **plus**: PlusWipe
+- **poetic**: SkyLanterns
+- **pointillism**: Pointillism
+- **polar**: FlowerWipe
+- **powder**: ColorPowder
+- **press**: Steamroll
+- **projection**: ProjectorThrow
+- **pyro**: FlameJets
+- **quad**: CornerPin
+- **race**: MarbleRace
+- **radar**: RadarSweep
+- **random**: CellDissolve
+- **rearrange**: Recast
+- **regions**: PaintBucket
+- **relief**: GlassRelief
+- **rgb**: PrimaryLights
+- **ribbons**: Braid
+- **ring**: CropCircles
+- **ripples**: RainPuddle
+- **rise**: SkyLanterns
+- **roller**: Steamroll
+- **rubber**: Gape
+- **scanline**: DotMatrix
+- **scatter**: DiffuseDissolve
+- **sci-fi**: Hologram
+- **scratch**: ScratchOff
+- **sea**: ScrollWaves
+- **sepia**: Grisaille
+- **sequins**: SequinStroke
+- **shards**: Reassemble
+- **shear**: HorizontalHold
+- **shield**: ForceField
+- **shimmer**: HeatHaze
+- **shine**: TigerEye
+- **shrink**: Crumple
+- **shutter**: ShutterWipe
+- **slanted**: ColorPanelWipe
+- **slice**: Whittle
+- **slit**: SlitThread
+- **slitscan**: SlitScan
+- **smear**: PixelStretch
+- **snap**: CornerPin
+- **soap**: SoapFilm
+- **spark**: LightningRift
+- **sparkler**: Sparkler
+- **splat**: SnowballFight
+- **sport**: SkiTracks
+- **spring**: PetalGust
+- **squash**: StretchSlide
+- **squeegee**: ScreenPrintWipe
+- **stadium**: CardStunt
+- **stereo**: Anaglyph
+- **sticky**: StickySplit
+- **stipple**: StippleDissolve
+- **stone**: TigerEye
+- **stop-motion**: StopMotion
+- **storm**: Downburst
+- **strands**: Tinsel
+- **strips**: Craze
+- **structure**: PaintBucket
+- **sunflower**: GoldenAngle
+- **sunset**: GoldenHour
+- **sway**: Flutter
+- **sweep**: RadarSweep
+- **swim**: Swim
+- **swing**: Clothesline
+- **swipe**: CardSwipe
+- **tactile**: ScratchOff
+- **tape**: VhsTracking
+- **terminal**: LineFeed
+- **tessellation**: WaveTessellate
+- **textile**: JacquardWeave
+- **thread**: SlitThread
+- **threads**: JacquardWeave
+- **through**: SlitThread
+- **throw**: SnowballFight
+- **tinsel**: Tinsel
+- **tone**: Coalesce
+- **toner**: Photocopy
+- **tones**: Undulate
+- **tool**: Jackhammer
+- **torus**: Donut
+- **toss**: StrobeToss
+- **touch**: HandPrints
+- **toy**: MarbleRace
+- **trails**: StarTrails
+- **translucent**: GreaseSpots
+- **travel**: Wormhole
+- **triangle**: ShardPush
+- **truchet**: TruchetWipe
+- **typing**: LineFeed
+- **ultraviolet**: BlackLight
+- **umbrella**: Umbrella
+- **unfold**: Unbox
+- **vector**: Oscilloscope
+- **viewfinder**: Viewfinder
+- **vignette**: Faint
+- **vortex**: Whirlwind
+- **warm**: GoldenHour
+- **watercolor**: WatercolorDissolve
+- **waveform**: Oscilloscope
+- **wax**: MeltedCrayons
+- **weave**: JacquardWeave
+- **wheat**: CropCircles
+- **wick**: Dunk
+- **winter**: SnowballFight
+- **wire**: RodCoils
+- **wobble**: CoinSettle
+- **woodcut**: Woodcut
+- **workshop**: LaserClean
+- **wormhole**: Wormhole
+
+## Transitions
+
+`name`: description. Parameters as name (type = default). Extra textures are flagged: the host must provide them.
+
+- `Accordion`: The outgoing image folds up like a pleated paper toward one side while the incoming one unfolds out of the other, both in 3D with lit and shadowed pleats. Params: pleats (int = 4), direction (vec2 = vec2(-1, 0)), shading (float = 0.7), perspective (float = 1.5), backColor (vec4 = vec4(0, 0, 0, 1))
+- `AccretionDisk`: A black hole opens in the outgoing picture and shears it into a glowing disk of its own colors; the camera swings down to the edge of the disk, whose far side is seen bent up over the dark shadow, with the incoming picture as the sky warped all around; the disk is swallowed, the hole evaporates and the sky straightens out. Params: tilt (float = 1.36), holeSize (float = 0.085), glow (float = 0.8), hole (vec4 = vec4(0, 0, 0, 1))
+- `AirShow`: Nine jets in a tight arrow formation fly across the outgoing picture, leader ahead and wingmen staggered behind, each laying a trail of colored smoke; the trails billow, swell and merge into one bank of smoke over the frame, and as it drifts apart and thins out the incoming picture shows through. Params: stagger (float = 0.5), billow (float = 1), leaderColor (vec4 = vec4(0.97, 0.97, 0.96, 1)), innerColor (vec4 = vec4(0.16, 0.38, 0.9, 1)), outerColor (vec4 = vec4(0.93, 0.17, 0.2, 1)), jetColor (vec4 = vec4(0.82, 0.84, 0.88, 1))
+- `Alike`: Neighboring areas of the outgoing image with the same color flow together into ever larger rounded shapes; one after another the areas change to the incoming image's colors, part from their old neighbors and join new ones, until the shapes sharpen into the incoming image. Params: size (float = 0.14), likeness (float = 45)
+- `Anaglyph`: The picture turns into a red and cyan 3D anaglyph whose two copies pull apart, more at the bottom of the frame; the cyan eye sees the incoming picture first while the red eye still holds the outgoing one, then the red eye catches up, the copies close together and color returns. Params: depth (float = 0.035)
+- `Anodize`: The outgoing picture is anodized like titanium: as the voltage climbs, interference colors run over it through bronze, purple, blue, gold, pink and green, its bright and dark parts a step apart so its shapes stay readable, and under the running colors it becomes the incoming picture, which loses the oxide and gets its own colors back. Params: voltage (float = 1.2), relief (float = 0.6)
+- `ApertureWipe`: A camera aperture opens its turning blades to reveal the incoming image. Params: blades (int = 6), rotation (float = 60), shadow (float = 0.5)
+- `ArcLeaps`: A thick line leaps along the middle of the frame in ever longer half circles, above then below, often jumping back over its own steps; each arc splits open onto the incoming image, and the openings swell until only fine circles are left. Params: stroke (float = 0.44), startColor (vec4 = vec4(1, 0.8, 0.3, 1)), midColor (vec4 = vec4(1, 0.36, 0.38, 1)), endColor (vec4 = vec4(0.38, 0.36, 0.95, 1))
+- `Arcing`: Electric arcs snap between unseen points all over the outgoing picture: each crackling zigzag arc strikes across a gap for an instant and burns a widening channel of the incoming picture with a hot glowing rim, and as more and more gaps arc over, the burnt channels join up into the incoming picture. Params: gap (float = 0.26), crackle (float = 0.6), glowColor (vec4 = vec4(0.55, 0.5, 1, 1))
+- `ArrowWipe`: A notched arrowhead window onto the incoming image flies in from the edge behind it (or appears at the center), then swells until it fills the frame. Params: direction (vec2 = vec2(1, 0)), notch (float = 0.4), width (float = 80), count (int = 1), origin (bool = false), smoothness (float = 0.004)
+- `Ascii`: The image turns into text-mode characters, denser where it is brighter, the characters scramble into those of the incoming image, then resolve back into it. Params: cellSize (float = 0.04), colored (bool = true), ink (vec4 = vec4(0.3, 1, 0.45, 1)), background (vec4 = vec4(0, 0, 0, 1))
+- `Atom`: A nucleus of the incoming picture appears in the middle of the outgoing one and three glowing electrons race around it on crossed elliptical orbits, each laying a ribbon of the incoming picture with a bright rim; the atom turns and grows while its ribbons and nucleus swell until they fill the frame. Params: laps (float = 1.75), flatness (float = 0.34), rim (vec4 = vec4(1, 1, 1, 1)), electron (vec4 = vec4(0.85, 0.95, 1, 1))
+- `BadBytes`: Bytes of the compressed outgoing picture go bad one after another: everything after each bad byte slips sideways and takes a wrong color, until the incoming picture is decoded instead and recovers segment by segment. Params: rows (float = 30), tint (float = 0.55)
+- `BandWipe`: Alternating bands wipe in from opposite sides together and interleave like fingers, while both images stay still. Params: bands (int = 8), vertical (bool = false), smoothness (float = 0.02), stagger (float = 0.1)
+- `BeadUp`: The outgoing image is a thin film of liquid on glass that pulls itself apart like water on a waxed surface: dry holes open and grow with glossy rolled rims, meet in a web of ridges, the ridges break into round beads that magnify the picture, and the beads dry up over the incoming image. Params: holes (float = 2.5), rim (float = 0.026), gloss (float = 0.7)
+- `BentRays`: The outgoing image is drawn out into flat rays of its own colors that zigzag in and out from the center like a jagged star; the star turns and keeps growing, the colors of the incoming image open along every ray, and the zigzags straighten out into it. Params: rays (float = 12), turns (float = 0.25)
+- `BillowWipe`: The incoming image flows over the outgoing one like one fluid sliding over another, its front rolling up into a row of curling spirals that wind the two images into each other, tighten as they sweep across the frame and drift sideways, then leave it. Params: direction (vec2 = vec2(0, -1)), spacing (float = 0.55), winding (float = 9), drift (float = 0.35)
+- `Bite`: The outgoing image is eaten like a cookie: bites are snapped out of its edges one after another, each deeper than the last and leaving a scalloped tooth-marked hole with a dark bitten rim, a jolt and falling crumbs, until a last big bite takes the rest and leaves the incoming image. Params: bites (int = 6), jolt (float = 0.6), shading (float = 0.6)
+- `BlackLight`: The house lights go out and ultraviolet comes on: the outgoing picture's whites glow lavender and its saturated colors turn neon with a soft halo over a deep violet dark; the incoming picture's most fluorescent parts light up first, the rest follows, then white light comes back on it. Params: glow (float = 1)
+- `Bleach`: Bleach is splashed on the outgoing image like on a dark T-shirt: two ragged stains spread from the splashes, running fast through the image's dark areas and slowly through its light ones, the dye lifting at their edges to a soft rusty orange, then to cream, and the incoming image comes up from the cream until the stains cover the frame. Params: hold (float = 0.8), rings (float = 1), rust (vec4 = vec4(0.96, 0.56, 0.3, 1)), cream (vec4 = vec4(1, 0.93, 0.8, 1))
+- `BlockCover`: Blocks of a solid color pop in at random over the outgoing image until they cover the frame, then pop out in another random order to show the incoming image. Params: blocks (int = 16), color (vec4 = vec4(0.95, 0.32, 0.26, 1)), pop (float = 0.5), smoothness (float = 0.03)
+- `BlockSlide`: The frame is cut into a grid of blocks that slide out one after another in a staggered cascade, some of them shrinking as they go, while the blocks of the incoming image slide in behind them to take their place. Params: grid (ivec2 = ivec2(5, 4)), direction (vec2 = vec2(1, 0)), stagger (float = 0.6), zoom (float = 0.35), background (vec4 = vec4(0, 0, 0, 1))
+- `BloomDissolve`: The highlights of the outgoing image blow out into a soft, wide glow that floods the frame; under it the incoming image takes over, then the glow subsides back into its highlights while the image stays sharp. Params: spread (float = 0.25), threshold (float = 0.6), intensity (float = 1.5), tint (vec3 = vec3(1, 0.9, 0.75))
+- `Blossom`: The outgoing picture is a closed bud: it parts into overlapping petals from its middle, and the petals curl back and open outward like a flower blooming, the outer whorl first and the inner one just after, onto the incoming picture. Params: petals (int = 4), curl (float = 3), overlap (float = 0.55), twist (float = 0.3)
+- `Blueprint`: The outgoing picture turns into a blueprint, white outlines on deep blue drafting paper with a faint grid; its lines are erased patch by patch while the incoming picture's outlines are drafted in, then the incoming picture develops in full color out of its own plan. Params: lineWidth (float = 1.2), grid (float = 0.35), paper (vec4 = vec4(0.11, 0.28, 0.56, 1)), ink (vec4 = vec4(0.92, 0.96, 1, 1))
+- `BokehDissolve`: The image falls out of focus like a camera lens, its highlights swelling into large bright bokeh discs, and the incoming image sharpens back out of its own bokeh. Params: radius (float = 0.05), blades (int = 0), threshold (float = 0.7), intensity (float = 1)
+- `BookFlip`: The right half of the outgoing image is a book page that turns over from right to left on the spine at the middle of the frame, curling near its free edge, its back bringing the left half of the incoming image. Params: perspective (float = 0.5), shading (float = 0.6), curl (float = 0.5)
+- `Bottleneck`: A narrow neck travels down the frame like a ring slipped along a sheet: the outgoing image is pinched into an hourglass and squeezed through it, shaded like a tube where it narrows, and the incoming image swells back to full width above the neck. Params: depth (float = 0.88), neck (float = 0.2), background (vec4 = vec4(0.09, 0.09, 0.11, 1))
+- `Bounce`: The outgoing image drops out of the frame with a few bounces, revealing the incoming one. Params: shadow_colour (vec4 = vec4(0, 0, 0, 0.6)), shadow_height (float = 0.075), bounces (float = 3)
+- `BowTie`: Two triangles grow from the top and bottom edges into a bow tie that reveals the incoming image, with an adjustable shape, and can run in reverse. Params: adjust (float = 0.5), reverse (bool = false)
+- `BowTieHorizontal`: Two triangles grow from the left and right edges into a bow tie that reveals the incoming image
+- `BoxClose`: Pen lines are drawn one after another between the dots of a grid over the picture; each time a square gets its fourth side it pops open on its part of the incoming picture, often two at once when one line closes both, until the grid is complete and the lines fade. Params: boxes (float = 5), thickness (float = 0.012), pen (vec4 = vec4(0.08, 0.08, 0.1, 1))
+- `Braid`: The outgoing image's tones draw out into four broad flat ribbons braided over and under each other, running across the frame; the incoming image's colors travel down them one ribbon at a time while the ground changes behind, then the braid loosens into the incoming image. Params: thick (float = 0.085), vivid (float = 1.5)
+- `BrickCollapse`: Faint mortar joints turn the outgoing image into a brick wall: one brick of the bottom course is yanked out downward, the steep wedge of bricks it held drops through the hole, and the collapse spreads sideways course by course until the last bricks at the edges tumble out and the incoming image stands where the wall was. Params: rows (int = 7), origin (float = 0.5), shading (float = 0.6)
+- `BrushWipe`: A few broad brush strokes sweep across the frame in turn, back and forth, painting in the incoming image with streaky bristle edges and dry, ragged ends. Params: strokes (float = 4), angle (float = -7), roughness (float = 0.6), waviness (float = 0.5)
+- `Buffering`: Five dots of the incoming picture pop up in a row and hop in a staggered wave like a loading indicator, stretching in the air and squashing on landing, then huddle together, melt into one gooey bar and swell into the full frame. Params: gooeyness (float = 0.08)
+- `Bullseyes`: The outgoing image turns into a patchwork of small and large squares where concentric circles, squares and diamonds in flat colors of both images keep pulsing outwards, one inside another, from the middle of the frame to its corners; the last pulse of each square opens onto the incoming image. Params: count (float = 4), split (float = 0.45), spread (float = 0.5)
+- `Bumpers`: A chrome pinball pings between pop bumpers standing on the outgoing picture: each hit lights a bumper, kicks the picture and fires neon rings whose bands show the incoming picture and thicken until all the bursts join up. Params: kick (float = 1), glow (float = 1), colorA (vec4 = vec4(1, 0.25, 0.5, 1)), colorB (vec4 = vec4(0.15, 0.85, 1, 1)), colorC (vec4 = vec4(1, 0.78, 0.15, 1)), ballColor (vec4 = vec4(0.93, 0.96, 1, 1))
+- `BurnThrough`: The outgoing image burns away in noisy, glowing patches. Params: burnColor (vec3 = vec3(1, 0.5, 0))
+- `ButterflyFlight`: The outgoing picture becomes a butterfly: its two halves round off into wings that start beating, folding toward the viewer on the center line, and the butterfly flutters away up and to the right, growing smaller as it bobs along, until it leaves the frame and its shadow fades off the incoming picture. Params: beats (float = 5)
+- `ButterflyWaveScrawler`: Wavy, color-separated ripples scramble the outgoing image into the incoming one. Params: amplitude (float = 1), waves (float = 30), colorSeparation (float = 0.3)
+- `CameraShake`: The camera jolts violently in random directions, with motion blur and color fringes along each jolt; the cut happens at the peak of the shake, which then settles on the incoming image. Params: strength (float = 0.5), jolts (float = 12), blur (float = 0.5), split (float = 0.5)
+- `Capsules`: Round-ended diagonal pills shoot out of dots in opposite directions, two flat colors nested one inside the other, then the incoming image inside them, until the pills fatten and close up. Params: lanes (float = 7), angle (float = 32), firstColor (vec4 = vec4(1, 0.36, 0.3, 1)), secondColor (vec4 = vec4(1, 0.8, 0.25, 1))
+- `Captcha`: Gutters split the outgoing picture into an image-challenge grid; tile after tile is clicked in an overlapping cascade, shrinking inside its square under a check badge, then washing out and growing back as its part of the incoming picture, until the gutters close. Params: tiles (float = 3), span (float = 0.35), gutter (vec4 = vec4(1, 1, 1, 1)), badge (vec4 = vec4(0.1, 0.45, 0.91, 1))
+- `CardDeal`: The incoming image is dealt onto the frame like a hand of cards: tile after tile is flicked from below the frame, spinning through the air with a lifting shadow, and slides to a stop in its place until the picture is complete. Params: grid (ivec2 = ivec2(4, 3)), deck (vec2 = vec2(0.5, -0.4)), spin (float = 0.6), shadow (float = 0.5)
+- `CardStunt`: The outgoing image turns into a stadium card-stunt, a mosaic of held-up colored cards over dark stands; a slightly sloppy crowd wave runs across and every card flips over to its color in the incoming image, then the cards melt back into the full incoming image. Params: columns (float = 40), sloppiness (float = 0.5)
+- `CardSwipe`: The outgoing image is flicked off like the top card of a stack, swinging around a point below it as it flies out, while the incoming card behind it grows to fill the frame. Params: direction (vec2 = vec2(1, 0.25)), rotation (float = 0.5), depth (float = 0.15), backColor (vec4 = vec4(0.06, 0.06, 0.07, 1))
+- `CellDissolve`: Irregular cells, like cracked mud or soap foam, switch to the incoming image one by one, with an optional bright border glowing along the cracks between them. Params: cells (float = 8), smoothness (float = 0.1), border (float = 0.006), borderColor (vec4 = vec4(1, 0.95, 0.8, 1)), seed (float = 0)
+- `Centrifuge`: The outgoing picture is spun like a sample in a centrifuge and separates by weight: its darkest parts let go first and are flung outward in curving spiral streaks, lighter and lighter parts follow, and the incoming picture shows where they left. Params: separation (float = 0.85), spin (float = 0.3), twist (float = 1.5)
+- `Champagne`: A frothy jet of champagne shoots up from the bottom middle of the frame, throwing droplets ahead of it; wherever the spray lands it splats into cream foam, the splats spread outward and merge, and as the jet flies off the foam fizzes away onto the incoming image. Params: splashes (float = 7), fizz (float = 0.35), foam (vec4 = vec4(1, 0.97, 0.88, 1)), spray (vec4 = vec4(1, 0.94, 0.78, 1))
+- `CheckerWave`: An undulating 3D op-art checkerboard flag ripples across the frame with wave shading as light squares open onto the incoming image and swell with the wave until they merge. Params: squares (float = 8), waveAmplitude (float = 0.12)
+- `Chessboard`: A chessboard pattern of squares reveals the incoming image. Params: grid_num (float = 10)
+- `Choppy`: The outgoing picture turns out to be a reflection on open water: wind picks up and breaks it into long wavering slivers, every slope that tips over mirrors the incoming picture instead, and the water calms down on it. Params: waves (float = 1), size (float = 1)
+- `Chrysanthemum`: Firework shells burst one after another over the outgoing picture, each into a sphere of colored sparks whose trails droop under gravity; every trail is a streak of the incoming picture that widens behind its spark until the bursts fill the frame with it. Params: burstSize (float = 1), droop (float = 0.5)
+- `CircleBurst`: Discs of three solid colors burst out of a point one after another, each covering the last, then a hole bursts open from the same point in the last one to reveal the incoming image. Params: center (vec2 = vec2(0.5, 0.5)), color1 (vec4 = vec4(0.99, 0.79, 0.29, 1)), color2 (vec4 = vec4(0.95, 0.38, 0.33, 1)), color3 (vec4 = vec4(0.13, 0.15, 0.3, 1)), stagger (float = 0.3)
+- `CircleIris`: The outgoing image closes into a circle over a background color, then the incoming one opens from it. Params: center (vec2 = vec2(0.5, 0.5)), backColor (vec4 = vec4(0.1, 0.1, 0.1, 1))
+- `CircleOpen`: A soft-edged circle opens from the center to reveal the incoming image. Params: smoothness (float = 0.3), opening (bool = true), center (vec2 = vec2(0.5, 0.5))
+- `CirclePacking`: Fine, slowly turning guide circles pack the outgoing picture into an Apollonian gasket; the biggest circles open first, each swelling from its own center into a bright-rimmed window on the incoming picture, then the next sizes follow, faster and faster down into the ever smaller gaps. Params: depth (float = 0.6), lineColor (vec4 = vec4(1, 1, 1, 0.8))
+- `Clapperboard`: A classic black-and-white diagonal-striped cinema clapperboard bar snaps shut from the top edge onto the bottom bar, triggering a crisp white sync flash at impact, and swings back open to reveal the incoming image. Params: stripes (float = 8), flashIntensity (float = 0.85)
+- `Cleave`: The incoming image is driven into the outgoing one like a wedge into a log: a crack runs ahead of its point, the two halves are shoved aside and bunch up against its sides, then fall apart out of the frame. Params: direction (vec2 = vec2(0, -1)), opening (float = 18), squash (float = 0.6), shading (float = 0.7)
+- `ClockWipe`: A wipe that sweeps around the center from a starting angle. Params: startingAngle (float = 90), center (vec2 = vec2(0.5, 0.5))
+- `Cloisonne`: Gold wires net the outgoing picture into cells and curl inwards into scrolls, while the incoming picture wells up between their turns as glossy domed enamel. Params: scrolls (float = 3.6), turns (float = 4.5), wireWidth (float = 1), gloss (float = 1), wireColor (vec4 = vec4(1, 0.76, 0.3, 1))
+- `Clothesline`: The camera pulls back to show the outgoing image as a print hung by two clothespins on a line in front of a wall, the line is pulled sideways and carries it away while the incoming print slides in, both prints swinging and tilting like hanging paper, then the camera moves back in on the incoming print until it fills the frame. Params: direction (float = 1), sway (float = 0.5), size (float = 0.72), background (vec4 = vec4(0.86, 0.84, 0.8, 1)), lineColor (vec4 = vec4(0.42, 0.34, 0.26, 1)), pinColor (vec4 = vec4(0.84, 0.68, 0.47, 1))
+- `CloudBanks`: The outgoing image's flat tones pile up into four banks of round clouds drifting past each other; puffs in the incoming image's colors well up inside each bank and swell until it has changed color, then the clouds melt into the incoming image. Params: drift (float = 1), vivid (float = 1.5)
+- `CloudDive`: The camera dives down through a deck of clouds: sunlit billows with shadowed undersides drift in over the outgoing picture and rush past the lens layer after layer, a brief white-out inside the cloud, then the billows thin and part as the incoming picture opens out below them. Params: density (float = 0.85), shade (vec4 = vec4(0.56, 0.62, 0.74, 1))
+- `Coalesce`: The outgoing image's dark and light areas run together into two large flat masses of its own colors, edged by a band of their middle tone; the masses travel across the frame, merge and part, carrying their colors along, until they settle where the incoming image is dark and light and its shapes come out of them. Params: tightness (float = 11)
+- `CodeRain`: The outgoing image darkens into a grid of flickering code characters tinted by its colors, then glowing streams of characters fall down the columns at their own speeds, each with a bright head and a fading tail, leaving the incoming image behind. Params: cellSize (float = 0.045), trail (float = 0.5), tint (float = 0.5), glow (vec4 = vec4(0.2, 1, 0.4, 1))
+- `CoinSettle`: The incoming image settles onto the outgoing one like a spun coin coming to rest: it starts standing on its edge, then leans over while its lifted side whirls around faster and faster with a sweeping shadow, rocking on its corners in a quickening rattle, until it drops flat and still over the frame. Params: whirls (float = 4.5), twist (float = 0.6), shading (float = 0.7)
+- `ColorCoords`: A crossfade in which the colors of one image displace the other
+- `ColorDistance`: Pixels switch to the incoming image in order of how close their colors are. Params: power (float = 5)
+- `ColorFields`: Every part of the outgoing image is drawn toward one of fourteen drifting points, so the image stretches into large soft-cornered fields of flat color edged with the squeezed rest of the picture; field by field the colors turn to the incoming image's, then the fields let go and it spreads back. Params: crispness (float = 70), travel (float = 0.2)
+- `ColorPanelWipe`: Solid color panels, slightly staggered, sweep across and cover the frame, then sweep off the far side and reveal the incoming image. Params: direction (vec2 = vec2(1, 0)), panels (int = 3), color1 (vec4 = vec4(0.98, 0.76, 0.22, 1)), color2 (vec4 = vec4(0.93, 0.33, 0.36, 1)), color3 (vec4 = vec4(0.16, 0.2, 0.42, 1)), stagger (float = 0.35), skew (float = 0.25)
+- `ColorPhase`: A crossfade in which each color channel changes at a different time. Params: fromStep (vec4 = vec4(0, 0.2, 0.4, 0)), toStep (vec4 = vec4(0.6, 0.8, 1, 1))
+- `ColorPowder`: Handfuls of bright colored powder are thrown across the outgoing image one after another; each grainy cloud puffs out and dyes the image, and as it thins and drifts off it leaves the incoming image underneath. Params: density (float = 0.85), cloudSize (float = 1)
+- `ColorWrap`: Each color channel of the outgoing image is shifted and wraps around into psychedelic bands, while crossfading to the incoming image. Params: r_strength (float = 1), g_strength (float = 1), b_strength (float = 1)
+- `Comb`: The frame is cut into interleaved strips that slide in opposite directions, each pushing the outgoing image out and the incoming one in. Params: strips (int = 10), vertical (bool = false)
+- `ComicPanels`: The frame splits into slanted comic-book panels with gutters and ink borders; one after another in reading order, each panel lifts off the page with a zoom kick and a drop shadow and punches over to the incoming image, then the gutters close up over the full incoming image. Params: gutter (float = 0.03), gutterColor (vec4 = vec4(1, 1, 1, 1)), borderColor (vec4 = vec4(0, 0, 0, 1)), seed (float = 0)
+- `Condensation`: Warm breath fogs the cold glass in front of the picture: an uneven milky haze blooms out from the middle, water beads swell in it and act as tiny lenses holding sharp upside-down views, a few grow heavy and run down leaving clear trails, then the fog evaporates from the edges inward, the beads last, off the incoming picture. Params: droplets (float = 8), milk (float = 0.7)
+- `CorePunch`: The outgoing image is a thick solid block: a round core is scored in its middle and punched straight back through it, showing the bore's shaded walls, and drops away behind; then a wider ring is punched out around the hole, then another, until the outer frame is punched back and falls, leaving the incoming image. Params: thickness (float = 0.35), shading (float = 0.7)
+- `CornerPin`: The incoming image appears as a small card in the middle of the frame, then its corners are pinned out to the corners of the frame one after another, each snapping into place with a springy overshoot that skews the card in perspective, until it lies flat over the whole frame. Params: start (float = 0.2), overshoot (float = 1.2), shadow (float = 0.5)
+- `Crankshaft`: The picture is cut into upright slats hung on the throws of one crankshaft: as it turns, each slat circles up and back while the slat of the incoming picture on the opposite throw circles down and forward into its place, the turn rolling across the frame from left to right. Params: slats (float = 6), depth (float = 0.5)
+- `Craze`: The outgoing image is a brittle coat on a sheet pulled from both sides: it stretches, a crack runs down its middle and gapes open, then cracks run down the middle of every piece in turn, each strip snapping back to its own width as the gaps widen onto the incoming image, until the strips lose their grip and drop out of the frame. Params: levels (int = 3), shadow (float = 0.45)
+- `CrazyParametricFun`: The outgoing image is pulled along a parametric curve into a psychedelic swirl. Params: a (float = 4), b (float = 1), amplitude (float = 120), smoothness (float = 0.1)
+- `CropCircles`: The outgoing image turns into a golden cereal field seen from above; discs, then wide rings around them, are flattened one after another by fronts sweeping in alternating directions, their combed stalks carrying the incoming image, until the standing ridges close and the straw color drains away. Params: straw (float = 0.7), satellites (int = 6), center (vec2 = vec2(0.5, 0.5)), wheat (vec4 = vec4(0.93, 0.76, 0.36, 1))
+- `CrossProcess`: The picture takes on a cross-processed look with punchy reds and yellows and lifted blue shadows while its three dye layers develop the incoming picture out of step, red from the highlights down, blue from the shadows up and green from the midtones, before the curves relax. Params: strength (float = 1)
+- `CrossWarp`: The outgoing image zooms in while the incoming one zooms out into place, sweeping from right to left
+- `CrossZoom`: A crossfade through a strong zoom blur. Params: strength (float = 0.4)
+- `Crosshatch`: The incoming image appears through a crosshatch of lines spreading from the center. Params: center (vec2 = vec2(0.5, 0.5)), threshold (float = 3), fadeEdge (float = 0.1)
+- `Crumple`: The outgoing image crumples into a creased paper ball, shaded along its folds, which is then tossed away to reveal the incoming image. Params: creases (int = 16), size (float = 0.2), direction (vec2 = vec2(1, 0.4)), paper (vec4 = vec4(0.96, 0.95, 0.91, 1)), shadow (vec4 = vec4(0, 0, 0, 0.45))
+- `CryoJets`: Nozzles along the bottom of the frame fire tall white jets of cold fog in a quick chase from the middle out to the sides; the plumes billow and merge, then lift off their nozzles and break up as they drift away, leaving the incoming picture behind. Params: jets (float = 5), chase (float = 0.5), fogColor (vec4 = vec4(0.97, 0.98, 1, 1)), shadeColor (vec4 = vec4(0.72, 0.8, 0.92, 1))
+- `Cube`: The two images are faces of a box that turns a quarter turn in perspective, the outgoing face darkening as it turns away, above a reflective floor. Params: persp (float = 0.7), unzoom (float = 0.3), reflection (float = 0.4), floating (float = 3), shading (float = 0.5)
+- `CubistSplit`: Fractures the frame into overlapping angular Cubist planes tilted at shifting perspectives with warm and cool tonal facets before unifying into the incoming image. Params: facets (float = 6), tilt (float = 0.35), warmth (float = 0.24)
+- `Curdle`: The outgoing picture curdles: it separates into soft lumps with pale, milky whey opening between them onto the incoming picture, and each lump's content squeezes in toward its own middle as the lumps shrink away, until only the incoming picture remains. Params: size (float = 4), whey (vec4 = vec4(0.97, 0.95, 0.85, 0.35))
+- `CurtainRise`: The outgoing image rises like a theater festoon curtain: cords lift its hem into scalloped swags while the fabric gathers into shaded ruffles, and it is drawn up out of the frame over the incoming image. Params: swags (float = 3), sag (float = 0.14), ruffles (float = 14), shading (float = 0.7)
+- `Curtains`: The outgoing image parts in the middle like stage curtains, gathering into shaded folds as it is pulled to the sides. Params: folds (float = 7), shading (float = 0.7), bunch (float = 0.12), sway (float = 0.4)
+- `CurvedWipe`: The outgoing image is pulled away by its middle: the wipe edge bulges into a smooth curve that leads the way, then flattens as it reaches the far side. Params: direction (vec2 = vec2(0, 1)), curvature (float = 0.6), smoothness (float = 0.02), shadow (vec4 = vec4(0, 0, 0, 0.4))
+- `CylinderRoll`: The frame wraps around a drum that rolls up, the outgoing image turning away over its top in a motion blur and the incoming one coming around from below and unrolling flat. Params: curvature (float = 0.8), blur (float = 0.5), shading (float = 0.6), chroma (float = 0.5), downward (bool = false)
+- `Cymatics`: The outgoing image is a layer of sand on a vibrating plate: it shivers, then runs together into the symmetric lines of a sound figure, uncovering the incoming image beneath as the plate, before the lines thin out and their grains hop off. Params: modeX (float = 3), modeY (float = 5), lineWidth (float = 0.45)
+- `DamBreak`: The outgoing image is a body of water held back by a dam on one side: the dam gives way, its top sinks toward the open side into a long rippling slope with a glossy, foaming surface that rushes out of the frame, stretching the picture along the flow, and the rest drains away, revealing the incoming image. Params: gloss (float = 0.6), foam (float = 0.6), leftward (bool = false)
+- `DarkAdapt`: The lights go down and the eye switches to night vision: reds sink to black first while blues stay bright, color drains into a grainy blue-gray where the very center goes dim, the picture changes in the dark, and the incoming one regains its colors as day vision returns. Params: darkness (float = 0.9), grain (float = 0.35)
+- `DefocusBlur`: A crossfade through an out-of-focus blur. Params: blurSize (float = 0.02)
+- `Deinterleave`: The outgoing image comes apart like interlaced lines of data: its even rows slide up and its odd rows slide down into two half-height copies, each copy splits again into four, then eight; the copies flip over to the incoming image, whose rows interleave back into one picture. Params: stages (int = 3), gap (vec4 = vec4(0.08, 0.08, 0.09, 1))
+- `Denoise`: Colored grain rises over the outgoing image while its detail melts into soft blobs, like the first steps of an image generator; then the sampler runs backward and the incoming image is generated out of the noise, broad colored masses first and fine detail last. Params: steps (float = 28), grain (float = 150), strength (float = 0.8)
+- `DiamondWipe`: A soft-edged diamond grows from the center to reveal the incoming image. Params: center (vec2 = vec2(0.5, 0.5)), smoothness (float = 0.03)
+- `DiffuseDissolve`: The outgoing image diffuses into a shimmering, grainy haze, as if its pixels were scattered further and further from where they belong, and the incoming image condenses back out of the haze as they settle into place. Params: radius (float = 0.06), grainSize (float = 0.004), shimmer (float = 0.5)
+- `Directional`: The incoming image pushes the outgoing one out in a given direction. Params: direction (vec2 = vec2(0, 1))
+- `DirectionalEased`: Like Directional, with an eased movement. Params: direction (vec2 = vec2(0, 1))
+- `DirectionalScaled`: Like Directional, with both images scaled down while they slide. Params: direction (vec2 = vec2(0, 1)), scale (float = 0.7)
+- `DirectionalWarp`: A diagonal wipe with a warped, smeared edge. Params: smoothness (float = 0.1), direction (vec2 = vec2(-1, 1))
+- `DirectionalWipe`: A straight wipe in any direction, diagonal and soft-edged by default; a smoothness of 0 gives a hard edge. Params: direction (vec2 = vec2(1, -1)), smoothness (float = 0.5)
+- `DiscCascade`: A disc cut from the middle of the outgoing image makes a half turn, then the four discs inscribed in the quarters of the frame, then sixteen smaller ones; the smallest discs spin a full turn while the image changes to the incoming one, whose larger discs then turn back one size at a time until it is whole. Params: levels (int = 3), shadow (float = 0.5)
+- `Disintegrate`: The outgoing image crumbles into fine dust from one side, its grains blown away by the wind and fading out, revealing the incoming image underneath. Params: particleSize (float = 0.008), direction (vec2 = vec2(1, -0.15)), spread (float = 0.75)
+- `DisplacementMap`: A crossfade in which a displacement map (an extra grayscale texture) warps both images. Params: strength (float = 0.5). Extra textures: displacementMap
+- `DitherDissolve`: The incoming image appears through a regular 8x8 ordered dither pattern, like a retro computer screen. Params: dotSize (float = 0.02)
+- `DominoFall`: The outgoing image is cut into standing slats that topple backward like dominoes in a chain reaction across the frame, each one leaning onto the next and knocking it over, until they all lie flat and reveal the incoming image. Params: count (int = 12), reverse (bool = false), knock (float = 0.2), lean (float = 0.8), perspective (float = 0.8), shading (float = 0.6)
+- `Donut`: The outgoing image curls back into a tube along its longer side, then the tube bends round until its two ends meet in a ring, which rolls away out of the frame like a wheel, uncovering the incoming image
+- `DoomMelt`: The outgoing image melts down in uneven columns, like the Doom screen wipe. Params: bars (int = 30), amplitude (float = 2), noise (float = 0.1), frequency (float = 0.5), dripScale (float = 0.5)
+- `Doorway`: The outgoing image opens like double doors swinging toward the viewer, as the incoming one comes forward from the dark room behind, with a floor reflection. Params: reflection (float = 0.4), perspective (float = 0.4), depth (float = 3)
+- `DotMatrix`: Quantizes the image into a 4-shade olive-green handheld dot-matrix LCD grid with pixel-gap shadows, sweeps in the next frame by scanline, and restores full color. Params: pixelCount (float = 64), darkShade (vec4 = vec4(0.06, 0.22, 0.06, 1)), lightShade (vec4 = vec4(0.61, 0.74, 0.06, 1))
+- `Downburst`: A storm darkens the outgoing picture and a heavy shaft of rain falls from its cloud base, hits the ground and bursts out both ways in curling gust fronts that race to the edges and swell up to fill the frame; behind the rain the incoming picture shows grey and streaked, then clears as the shower passes. Params: center (float = 0.5), rain (float = 0.6), hazeColor (vec4 = vec4(0.5, 0.54, 0.6, 1)), rainColor (vec4 = vec4(0.86, 0.9, 0.95, 0.55))
+- `Drape`: The outgoing image hangs like a sheet of fabric that is let go at the top: it collapses into soft, uneven folds that hide one another as the cloth bunches up and slides down out of the frame, revealing the incoming image behind it. Params: folds (float = 6), depth (float = 0.7), sway (float = 0.4), shadow (float = 0.5)
+- `Dreamy`: A crossfade with a gentle wavy distortion
+- `DreamyZoom`: Zooms and rotates into a bright flash, then out to the incoming image. Params: rotation (float = 6), scale (float = 1.2)
+- `Drench`: A bucket of water is thrown at the lens from the lower left: spray hits first, then a thick sheet floods the lens, bending, blurring and glinting the picture, and the incoming picture washes in under the water; the sheet drains from the top, leaving rivulets and beads that slide off the lens. Params: refraction (float = 1), cling (float = 0.4)
+- `DropHop`: The outgoing picture beads up into a glossy drop resting on a pool of the incoming picture; it drains into the pool with a ring of ripples but leaves a smaller drop that hops up and lands a little further on, again and again, until the last drop melts into the pool. Params: steps (float = 4), gloss (float = 0.8)
+- `Dunk`: The outgoing picture is dunked like a biscuit into coffee: the coffee wicks up from the bottom edge, racing through its light areas and creeping around its dark shapes behind a brown tide line, and the soaked part shows the incoming picture stained brown, clearing as it settles. Params: hold (float = 0.8), stain (float = 0.85), coffee (vec4 = vec4(0.45, 0.27, 0.13, 1))
+- `DuotoneFade`: The outgoing image is printed in two inks, shadows first, as a bold high-contrast duotone; the incoming image is printed over it in the same two inks, its dark tones landing before its highlights, then its own colors come back, highlights first. Params: shadowInk (vec4 = vec4(0.11, 0.09, 0.46, 1)), highlightInk (vec4 = vec4(1, 0.45, 0.62, 1)), contrast (float = 0.6), grain (float = 0.4)
+- `EchoSlide`: The outgoing image slides away leaving a trail of discrete fading copies of itself, a stroboscopic echo, and the incoming image's echoes converge into place. Params: direction (vec2 = vec2(1, 0)), echoes (int = 4), trail (float = 0.25), decay (float = 0.5)
+- `EdgeGlow`: Both images fade through black with their edges glowing. Params: edge_thickness (float = 0.001), edge_brightness (float = 8)
+- `EmptySlot`: The picture becomes a sliding tile puzzle: one tile is lifted out, the empty slot wanders through the grid as each neighbouring tile slides into it and turns over to show its part of the incoming picture, then the missing tile drops back in. Params: groove (float = 0.012), tray (vec4 = vec4(0.12, 0.12, 0.12, 1))
+- `EqualizerWipe`: The incoming image rises from the bottom of the frame in vertical bars that bounce up and down like an audio equalizer, lit in segments and each topped by a floating peak cap that falls back slowly, their average level climbing until they fill the frame. Params: bars (int = 16), bounce (float = 0.3), segments (int = 24), capColor (vec4 = vec4(1, 1, 1, 1))
+- `EuclidSquares`: The outgoing image settles into a wall of flat squares, each rectangle filled with the largest squares that fit and the rest with smaller and smaller ones; as the corners glide, rows of tiny squares swell out of nothing, squares of the incoming image's colors open inside them, the smallest first, and they clear up into it. Params: glide (float = 1), vividness (float = 0.6)
+- `EyeBlink`: Curved eyelids close from the top and bottom over the outgoing image, which blurs and dims, then open on the incoming image as it comes back into focus, as if the viewer blinked. Params: blur (float = 0.5), softness (float = 0.12), blinks (int = 1), color (vec4 = vec4(0.03, 0.02, 0.02, 1))
+- `FacetedGlass`: The frame is seen through a pane of irregular cut-glass facets, each one showing its own shifted, zoomed and tilted view of the image, with bright beveled edges and thin dark seams; the facets turn to the incoming image one by one, then the glass flattens out and clears. Params: facets (float = 5), refraction (float = 0.1), bevel (float = 0.6), highlight (vec4 = vec4(1, 0.98, 0.92, 1)), seed (float = 0)
+- `Fade`: A linear crossfade between the two images
+- `FadeColor`: A fade through a solid color, black by default. Params: color (vec4 = vec4(0, 0, 0, 1)), colorPhase (float = 0.4)
+- `FadeGrayscale`: A crossfade through grayscale. Params: intensity (float = 0.3)
+- `Faint`: The viewer faints: the outgoing image splits into two swaying copies of itself and blurs while the edges of the view darken and close in, in two heartbeat throbs, down to a last pinpoint of light; the incoming image comes back blurred and doubled through a narrow tunnel, which widens again in throbs as the two copies drift together and lock. Params: separation (float = 0.07), blur (float = 0.6), color (vec4 = vec4(0, 0, 0, 1))
+- `FallOver`: The outgoing image falls over backward, hinged on its bottom edge, revealing the incoming one behind it. Params: perspective (float = 0.8), shading (float = 0.7)
+- `FalseReflection`: The lower half of the outgoing picture turns to rippling water that reflects the incoming one instead; the whole world then turns upside down around the waterline, the reflection becomes real and the old picture is left shimmering in the water, until the water clears and goes still. Params: ripples (float = 0.5), tint (float = 0.6), clockwise (bool = false)
+- `FieldReversal`: The outgoing picture combs itself into thousands of small colored needles lined up on the field between two magnetic poles; the poles wheel round half a turn, every needle swings with the field and rolls over to the incoming picture's color as it reverses, and the needles sharpen back into the incoming picture. Params: needles (float = 34), stretch (float = 1.6), relief (float = 0.7)
+- `Filament`: The outgoing picture cools down like a glowing filament, its dark parts going out first and its highlights fading last through white, yellow, orange and red, while the incoming picture heats up the opposite way, brightest parts first as red-hot lines, until it reaches its true colors
+- `FilmBurn`: Glowing film-burn light leaks wash over the image and reveal the incoming one. Params: Seed (float = 2.31)
+- `FilmDissolve`: A cross-dissolve blended in linear light, as light adds up on film: the frame keeps its brightness all the way through and the highlights of each image shine through the other. Params: overlap (float = 0.25), smoothness (float = 0.5)
+- `FilmLeader`: A clock hand sweeps the outgoing image away to reveal a scratched film countdown, with crosshair rings and big numbers counting down, each sweep wiping in the next one, and the last sweep reveals the incoming image in its wake. Params: count (int = 3), wear (float = 0.5), leaderColor (vec4 = vec4(0.8, 0.78, 0.74, 1)), inkColor (vec4 = vec4(0.07, 0.07, 0.07, 1))
+- `FilmStrip`: The picture slips like film in a projector gate: it shrinks to show the sprocket holes, the strip runs down with motion blur and a slight weave, then the incoming frame lands in place. Params: frames (int = 2), shrink (float = 0.2), blur (float = 0.5), weave (float = 0.5), filmColor (vec4 = vec4(0.06, 0.05, 0.05, 1)), holeColor (vec4 = vec4(0.96, 0.93, 0.85, 1))
+- `Fisheye`: The outgoing image bulges toward the viewer through a strong fisheye lens, then the incoming one flattens back into place. Params: strength (float = 0.8)
+- `FiveTriangles`: The outgoing image breaks into tiny triangles; in each group of five the middle one grows over the other four, then five of those become one, and so on at ever new angles, up to a few huge flat triangles; they take the incoming image's colors and each rolls open into five smaller ones until they are the incoming image
+- `FlameJets`: A row of six flame jets along the bottom of the frame fires in a chase from the middle pair outward; each jet roars up as a white-hot column with ragged tongues breaking off its top, and the heat plume widening behind it shimmers open onto the incoming image until the plumes meet. Params: height (float = 0.85), shimmer (float = 1), flame (vec4 = vec4(1, 0.42, 0.08, 1))
+- `FlameWipe`: A wall of flames sweeps across the frame, scorching the outgoing image ahead of it and leaving the incoming image under a fading warm glow. Params: direction (vec2 = vec2(0, 1)), height (float = 0.4), scorch (float = 0.7), glow (float = 0.6), color (vec3 = vec3(1, 0.4, 0.08))
+- `FlashFade`: A crossfade that brightens toward a color in the middle. Params: color (vec3 = vec3(0.9, 0.4, 0.2))
+- `FlowDissolve`: Both images ride one current full of eddies: a sharp front sweeps across it and is wound into curls by every eddy it crosses, the outgoing image carried downstream ahead of it while the incoming one pours in behind, until the incoming image settles sharp. Params: direction (vec2 = vec2(1, 0)), travel (float = 0.4), swirl (float = 1), seed (float = 0)
+- `FlowerWipe`: A flower shape with several petals grows to reveal the incoming image. Params: segments (int = 5)
+- `Flutter`: The outgoing image is let go and falls like a sheet of paper: it tips back and sinks while gliding from side to side, its leading edge dipping and rising at the end of each swing, until it drops out of the bottom of the frame, casting a shadow on the incoming image. Params: swings (float = 1.5), sway (float = 0.3), shading (float = 0.7)
+- `FlyEye`: The image breaks into a fly's-eye grid of lenses with color separation. Params: size (float = 0.04), zoom (float = 50), colorSeparation (float = 0.3)
+- `FoilBalloon`: The outgoing picture is blown up into a shiny foil balloon, its welded seams drawing in and puckering, its skin catching bright reflections; it floats off, tumbles over in the air, and its back is the incoming picture, which lets the air out and flattens into the frame. Params: puff (float = 0.34), shine (float = 0.85), tumble (float = 0.6), sky (vec4 = vec4(0.56, 0.74, 0.88, 1))
+- `Fold`: The incoming image unfolds from the left while the outgoing one folds away to the right
+- `FoldedInk`: Ink by ink, the outgoing image's tones fold over the middle of the frame into a symmetrical blot of its own colors on a pale ground; the blot changes into the incoming image's, which unfolds ink by ink, and its colors seep back slowly, light tones first. Params: margin (float = 0.7), vivid (float = 1.5)
+- `ForceField`: The outgoing image sits behind a hexagonal energy shield that takes four shots in a row: each hit flares, a wave of lit hexagons ripples out from it and bends the picture like a lens, and every hexagon the wave passes turns into the incoming image from its center. Params: size (float = 9), glow (float = 1), shieldColor (vec4 = vec4(0.35, 0.85, 1, 1))
+- `FrostWipe`: Ice crystals grow in from the edges of the frame with feathery, branching fronts, frosting the outgoing image white and blurry until it is covered, then thaw back out to the edges on the incoming image. Params: spread (float = 0.5), scale (float = 5), blur (float = 0.5), color (vec4 = vec4(0.86, 0.93, 1, 1))
+- `FullHouse`: A number-puzzle grid of nine by nine cells in heavier three by three boxes appears over the grayed outgoing picture; its cells fill in with the incoming picture one by one, box after box, and each row, column or box that is complete flashes with a sweep of light, until the whole board is the incoming picture. Params: flash (float = 0.9), gridColor (vec4 = vec4(0.05, 0.05, 0.08, 1))
+- `Funnel`: The outgoing image narrows into a curved funnel toward a point on the bottom edge and slides into it, its sides bending like a window minimized into a dock, revealing the incoming image behind it. Params: target (float = 0.7), curvature (float = 0.8), shadow (float = 0.5)
+- `FurShake`: The outgoing picture grows a thick coat of fur and shakes itself like a wet animal: the skin rolls from side to side, the long hair whips after it, and each lash leaves more of the coat in the colors of the incoming picture, which settles and grows smooth again. Params: fur (float = 0.13), density (float = 80), shake (float = 0.6)
+- `GalacticYear`: The outgoing picture turns into a leaning galaxy of its own colors, its heart setting off first and its rim last; the incoming picture is already in the bright heart and opens outward as every circle finishes its one full turn. Params: lean (float = 0.5), stars (float = 1), glow (float = 1)
+- `Gallery`: The camera pulls back from the outgoing image to show it as a slide hanging in a row on a wall in perspective, the row glides along as each slide turns away from the center, and the camera moves back in on the incoming slide until it fills the frame. Params: direction (float = 1), tilt (float = 0.6), gap (float = 0.15), zoom (float = 2), reflection (float = 0.3), background (vec4 = vec4(0.07, 0.07, 0.08, 1))
+- `Gape`: The outgoing image is a rubber sheet with a short slit, pulled from its left and right sides: the slit gapes into an almond and then a wide oval hole, the picture around it stretching along the rim and squeezed across it, until the hole has swallowed the frame and shows the whole incoming image. Params: center (vec2 = vec2(0.5, 0.5)), slit (float = 0.22)
+- `Gels`: Wide sheets of colored lighting gel glide across at different angles while slowly turning, each leading edge swaps the two images and each sheet tints what it lies on, until the last one has crossed and the colors drain out of the incoming image. Params: density (float = 0.85), width (float = 0.5), color1 (vec4 = vec4(1, 0.25, 0.5, 1)), color2 (vec4 = vec4(0.2, 0.8, 1, 1)), color3 (vec4 = vec4(1, 0.85, 0.2, 1)), color4 (vec4 = vec4(0.55, 0.45, 1, 1)), color5 (vec4 = vec4(1, 0.55, 0.25, 1))
+- `GeometricCollage`: The incoming image arrives cut into a geometric poster of quarter discs, half discs, triangles and their complements: piece after piece swings in around a corner of its cell, a flat plate of color just ahead of it, and lands flat with a soft paper shadow. Params: cells (int = 2), stagger (float = 1), plates (bool = true), color1 (vec4 = vec4(0.89, 0.22, 0.17, 1)), color2 (vec4 = vec4(0.97, 0.77, 0.15, 1)), color3 (vec4 = vec4(0.14, 0.32, 0.66, 1)), shadow (float = 0.6)
+- `Girih`: Ivory straps trace a honeycomb over the outgoing picture from the center outward, then every line pivots on the middle of its edge: the hexagons turn into a lattice of stars woven over and under, the incoming picture opens between them, and the stars sharpen into thin spikes and vanish. Params: cells (float = 3), strapWidth (float = 0.05), center (vec2 = vec2(0.5, 0.5)), strapColor (vec4 = vec4(0.97, 0.9, 0.74, 1)), outlineColor (vec4 = vec4(0.1, 0.27, 0.36, 1))
+- `GlassPills`: Clear glass bars with rounded ends slide in from both sides over the outgoing image, casting a soft shadow and bending the incoming image at their bright rims; they lengthen, thicken and melt into each other like drops until they form one flat sheet. Params: bars (float = 5), strength (float = 0.16)
+- `GlassRelief`: The shapes of the incoming image rise through the outgoing one as clear molded glass, bending it and catching the light along their outlines; then the glass fills with the incoming image's colors, brightest parts first, and melts flat into it. Params: refraction (float = 1), shine (float = 1), light (vec2 = vec2(-0.6, 0.8))
+- `Gliders`: A flock of tiny five-cell gliders from the cellular automaton wriggles diagonally across a faint grid on the outgoing picture; every cell a glider brings to life turns into the incoming picture, so the new image is laid down in their wake. Params: glow (float = 0.85), cellColor (vec4 = vec4(1, 0.95, 0.7, 1))
+- `GlintDissolve`: The bright points of the outgoing image sparkle into crisp four-point star glints that swell and twinkle up to the cut, then shrink back into the highlights of the incoming image, which stays sharp. Params: size (float = 0.15), threshold (float = 0.6), intensity (float = 2), diagonals (bool = false), rotation (float = 0), rainbow (float = 0.35), tint (vec3 = vec3(1, 0.95, 0.85))
+- `GlitchBands`: A crossfade with glitchy horizontal bands and color shifts. Params: ampx (float = 1), ampy (float = 1)
+- `GlitchDisplace`: Blocks of the image are displaced in a glitch that flashes into the incoming image
+- `GlitchFlicker`: A flickering glitch with RGB offset, ghosting and scanlines that flashes back to the outgoing image. Params: frameRate (float = 24), rgbOffset (float = 0.014), blockAmount (float = 0.72), ghostAmount (float = 0.62), redCyan (float = 0.58), scanline (float = 0.075)
+- `GlitchMemories`: A crossfade with glitchy, color-shifted blocks
+- `GlitterDissolve`: The image becomes a shimmering field of tiny diamond sequins that flip over in 3D at random moments, each lifting and tilting on its own axis and flashing a glint of light, and land on the incoming image. Params: tiles (float = 20), hexagons (bool = false), sparkle (float = 1), glint (vec3 = vec3(1, 0.97, 0.9)), seed (float = 0), backColor (vec4 = vec4(0.04, 0.04, 0.05, 1))
+- `Globe`: The outgoing image curls round into a shaded globe like a world map over a soft blurred backdrop; the globe spins half a turn to bring the incoming image round from its far side, which then unrolls flat to fill the frame. Params: size (float = 0.42), shading (float = 0.7)
+- `GlowDissolve`: The incoming image spreads over the outgoing one with a hot, glowing edge. Params: uLineWidth (float = 0.1), uSpreadClr (vec3 = vec3(1, 0, 0)), uHotClr (vec3 = vec3(0.9, 0.9, 0.2)), uPow (float = 5), uIntensity (float = 1)
+- `GoldenAngle`: The outgoing image turns into a sunflower of flat color seeds; the angle between them drifts off the golden angle, so they line up into sweeping spirals, then thirteen straight rays, then spirals the other way, while one arm after another takes the colors of the incoming image, and the seeds clear up into it. Params: seeds (float = 900), drift (float = 1.1)
+- `GoldenHour`: The sun sinks over the outgoing picture: its light turns golden, then red, and the bright parts cast long shadows that stretch sideways across it; at dusk the picture changes and the sun rises from the other side on the incoming one, its shadows pointing the other way and shortening back to noon. Params: reach (float = 0.3), dusk (float = 0.85), goldColor (vec4 = vec4(1, 0.76, 0.48, 1)), sunsetColor (vec4 = vec4(1, 0.42, 0.21, 1)), skyColor (vec4 = vec4(0.55, 0.6, 0.9, 1))
+- `GoldenSpiral`: Thin guide lines divide the outgoing image like a golden rectangle into ever smaller squares; a hand sweeps a quarter turn through the biggest one, then the next and the next, faster and faster into the eye of the spiral, revealing the incoming image and tracing the golden spiral behind it. Params: lines (float = 0.85), lineColor (vec4 = vec4(1, 0.95, 0.85, 1))
+- `GooeyWipe`: Soft, glossy blobs of liquid pop up over the outgoing image, swell and melt into each other, revealing the incoming image until they cover the whole frame. Params: blobs (float = 5), smoothness (float = 0.5), highlight (vec4 = vec4(1, 1, 1, 0.7)), shadow (vec4 = vec4(0, 0, 0, 0.3))
+- `GravityLens`: A black disk appears and grows, bending the outgoing image around it like a heavy mass bends light: the image is stretched into a bright ring at the disk's edge and swallowed until the frame is black, then the disk shrinks back, unbending the incoming image. Params: center (vec2 = vec2(0.5, 0.5)), strength (float = 0.6), glow (float = 0.6), hole (vec4 = vec4(0, 0, 0, 1))
+- `GreaseSpots`: Oil drips onto the outgoing picture as if it were printed on a paper bag: each drop soaks in as a grease spot that spreads fast, then slower, with a fibrous damp fringe and a darker oil line, and the soaked paper turns translucent, showing the incoming picture lit from behind with the old print faintly on it, until the spots join and the print fades away. Params: drops (float = 6), oil (vec4 = vec4(0.95, 0.72, 0.35, 1)), seed (float = 2)
+- `GridFlip`: The image splits into a grid of cards that lift apart and turn over in perspective one after another, each one showing its part of the incoming image on its back. Params: size (ivec2 = ivec2(4, 4)), pause (float = 0.1), dividerWidth (float = 0.05), bgcolor (vec4 = vec4(0, 0, 0, 1)), randomness (float = 0.1)
+- `Grisaille`: A warm brown wash is brushed over the outgoing picture until it is a sepia monochrome; under the brush the monochrome turns into the incoming picture, then transparent color glazes are brushed on one hue at a time, warm colors first, then greens, then blues, until it is in full color. Params: warmth (float = 0.7), brushiness (float = 0.6)
+- `Halftone`: The image breaks into printed halftone dots whose size follows its shades, the dots reshape into the incoming image, then merge back into it. Params: dots (float = 28), angle (float = 45), paper (vec4 = vec4(1, 1, 1, 1))
+- `HandPlane`: A hand plane takes long strokes along the outgoing picture in overlapping lanes; each stroke lifts the picture off as a thin shaving that rolls up into a fat curl riding ahead of the blade, and the freshly planed surface left behind is the incoming picture. Params: lanes (float = 4), seed (float = 3)
+- `HandPrints`: Warm hands press the outgoing image one after another, each leaving the print of its palm and fingers in the incoming image; the warmth spreads out of the prints until they run together over the whole frame. Params: size (float = 1.35), warmth (vec4 = vec4(1, 0.4, 0.05, 0.4))
+- `Headlong`: The outgoing image turns into flat dark shapes on an empty page and the view plunges headlong into its emptiest spot, the shapes rushing out past; in the void a tiny silhouette of the incoming image appears, grows all the way and fills in with its colors. Params: depth (float = 5), vivid (float = 1.5)
+- `HeartWipe`: A heart grows from the center with a little heartbeat to reveal the incoming image. Params: center (vec2 = vec2(0.5, 0.5)), smoothness (float = 0.006), pulse (float = 0.5), glowColor (vec3 = vec3(1, 0.85, 0.9)), glow (float = 0.3)
+- `HeatHaze`: Shimmering heat waves rise through the frame, strongest at the bottom, making the outgoing image wobble like the air over hot asphalt; the incoming image shows through the haze and settles as it calms. Params: strength (float = 0.04), scale (float = 6), speed (float = 2)
+- `HeatShrink`: The outgoing image is a plastic film stretched over the incoming one and heated in spots: each spot shimmers and puckers into radial wrinkles, then melts open, and the hole grows with a wobbly outline while the film shrinks back into a thick glossy rolled bead holding the squeezed picture, until the holes merge and the last scraps shrink away at the corners. Params: bead (float = 0.6), creases (float = 0.6), heat (float = 0.6)
+- `HerringboneFold`: The outgoing image collapses along a herringbone of zigzag creases like a folded map: in one motion it pleats in both directions at once, its facets lit and shaded in alternation, into a small compact packet that drops out of the frame, revealing the incoming image under its shadow. Params: rows (float = 4), shadow (float = 0.6)
+- `Hexagonalize`: Both images turn into hexagons, crossfade, then sharpen again. Params: steps (int = 50), horizontalHexagons (float = 20)
+- `Highlighter`: Fat marker lines are drawn one after another down the frame, each showing the incoming image in glowing fluorescent ink over a paled outgoing image, darker where lines overlap, until the ink dries into the plain incoming image. Params: lines (float = 5), transparency (float = 0.55)
+- `HilbertWipe`: A continuous space-filling Hilbert curve snakes across the frame as a glowing ribbon of the incoming image, then thickens evenly until adjacent turns fuse seamlessly into the full incoming picture. Params: ribbonWidth (float = 0.24), glowColor (vec4 = vec4(0.35, 0.85, 1, 1))
+- `HingedSquares`: The image is cut into squares that turn in alternate directions while staying hinged at their corners, so the sheet opens into a checkerboard of diamonds showing the incoming image; those diamonds then turn back into place and close the sheet. Params: cells (int = 5), shading (float = 0.6), zoom (float = 0.5)
+- `Hologram`: The outgoing image turns into a flickering hologram (blue by default) with scanlines and jittering rows, breaks up, and the hologram resolves into the incoming image in full color. Params: tint (vec3 = vec3(0.2, 0.75, 1)), background (vec4 = vec4(0, 0.02, 0.05, 1)), scanlines (float = 150), jitter (float = 0.04), flicker (float = 0.6)
+- `HoneyDrip`: The outgoing image sags like honey hanging from the top of the frame: its bottom gathers into one heavy amber drop that pulls the middle into a thinning glossy thread, the thread snaps, the drop falls out of the frame and the rest springs back up, revealing the incoming image. Params: snap (float = 0.55), gloss (float = 0.7)
+- `Honeycomb`: The image splits into hexagons that spin and shrink away in a wave from the center, uncovering the incoming image. Params: size (float = 6), center (vec2 = vec2(0.5, 0.5))
+- `HoneycombFill`: A wax honeycomb shows through the outgoing picture and golden honey rises in its cells at staggered times, a little earlier near the bottom: each cell fills from its bottom point with a bright surface line, the honey is the incoming picture seen through amber and slightly magnified, then the amber and wax clear into the incoming picture. Params: size (float = 5), honeyColor (vec4 = vec4(1, 0.66, 0.16, 1)), waxColor (vec4 = vec4(0.97, 0.86, 0.55, 1))
+- `HorizontalClose`: The incoming image closes in from the top and bottom edges toward the middle
+- `HorizontalHold`: The picture loses its horizontal hold like an old TV: it shears into diagonal bands that slide sideways and wrap around, separated by a slanted blanking bar that carries the incoming image in, then the shear straightens, wobbles and locks. Params: slips (int = 3), shear (float = 1.25), barWidth (float = 0.14), barColor (vec4 = vec4(0.02, 0.02, 0.03, 1))
+- `HorizontalOpen`: The incoming image opens from a line in the middle toward the top and bottom edges
+- `HsvFade`: A crossfade through the HSV color space that cycles through hues
+- `HueDepth`: The outgoing picture's colors are read as depth, reds and oranges nearest, greens farther and blues farthest, and the camera flies forward into it: each color swells and leaves in its turn, warm parts first, holes opening from the middle of the view, and the blues go last onto the incoming picture, which draws closer behind them. Params: span (float = 1.6)
+- `HyperbolicMosaic`: The camera pulls back and the outgoing image turns out to be one tile of a curved mosaic on a hyperbolic plane, six tiles meeting at every corner and shrinking endlessly toward a round rim, alternating between the two images; the mosaic glides one tile over and the camera pushes into the incoming image. Params: joints (float = 0.6)
+- `IceFerns`: Ferns of ice shoot out one after another across the outgoing picture and grow needle by needle until they meet; each needle is a clear facet that shows the incoming picture a little out of place, then the ice clears and every facet slides into line. Params: bend (float = 1), shine (float = 1), size (float = 1)
+- `ImpactFrames`: The outgoing image takes a hit: jagged rays close in and snap it into a stark black and white ink drawing, scratched by speed lines that are redrawn on a beat; the incoming image bursts out of the center as a second drawing, in red on white, then its real colors shoot out along the same rays. Params: ink (vec4 = vec4(0.04, 0.03, 0.07, 1)), paper (vec4 = vec4(0.98, 0.97, 0.94, 1)), accent (vec4 = vec4(0.95, 0.1, 0.16, 1)), threshold (float = 0.5), scratches (float = 1), zoom (float = 0.28)
+- `Inchworm`: The outgoing image crawls out of the frame like an inchworm: its back edge creeps forward and the picture humps up into a tall shaded arch, then its front edge reaches ahead and the arch flattens, two strides, uncovering the incoming image behind. Params: arch (float = 1)
+- `InkBleed`: The incoming image spreads over the outgoing one like drops of ink in water, blooming from a few points with curling, wispy edges and a darker rim, until it fills the frame. Params: drops (float = 4), tendrils (float = 0.7), rim (float = 0.5), seed (float = 3)
+- `InsetWipe`: A rectangle anchored in a corner, on an edge or in the center grows until the incoming image fills the frame, revealing it in place without scaling it; in reverse, the outgoing image shrinks into the rectangle. Params: anchor (vec2 = vec2(1, 1)), smoothness (float = 0), borderWidth (float = 0), borderColor (vec4 = vec4(1, 1, 1, 1)), reverse (bool = false)
+- `InsideCube`: The camera stands inside a cube: the outgoing image covers the wall in front of it and the view turns toward the next inner wall, so the outgoing image swings away in perspective as the incoming one turns into view, the walls darkening into the shaded inner corner between them. Params: direction (vec2 = vec2(1, 0)), fov (float = 90), shading (float = 0.6), background (vec4 = vec4(0.09, 0.09, 0.1, 1))
+- `InterlaceWipe`: The incoming image loads over the outgoing one like an interlaced picture on a slow connection: a first pass sweeps down drawing it in big blocky rows, then each new pass sweeps down again at twice the detail until the picture is sharp. Params: rows (float = 120), passes (int = 5), glow (float = 0.5)
+- `InvertedPageCurl`: The outgoing image curls away like a page, revealing the incoming one
+- `IrisFold`: Folded paper strips of the incoming image slide in one after another around a shrinking polygonal hole, each turned a little from the last so their creased edges spiral inward, until the hole closes on the center. Params: sides (int = 5), rounds (int = 3), twist (float = 0.16), shading (float = 0.6)
+- `Jackhammer`: The outgoing picture is a plaster wall broken up with a jackhammer: blow after blow lands here and there, each one throws out a puff of dust and sends cracks running through the plaster, then the wall crumbles away in chunks around the hit, showing raw broken edges and the incoming picture behind, until the craters join and the last chunks fall. Params: spacing (float = 0.27), dust (float = 0.6), plaster (vec4 = vec4(0.86, 0.83, 0.77, 1))
+- `JacobsLadder`: A writhing electric arc buzzes between the two sides of the frame and climbs the picture like on a Jacob's ladder, bowing upward as the hot air carries it and making the air shimmer above it; behind it the incoming picture shows through a fading violet afterglow, until the arc runs off the top. Params: bow (float = 0.22), crackle (float = 0.6), glowColor (vec4 = vec4(0.62, 0.48, 1, 1))
+- `JacquardWeave`: The outgoing picture turns into a cloth of upright threads, which dive one by one, in a satin order, under crosswise threads dyed as the incoming picture; then the weave flattens into it. Params: threads (float = 60), sheen (float = 0.5)
+- `JetStreams`: Winds blow in opposite directions along rows of the outgoing picture, drawing it into the bands, curls and oval storm of a giant planet; the bands take the colors of the incoming picture strand by strand, and the same winds carry it into place. Params: bands (float = 5), wind (float = 1), storm (float = 1)
+- `Kaleidoscope`: A crossfade through a spinning kaleidoscope. Params: speed (float = 1), angle (float = 1), power (float = 1.5)
+- `KeyholeWipe`: A keyhole grows steadily from the center until the incoming image fills the frame, its bevelled rim and inner shadow making it read as a hole cut in a plate. Params: center (vec2 = vec2(0.5, 0.5)), rim (float = 0.6), smoothness (float = 0.002)
+- `KickSnare`: The change lands on two beats: the first punch swaps only the light and color masses, so the outgoing picture's details stand drawn over the incoming one's blurred colors; the second snaps the details over too. Params: punch (float = 0.16), spread (float = 0.07)
+- `KineticStripes`: Bold diagonal op-art barber-pole ribbons twist and expand continuously across the frame, each stripe acting as a clean window onto the incoming image until they widen seamlessly to cover the frame. Params: stripes (float = 8), angle (float = 0.65), twist (float = 0.6)
+- `Kite`: The outgoing picture pinches by its corners into a diamond kite with a taped hem and a ribbon tail of bows; it catches the wind, tugs on its string and swoops from side to side as it climbs away, fluttering and shrinking, into the sky of the incoming picture. Params: flutter (float = 0.6), shading (float = 0.6), ribbon (vec4 = vec4(0.85, 0.25, 0.15, 1)), lineColor (vec4 = vec4(0.15, 0.15, 0.15, 0.8))
+- `Knead`: The outgoing image is kneaded like dough: its two halves squeeze and slide past each other into two rows, again and again, until the picture is drawn out into thin layers; the layers of the incoming image are pressed in between them, then the incoming image is unkneaded back into one picture. Params: kneads (int = 3), shadow (float = 0.5), backColor (vec4 = vec4(0.1, 0.1, 0.1, 1))
+- `Kolam`: A diamond lattice of white flour dots is set on the outgoing picture, then flour lines are laid stroke by stroke between the dots, bending round every other dot into a loop; the lines carry the incoming picture and swell until the loops close over their dots. Params: dots (float = 7), curl (float = 0.2), wobble (float = 0.06), flour (vec4 = vec4(0.97, 0.95, 0.9, 1))
+- `Ladle`: Ladleful after ladleful of the incoming picture is poured into the outgoing one; each pour spreads as a round pool that shoves everything around it aside, squeezing the outgoing picture and the earlier pools into thin veins, until a last big pour pushes the rest out of the frame. Params: pours (float = 7)
+- `LaserClean`: A flickering line of laser light sweeps across the outgoing picture in long overlapping strokes, blasting it off in a spray of sparks and leaving the incoming picture bare and glowing hot for a moment behind the beam. Params: strokes (float = 3), sputter (float = 0.6), beamColor (vec4 = vec4(0.86, 0.84, 1, 1)), heatColor (vec4 = vec4(1, 0.62, 0.3, 1))
+- `LavaLamp`: Buoyant glossy metaball wax blobs rise and sink lazily across the frame, merging with smooth surface tension and refracting the incoming image inside until they coalesce over the whole frame. Params: viscosity (float = 0.18), glowColor (vec4 = vec4(1, 0.45, 0.15, 1))
+- `LayoutGrid`: The frame splits into an asymmetric magazine grid as paper gutters open between the panels; panel after panel in reading order, the incoming image pushes the outgoing one out of its panel from a different side, a colored accent band between them, then the gutters close over the full incoming image. Params: gutter (float = 0.04), overlap (float = 0.55), band (float = 0.22), shadow (float = 0.4), paper (vec4 = vec4(0.96, 0.95, 0.91, 1)), accent (vec4 = vec4(0.93, 0.27, 0.2, 1))
+- `LeafWipe`: A leaf shape grows from the center to reveal the incoming image. Params: center (vec2 = vec2(0.5, 0.5))
+- `LedWall`: The picture zooms into a giant LED screen of round glowing diodes on a dark panel; a refresh wave sweeps across it, each diode flicking with a bright pop as it switches to the incoming image, then the diodes melt back into the plain picture. Params: cells (float = 24), glow (float = 0.6), flash (float = 0.7), zoom (float = 0.15), triads (bool = false), direction (vec2 = vec2(1, 0)), panel (vec4 = vec4(0.02, 0.02, 0.025, 1))
+- `LeftRight`: The outgoing image shrinks away to the left while the incoming one slides in from the right
+- `LensFlare`: A bright light sweeps across the frame and flares the lens: a long thin horizontal streak, a glowing core and a trail of colored ghost reflections; at its peak the incoming image spreads out from the light under its glare. Params: angle (float = -12), height (float = 0.18), intensity (float = 1), color (vec3 = vec3(0.35, 0.6, 1))
+- `LensPush`: The incoming image pushes the outgoing one out of frame as if seen through a wide-angle lens: the frame bulges and bends the seam while the images speed past, with motion blur, color fringes toward the edges and a light vignette, then flattens back as the push lands. Params: direction (vec2 = vec2(-1, 0)), strength (float = 0.7), fringe (float = 0.5), blur (float = 0.35)
+- `LensWipe`: A round glass lens grows from a point over the outgoing image, casting a soft shadow on it, and shows the incoming image magnified through it, with a bright bevelled rim and faint color fringes; as the lens fills the frame the magnification relaxes until the incoming image lies flat. Params: center (vec2 = vec2(0.5, 0.5)), strength (float = 0.5), shading (float = 0.6)
+- `Lichen`: Lichen colonizes the outgoing picture like a rock in time-lapse: lobed rosettes of pale sage and orange crust start at scattered spots and creep outward, with a paler growing margin, radial lobes and tiny fruiting cups; behind the margin the old crust flakes away in islands onto the incoming picture, until the colonies meet and the last of the crust falls off. Params: colonies (float = 3), lichenColor (vec4 = vec4(0.74, 0.8, 0.62, 1)), accentColor (vec4 = vec4(0.94, 0.64, 0.2, 1))
+- `LichtenbergBurn`: A branching discharge figure burns slowly into the outgoing picture from one point: a glowing ember front creeps out along fern-like channels, singeing the picture just ahead of it, and the burnt-through channels fill in between onto the incoming picture. Params: origin (vec2 = vec2(0.5, 0)), branches (int = 7)
+- `LightRays`: Shafts of light burst from the highlights of the outgoing image and stream outward from a slowly drifting center; at their peak the incoming image takes over and its own rays shrink back into its highlights. Params: center (vec2 = vec2(0.5, 0.6)), drift (float = 0.15), reach (float = 0.6), threshold (float = 0.65), intensity (float = 1.5), tint (vec3 = vec3(1, 0.82, 0.55))
+- `LightStreaks`: The highlights of the outgoing image flare into long horizontal (or vertical) lens streaks while it smears with motion blur; at the peak the incoming image takes over and its streaks shrink back into its highlights as it sharpens. Params: reach (float = 0.6), threshold (float = 0.7), intensity (float = 1.5), tint (vec3 = vec3(0.45, 0.7, 1)), blur (float = 0.1), vertical (bool = false)
+- `LightWipe`: A band of intense light sweeps across the frame like a glint on glass, blooming the highlights of both images, and leaves the incoming image behind it. Params: direction (vec2 = vec2(1, -0.35)), width (float = 0.04), intensity (float = 1.2), color (vec3 = vec3(1, 0.86, 0.66))
+- `LightningFlash`: Forked lightning bolts crack down from the top of the frame, the screen flashes white in a few stuttering strobes, and the incoming image appears lit by the last flickers as they fade out. Params: bolts (int = 2), strike (float = 0.55), seed (float = 0), color (vec3 = vec3(0.75, 0.85, 1)), glow (float = 0.5), flashes (int = 3)
+- `LightningRift`: Lightning strikes the outgoing picture a few times: each forked bolt cracks down as a white-hot slit through which the incoming picture already shows, and the slits widen from their channels until they swallow the frame. Params: strikes (int = 3), jag (float = 0.6)
+- `LineFeed`: The incoming image is printed like text on a terminal: line after line, the whole frame jolts up one row, pushing the outgoing image up, and a block cursor types the new row in cell by cell from left to right over a dimmed preview of the line. Params: rows (int = 6), cells (int = 24), cursor (vec4 = vec4(0.62, 1, 0.72, 1))
+- `Linkup`: The outgoing image breaks into a board of dots in four of its inks; neighbors of the same ink reach out and join into pills, bends and big soft-cornered shapes; dot by dot they let go, shrink and come back in the incoming image's inks, join again and swell into the incoming image. Params: pitch (float = 0.125), vivid (float = 1.5)
+- `LiquidFill`: The incoming image rises over the outgoing one like liquid filling a glass, its surface sloshing in waves, lit by a bright meniscus line, bending the image just below it, with a few bubbles rising through it. Params: direction (vec2 = vec2(0, 1)), amplitude (float = 0.06), waves (float = 1.5), highlight (vec4 = vec4(1, 1, 1, 0.8)), refraction (float = 0.03), bubbles (float = 0.5)
+- `LissajousTiles`: The image breaks into a grid of tiles that swirl along Lissajous curves, in a Scanimate style, and flip one by one to the incoming image before settling back. Params: speed (float = 0.5), freq (vec2 = vec2(2, 3)), offset (float = 2), zoom (float = 0.8), fade (float = 3)
+- `LumaWipe`: A wipe that follows the brightness of a grayscale mask (the luma texture). Extra textures: luma
+- `LuminanceMelt`: The outgoing image melts away in noisy vertical streaks, depending on its brightness. Params: direction (bool = true), l_threshold (float = 0.8), above (bool = false)
+- `Luminol`: The room dims on the outgoing image and mist is sprayed over it in puffs; wherever a puff lands, a ragged blot glows forensic blue with flecks around it and shows the incoming image in that cold light, brightest just after it lands; the blots spread and join while the room lights come back up on the incoming image in full color. Params: interval (float = 1), dim (float = 0.35), glow (vec4 = vec4(0.25, 0.65, 1, 1))
+- `MarbleRace`: Glass cat's-eye marbles of different sizes race across the frame, overtaking one another: each shows the picture upside down through its glass while twisted ribbons of color turn inside it, and rolls the incoming picture out behind it. Params: marbles (float = 4), rivalry (float = 0.8), ribbonA (vec4 = vec4(1, 0.45, 0.1, 1)), ribbonB (vec4 = vec4(0.1, 0.6, 0.95, 1)), ribbonC (vec4 = vec4(1, 0.95, 0.8, 1))
+- `MarblingDissolve`: The incoming image floats onto the outgoing one in thin bands of ink that a rake drags into zigzags and a fine comb pulls into feathers, like marbled paper; the bands widen until they cover the frame and the combs pull back out, leaving the incoming image clean. Params: tines (float = 6), pull (float = 0.12), bands (float = 12), veins (float = 0.5)
+- `MeltedCrayons`: A row of crayons melts along the top edge and their colored wax runs down over the outgoing image as a wavy sheet led by wobbly drips with a heavy bead at each tip; through the wax the incoming image shows, stained with the crayon colors in the fresh drips and clearing as the wax settles. Params: crayons (float = 8), wax (float = 0.75), colorA (vec4 = vec4(0.92, 0.18, 0.22, 1)), colorB (vec4 = vec4(1, 0.8, 0.15, 1)), colorC (vec4 = vec4(0.15, 0.45, 0.95, 1))
+- `Merger`: Two small dark bodies appear in the outgoing picture and circle each other, bending it around them; they spiral in faster and faster, their wake throwing out two winding arms that carry the incoming picture, and when they merge a burst runs outward and the arms tighten into rings that shake the picture and die away. Params: strength (float = 0.05), turns (float = 2), burst (float = 0.45), body (vec4 = vec4(0, 0, 0, 1))
+- `MicroBrickCascade`: The outgoing image fractures into a dense wall of tiny square tiles. A diagonal cascade releases the tiles in staggered waves, causing them to fall and drift aside while the incoming image is revealed beneath.. Params: tileSize (float = 0.018), fall (float = 1.1), drift (float = 0.35), diagonal (float = 0.82), stagger (float = 0.45), softness (float = 0.22), glow (float = 0.45)
+- `Minesweeper`: The outgoing image becomes a board of raised tiles; clicks flood open lobed regions onto the incoming image, the tiles bordering hidden mines showing how many touch them, then the mines open one by one and their numbers fade away. Params: rows (float = 10), mines (float = 0.12), highlight (vec4 = vec4(1, 1, 1, 0.55)), shade (vec4 = vec4(0.36, 0.38, 0.42, 0.6)), plate (vec4 = vec4(0.8, 0.8, 0.8, 0.7)), one (vec4 = vec4(0.1, 0.2, 0.95, 1)), two (vec4 = vec4(0.05, 0.5, 0.1, 1)), three (vec4 = vec4(0.88, 0.08, 0.08, 1)), flash (vec4 = vec4(0.95, 0.15, 0.1, 0.7))
+- `MoireWipe`: Two sets of fine concentric rings, centered on two points that drift toward each other, overlay the image and interfere into a shifting moire of wide bands; the bands open onto the incoming image and widen until it fills the frame, while the thin dark and light ring lines fade away. Params: density (float = 36), bands (float = 3), drift (float = 0.25), lines (float = 0.5)
+- `Morph`: A crossfade in which each image is displaced by the other's colors, like a morph. Params: strength (float = 0.1)
+- `Mosaic`: The view pans across a mosaic of rotated tiles from both images and settles on the incoming one. Params: endx (int = 2), endy (int = -1)
+- `MotionDrift`: The video loses its key frame: the pixels of the outgoing picture keep drifting along the motion of the incoming one, block by block, until its outlines and then the rest of it break through. Params: rows (float = 26), drift (float = 0.6)
+- `MultiplyBlend`: A crossfade through the multiplied blend of both images
+- `Multitude`: On each of four beats the outgoing picture multiplies into nine times as many copies of itself, up to thousands, and the copies take on the colors of their place in the incoming picture until the crowd draws it; a last beat brings in its detail. Params: tint (float = 1), bounce (float = 0.9), punch (float = 0.05)
+- `NailPolish`: The incoming picture is lacquered over the outgoing one in three glossy strokes, middle first then left and right, each a wet coat with a rounded brush end pushing a bead of lacquer, a window highlight, a thick refracting edge and fine brush streaks that level out as it dries. Params: gloss (float = 0.7), streaks (float = 0.6)
+- `NeonTrails`: Glowing racers speed across the outgoing image, turning at right angles and leaving cyan and orange trails of light; from every trail the incoming image spreads to both sides until the strips join. Params: racers (int = 7), glow (float = 0.9), teamA (vec4 = vec4(0.2, 0.9, 1, 1)), teamB (vec4 = vec4(1, 0.5, 0.1, 1))
+- `Neurons`: Glowing nerve cells appear over the outgoing picture and push out wavy dendrites that reach for each other until they join into a network; impulses race along them while the membranes clear and swell into the incoming picture. Params: density (float = 3), glow (float = 0.8), cellColor (vec4 = vec4(0.2, 0.85, 0.95, 1)), pulseColor (vec4 = vec4(1, 0.72, 0.3, 1))
+- `Nightfall`: Night crosses the frame like the shadow line of a turning globe: a warm dusk glows along its curved edge and dims the outgoing image into blue moonlight that keeps it legible, then a second curved edge glows rose as dawn and brings up the daylight on the incoming image. Params: direction (vec2 = vec2(1, 0.2)), night (float = 0.7), darkness (float = 0.8), bow (float = 0.5), dusk (vec3 = vec3(1, 0.52, 0.24)), dawn (vec3 = vec3(1, 0.66, 0.62)), moon (vec3 = vec3(0.42, 0.56, 1))
+- `NoiseDissolve`: The incoming image appears pixel by pixel in random noise
+- `OffsetPrint`: Separates the image into grainy fluorescent pink, teal, and yellow soy-ink offset plates that drift out of registration, swap to the incoming plates, and snap back together. Params: misregister (float = 0.045), grain (float = 0.22), paperColor (vec4 = vec4(0.97, 0.95, 0.9, 1))
+- `Orizome`: Two dyes soak into the outgoing image and spread as a mirrored, kaleidoscopic pattern of large soft blots, which clear from their centers onto the incoming image and merge. Params: repeats (float = 2.2), dyeColor (vec4 = vec4(0.93, 0.16, 0.5, 1)), dyeColor2 (vec4 = vec4(0.08, 0.42, 0.82, 1))
+- `Oscilloscope`: Collapses the image into glowing green analog oscilloscope waveform scanlines driven by luminance, morphs into the incoming waveforms, and expands back to full color. Params: traces (float = 28), amplitude (float = 0.75), traceColor (vec4 = vec4(0.15, 1, 0.45, 1))
+- `OutlineCrumble`: Thin cracks run through the outgoing image along its own outlines, then the pieces they cut sag loose and fall away one after another from the top, tumbling and shrinking into the incoming image beneath. Params: cells (float = 4), follow (float = 4)
+- `OutlineFill`: The incoming image is colored in from its own outlines: they appear first as thin lines over the outgoing image, then its colors spread out from every outline with a soft, darker wet edge, and the widest plain areas fill in last. Params: reach (float = 0.25), threshold (float = 0.4)
+- `OutlineTear`: The outgoing image tears across along its own strongest outline, such as a horizon, showing white paper fibers; the torn top is pulled up and the bottom drops down, casting soft shadows on the incoming image. Params: rim (float = 0.012), roughness (float = 0.025), paper (vec4 = vec4(1, 0.98, 0.94, 1)), shadow (vec4 = vec4(0, 0, 0, 0.4))
+- `Overexposure`: A crossfade through a washed-out, overexposed white. Params: strength (float = 0.6)
+- `PaintBucket`: The incoming image is poured in like a paint-bucket fill from two points: the areas of its picture that match the paint's colour flood in almost at once and stop at their outlines, then the bucket's tolerance widens and the other shapes fill in one after another, a light sheen running along the advancing fill. Params: seedA (vec2 = vec2(0.3, 0.7)), seedB (vec2 = vec2(0.75, 0.25)), hold (float = 0.8)
+- `PaintDissolve`: The incoming image is painted over the outgoing one in layers of brush strokes, broad flat strokes of its colors first, then smaller and smaller ones, until the last fine strokes lay down its full detail. Params: brushSize (float = 0.3), angle (float = 25), crossing (float = 0.5), impasto (float = 0.6)
+- `PaperFold`: The outgoing image is a sheet of paper that folds in half in 3D along a vertical crease, then in half again along a horizontal one, its lit and shaded faces turning to show the back of the paper, and the small folded packet flies off the frame, leaving its shadow on the incoming image underneath. Params: direction (vec2 = vec2(1, 0.5)), tilt (float = 0.6), shading (float = 0.6), paper (vec4 = vec4(0.95, 0.94, 0.9, 1))
+- `PaperLayers`: The incoming image is rebuilt as a stack of cut paper sheets, one per band of brightness: from the darkest to the lightest, each sheet slides in lifted above the stack, drops into place with a soft shadow on the sheets below, then the paper flattens into the photo. Params: layers (int = 5), colorful (float = 0.7), shadow (float = 0.6), paper (vec4 = vec4(0.97, 0.94, 0.88, 1))
+- `PaperPlane`: The outgoing image is folded into a paper plane: its two left corners fold back to the middle, it folds in half behind itself, the wings fold out, and the plane banks and glides away into the distance over the incoming image. Params: shading (float = 0.5), paper (vec4 = vec4(0.96, 0.95, 0.91, 1))
+- `PaperTear`: The outgoing image tears in two along a ragged line, and the halves are pulled apart to reveal the incoming one. Params: roughness (float = 0.12), tilt (float = 0.1), rim (float = 0.012), paper (vec4 = vec4(1, 0.98, 0.94, 1)), shadow (vec4 = vec4(0, 0, 0, 0.35))
+- `ParallaxPush`: The camera tracks sideways past a dark, out-of-focus pillar standing close to the lens: the pillar rushes across the frame while the images far behind it drift slowly the same way with a slight push in, and the cut to the incoming image happens hidden behind it. Params: direction (vec2 = vec2(-1, 0)), parallax (float = 0.1), width (float = 0.45), blur (float = 0.5), pillar (vec4 = vec4(0.2, 0.17, 0.15, 1))
+- `ParallaxSlices`: Horizontal depth slices slide sideways at distinct parallax speeds with crisp drop shadows between layers, carrying the outgoing image off while the incoming slices glide into alignment. Params: slices (float = 6), shadowStrength (float = 0.45), depthSpread (float = 0.75)
+- `PenroseWipe`: A star-like aperiodic Penrose rhombic tiling materializes over the frame as diamond tiles scale and open in a radial wave from the center with crisp beveled seams to reveal the incoming image. Params: scale (float = 6), bevel (float = 0.35)
+- `Perforate`: A row of perforation holes is punched across the outgoing picture along a gentle wave; the lower half tears away along the holes from left to right, bending down behind the tear and dropping off, then the upper half tears off the top edge from right to left and falls the same way, revealing the incoming picture. Params: wave (float = 0.05)
+- `PerlinDissolve`: The incoming image appears through blobs of Perlin noise. Params: scale (float = 4), smoothness (float = 0.01), seed (float = 12.9898)
+- `PetalGust`: A gust of wind blows a storm of cherry blossom petals across the outgoing picture from the left: hundreds of pink petals tumble, flip and flutter past at three depths, the nearest ones big and soft, and the picture changes to the incoming one under the thick of the storm, and the last stragglers thin out as the gust dies down on the right. Params: density (float = 0.7), flutter (float = 0.6), petalColor (vec4 = vec4(1, 0.76, 0.84, 1))
+- `PhotoDevelop`: The outgoing image washes out to a blank cream card, then the incoming image develops on it like an instant photo: shadows first, faint and tinted, then its contrast and colors come up and it settles. Params: card (vec4 = vec4(0.93, 0.91, 0.85, 1)), wash (float = 0.35), tint (float = 0.8)
+- `Photocopy`: The outgoing image is photocopied again and again on a beat, each copy flashing out more skewed, shrunk and crushed to grainy black-and-white toner with dust and dark lid borders; at the worst copy it has become the incoming image, whose copies then come back cleaner until it is the original. Params: copies (float = 4), loss (float = 0.8), toner (vec4 = vec4(0.07, 0.07, 0.08, 1)), lamp (vec4 = vec4(0.86, 1, 0.9, 0.55))
+- `Physarum`: A slime mold spreads over the outgoing picture as in a time-lapse: a glowing yellow fan with a lobed margin creeps out from one spot, and behind the margin it breaks up into a mesh of yellow tubes that open onto the incoming picture; the tubes swell, lose their yellow and merge as they age until the mesh closes into the whole incoming picture. Params: originX (float = 0.18), originY (float = 0.25), density (float = 4), moldColor (vec4 = vec4(1, 0.84, 0.22, 1))
+- `PinchLift`: The outgoing image is pinched at one point like a handkerchief: its sides drop and swing in under the pinch, gathering into hanging pleats, then it is let go and falls down out of the frame, revealing the incoming image behind its shadow. Params: center (vec2 = vec2(0.5, 0.8)), pleats (float = 9), depth (float = 0.8), swing (float = 0.5), shadow (float = 0.6)
+- `Pinwheel`: A spinning pinwheel reveals the incoming image. Params: speed (float = 2)
+- `PixelStretch`: A line sweeps across the frame and drags the outgoing image's pixels behind it as long streaks, which shorten as it goes and reveal the incoming image. Params: direction (vec2 = vec2(1, 0)), stretch (float = 0.45), chroma (float = 0.5), softness (float = 0.03), jitter (float = 0.5)
+- `Pixelize`: Both images pixelate, crossfade, then sharpen again. Params: squaresMin (ivec2 = ivec2(20, 20)), steps (int = 50)
+- `PlasmaDissolve`: A flowing plasma of sine waves, as in the old demos, draws moving bands through which the incoming image spreads like tendrils, with a glowing edge. Params: scale (float = 3), smoothness (float = 0.1), flow (float = 1), edgeColor (vec3 = vec3(1, 0.45, 0.9)), edgeStrength (float = 0.6)
+- `PlasmaGlobe`: The outgoing picture becomes the glass of a plasma globe: the room dims, an electrode lights up in the middle and pink filaments of plasma shoot out from it to the edges of the frame one after another, writhing and drifting; each filament carries the incoming picture, which spreads out along it in a fuzzy violet fringe until the bands merge and the globe switches off on the incoming picture. Params: filaments (float = 7), writhe (float = 0.5), plasmaColor (vec4 = vec4(1, 0.42, 0.9, 1)), glowColor (vec4 = vec4(0.45, 0.35, 1, 1))
+- `PlusWipe`: A plus-shaped cross grows from the center and widens its arms until the incoming image fills the frame. Params: smoothness (float = 0.01), reverse (bool = false), center (vec2 = vec2(0.5, 0.5))
+- `PointCharges`: Charges appear in the outgoing picture, each holding a small view of the incoming one in a glass bead; they orbit and grow while the outgoing picture bends and pours around them, then one of them takes the center and opens onto the incoming picture as the others are pushed out of the frame. Params: charges (float = 4), turns (float = 0.6), rim (float = 0.7)
+- `Pointillism`: Dissolves both images into vibrant pointillist dabbed paint dots of pure hues on warm woven canvas that swirl and regroup into the incoming photograph. Params: dotScale (float = 62), swirl (float = 0.35), canvasColor (vec4 = vec4(0.95, 0.92, 0.84, 1))
+- `PolkaDotsCurtain`: The incoming image appears through growing polka dots. Params: dots (float = 20), center (vec2 = vec2(0, 0))
+- `PopIn`: The incoming image pops in as a rounded card over the outgoing one, with an elastic overshoot: too big, a bit small, then it settles into the full frame as its corners square off. Params: center (vec2 = vec2(0.5, 0.5)), bounce (float = 1), corner (float = 0.12), shadow (float = 0.5)
+- `PosterPaste`: The incoming image is pasted over the outgoing one as a poster, sheet after sheet: each wet sheet drops onto the wall hanging loose from its top edge with a soft shadow, then a brush smooths it on from top to bottom, leaving wrinkles and air bubbles that flatten out and seams that fade as the paste dries. Params: sheets (float = 4), wrinkles (float = 0.6)
+- `Pound`: Blow after blow lands on the outgoing picture as if pounding dough thin: each blow jolts the frame and spreads the picture outward from where it hit, the spread stays, and where it has been beaten thinnest it tears into lacy pores that stretch with it and open onto the incoming picture. Params: blows (float = 6)
+- `PowerKaleido`: The image folds into an animated kaleidoscope before revealing the incoming one. Params: scale (float = 2), z (float = 1.5), speed (float = 5)
+- `PrimaryLights`: The lights dim on the outgoing image and three round beams of red, green and blue light glide in from three sides, each showing the incoming image in its own color; where they overlap the colors add up, and where all three meet the incoming image appears in full color, until the merged beam fills the frame. Params: darkness (float = 0.6), softness (float = 0.06), glow (float = 0.5)
+- `Primitives`: Flat red, yellow and blue circles, squares and triangles pop onto the outgoing picture one after another with a springy overshoot and a little spin, the incoming picture popping inside each a beat later, until a last red ring opens from the middle over the whole frame. Params: lag (float = 0.07), color1 (vec4 = vec4(0.91, 0.27, 0.2, 1)), color2 (vec4 = vec4(0.98, 0.76, 0.18, 1)), color3 (vec4 = vec4(0.13, 0.27, 0.66, 1))
+- `Prisms`: The frame is cut into 3D prisms that turn in a cascade, like a rotating billboard, from the outgoing image on one face to the incoming one on the next. Params: slats (int = 8), stagger (float = 0.45), perspective (float = 1), shading (float = 0.6), horizontal (bool = false), backColor (vec4 = vec4(0, 0, 0, 1))
+- `ProgressiveLoad`: The incoming picture loads over the outgoing one in passes, like a progressive image on a slow connection: gray blocks scan down the frame, then the blocks take their colors, then smooth into blurry gradients, and a last scan brings the full detail. Params: blocks (int = 18)
+- `ProjectorThrow`: The lights go down on the outgoing image and a projector throws the incoming one onto it: a small, blurred, keystoned picture of light lands on the scene, tinted by the colors it falls on, then grows, comes into focus and squares up until it fills the frame as the scene beneath it fades away. Params: darkness (float = 0.8), keystone (float = 0.45), blur (float = 0.015)
+- `Pupil`: The outgoing picture turns out to be what an eye is looking at: the view backs out of the pupil, which shrinks to a pinpoint in a huge iris whose fibers take their colors from the picture; the eye stares, its colors turn, and the pupil dilates wide open on the incoming picture. Params: size (float = 0.6), pinpoint (float = 0.1), fibers (float = 0.8), sclera (vec4 = vec4(0.93, 0.92, 0.91, 1))
+- `Puzzle`: The image is cut into jigsaw puzzle pieces that lift one after another and fall away, revealing the incoming image. Params: pieces (float = 5), shadow (float = 0.6)
+- `PuzzleCube`: The frame becomes the face of a twisty cube puzzle: dark gaps open between its cubies, then whole columns and rows of cubies turn a quarter turn around the cube one after another in 3D, each bringing the incoming image from the cube's side to the front, until the gaps close on the incoming image. Params: size (int = 3), gap (float = 0.012), shading (float = 0.6), background (vec4 = vec4(0.04, 0.04, 0.05, 1))
+- `QuadTurn`: The image is cut into square tiles that turn in blocks of four like little turntables, a quarter turn at a time on two staggered grids, lifting over their neighbours and scrambling the outgoing image; a wave flips the tiles over to the incoming image, then the blocks turn back the same way until every tile is home. Params: tiles (int = 4), stagger (float = 0.4), shadow (float = 0.6), backColor (vec4 = vec4(0.12, 0.12, 0.13, 1))
+- `QuadtreeBlocks`: The outgoing image breaks into a quadtree of flat color blocks, small where it is detailed and large where it is plain; the blocks merge into a few big squares that change color one by one, then split again, finer and finer, into the incoming image. Params: tolerance (float = 0.05), seams (float = 0.35)
+- `Quicksilver`: Beads of mercury well up on the outgoing picture, each a curved mirror with the whole incoming picture in it; they tremble, roll together and run into one pool, whose sheet spreads over the frame with the last beads still rolling into it, then goes flat until its reflection is the picture itself. Params: chrome (float = 0.85), beadSize (float = 1), shadow (float = 0.5)
+- `RadarSweep`: A glowing emerald phosphor radar beam sweeps 360 degrees over a polar reticle with range rings and blips, illuminating the incoming image in a decaying phosphor trail. Params: phosphorColor (vec4 = vec4(0.12, 0.95, 0.42, 1)), rings (float = 4), trailLength (float = 0.35)
+- `RadialWipe`: A radial wipe that sweeps around the center like a clock hand. Params: smoothness (float = 1), center (vec2 = vec2(0.5, 0.5))
+- `RainPuddle`: The outgoing picture is the reflection in a puddle when a shower starts: drops land all over it, each sending out little rings that bend the reflection and catch the light, the rings crowd as the rain gets heavy and open onto the incoming picture, then the shower stops and the water settles calm. Params: dropSize (float = 1), refraction (float = 0.6), shine (float = 0.6)
+- `RainbowLanes`: Thick round-headed lanes of paint, violet inside to red outside, race over the outgoing picture on concentric arcs like runners on a track, each with its own start; behind each head the paint thins into a colored glaze over the incoming picture, then clears. Params: stagger (float = 0.45), streak (float = 0.8), lanes (float = 9), violet (vec4 = vec4(0.46, 0.13, 0.83, 1)), blue (vec4 = vec4(0.1, 0.68, 0.94, 1)), green (vec4 = vec4(0.2, 0.76, 0.36, 1)), yellow (vec4 = vec4(1, 0.84, 0.16, 1)), red (vec4 = vec4(0.94, 0.17, 0.24, 1))
+- `RandomSquares`: The incoming image appears in random squares. Params: size (ivec2 = ivec2(10, 10)), smoothness (float = 0.5)
+- `Reassemble`: The outgoing image cracks into irregular shards that burst apart toward the viewer, each one turning over in 3D at its own moment, then fly back together and lock into place as the incoming image carried on their backs. Params: rows (int = 4), depth (float = 0.8), spread (float = 0.05), backColor (vec4 = vec4(0.04, 0.04, 0.05, 1))
+- `Rebound`: Thin grooves divide the outgoing picture into a wall of bricks; a glowing ball bounces around the frame and every brick it touches flashes and shrinks away onto the incoming picture, midway the ball splits in two to clear the wall faster, and the last bricks pop out together. Params: rows (float = 6), speed (float = 1), ballColor (vec4 = vec4(1, 0.98, 0.9, 1))
+- `Recast`: The outgoing picture's own colors move to redraw the incoming one, each point finding the color around it that best matches what it must become; then the colors turn true. Params: reach (float = 0.75), strictness (float = 24)
+- `RectangleCover`: A rectangle grows from the center to cover the outgoing image, then shrinks to reveal the incoming one. Params: bgcolor (vec4 = vec4(0, 0, 0, 1))
+- `RectangleIris`: The outgoing image shrinks into a small rectangle over a background color, then the incoming one grows from it. Params: bgcolor (vec4 = vec4(0, 0, 0, 1))
+- `ReededGlass`: A wide pane of reeded glass slides across the frame: behind its rounded vertical ribs the picture breaks into narrow, flipped and squeezed slices with faint color fringes, the outgoing image on the far side of the pane and the incoming one behind it, and where the pane has passed the incoming image is left clear. Params: paneWidth (float = 0.55), ribs (float = 20), strength (float = 1), shine (float = 0.6)
+- `Reentry`: A spacecraft breaks up on re-entry over the outgoing picture: white-hot fragments tear across the frame side by side, shedding sparks, each dragging a turbulent wake of yellow, orange and magenta plasma that widens behind it and cools into the incoming picture. Params: angle (float = -24), heat (float = 1), coreColor (vec4 = vec4(1, 0.98, 0.9, 1)), hotColor (vec4 = vec4(1, 0.72, 0.28, 1)), coolColor (vec4 = vec4(0.86, 0.2, 0.5, 1))
+- `Reflow`: The outgoing image behaves like a paragraph in a text box that narrows from the right: thin gaps open between its lines and each row wraps its end onto the next line, while beside it the incoming image grows from fragments of its own top rows and unwraps back into one image as its box widens to the full frame. Params: lines (int = 7), paper (vec4 = vec4(0.96, 0.95, 0.92, 1))
+- `Refraction`: The frame is seen through flowing liquid glass that bends the outgoing image more and more, with rainbow fringes, flares up as the incoming image takes over, then calms down and clears. Params: strength (float = 0.15), scale (float = 2.5), dispersion (float = 0.5), brightness (float = 1)
+- `Resurface`: Like an ice resurfacer doing laps of a rink, a band drives counter-clockwise along the border of the outgoing picture and spirals inward lap after lap behind a bright squeegee line, leaving the incoming picture under a glossy, slightly rippled film of fresh water that dries as the machine moves on. Params: laps (float = 4), gloss (float = 0.7)
+- `Revolve`: The outgoing image swirls and zooms with motion blur into the incoming one. Params: center (vec2 = vec2(0.46, 0.52)), direction (float = -1), maxRotation (float = 1.95), peakZoom (float = 2.22), swirl (float = 2.85), barrel (float = 0.38), motionBlur (float = 1), switchStart (float = 0.3), switchEnd (float = 0.5), shadow (float = 0.16)
+- `RibbonTwist`: The image twists like a ribbon around its horizontal center line, the twist travelling smoothly across its width, the outgoing image on its front and the incoming one on its back. Params: spread (float = 0.8), perspective (float = 0.4), shading (float = 0.6), vertical (bool = false), backColor (vec4 = vec4(0, 0, 0, 1))
+- `RingSpin`: The frame is cut into concentric rings that spin like the dials of a combination lock, in alternating directions and blurred with speed, one after another from the center outward; each ring overshoots a little and locks into place on the incoming image. Params: rings (int = 6), square (bool = false), turns (int = 1), stagger (float = 0.5), blur (float = 0.6), settle (float = 0.5), center (vec2 = vec2(0.5, 0.5))
+- `RingsWipe`: Concentric rings ripple out from the center and, one after another, each sweeps around like a clock hand in the opposite direction of its neighbors to reveal the incoming image, or fills across its width, with optional colored borders between the rings. Params: count (int = 6), center (vec2 = vec2(0.5, 0.5)), stagger (float = 0.5), radial (bool = false), borderWidth (float = 0.008), borderColor (vec4 = vec4(1, 1, 1, 1)), smoothness (float = 0.004)
+- `Ripple`: Ripples spread from the center while crossfading. Params: amplitude (float = 100), speed (float = 50), center (vec2 = vec2(0.5, 0.5))
+- `RodCoils`: Three streams of yellow-hot wire cross the frame in opposite directions, dropping loop after loop onto the last like a flattened spring; behind each head the coils cool through orange and red and turn into the incoming image. Params: loops (float = 34), glow (float = 1), hotColor (vec4 = vec4(1, 0.36, 0.06, 1)), coreColor (vec4 = vec4(1, 0.75, 0.35, 1))
+- `Rolls`: The outgoing image rolls away around a corner, revealing the incoming one. Params: type (int = 0), RotDown (bool = false)
+- `RotateScaleFade`: The outgoing image spins and zooms while fading to the incoming one, over a background color. Params: center (vec2 = vec2(0.5, 0.5)), rotations (float = 1), scale (float = 8), backColor (vec4 = vec4(0.15, 0.15, 0.15, 1))
+- `RotateScaleVanish`: The outgoing image spins and shrinks away over the incoming one. Params: FadeInSecond (bool = true), ReverseEffect (bool = false), ReverseRotation (bool = false)
+- `RoughToFine`: Huge flat tilted squares in the incoming image's colors slap over the frame, then smaller ones tilted another way, and smaller still, layer on layer, until the heap of squares turns out to be the incoming image. Params: big (float = 1), kick (float = 0.5)
+- `Runway`: As the outgoing image falls over backward onto a glossy floor and becomes the ground, the camera rises with it, looks down on it and travels over it toward the incoming image, which stands at its far edge mirrored in its surface, and tilts back up as the incoming image fills the frame. Params: lift (float = 0.7), reflection (float = 0.35)
+- `SandDrift`: The outgoing picture turns into a sand drawing on a glowing light table; gusts of wind lift the grains, which drift and curl in eddies all over the frame and settle again into the incoming picture's sand drawing, which then takes its colours back. Params: light (vec4 = vec4(1, 0.78, 0.42, 1)), sand (vec4 = vec4(0.2, 0.11, 0.05, 1)), drift (float = 0.5), swirl (float = 1)
+- `SandThrough`: An orbital sander wanders over the outgoing picture as if it were a painted board: the paint scuffs and dulls under the pad, then wears through to a ring of primer with the incoming picture underneath, and the worn patches spread and join until the whole board is sanded back. Params: pad (float = 0.17), seed (float = 1), primer (vec4 = vec4(0.93, 0.91, 0.86, 1))
+- `Sandblast`: A jet of sand blasts across the outgoing picture in gusty streams: where the grains hit, the paint frosts to a pale scratched matte, then pits open and widen until they join, baring the incoming picture, which the jet leaves clean as it dies down. Params: sand (float = 0.7), frost (float = 0.7), pits (float = 14), sandColor (vec4 = vec4(0.9, 0.76, 0.54, 1))
+- `SawtoothWipe`: A wipe whose edge is a row of sharp, regular triangular teeth sweeps across the frame, or two toothed edges that start interlocked part from the middle like jaws opening. Params: direction (vec2 = vec2(1, 0)), teeth (int = 8), depth (float = 1), jaws (bool = false), smoothness (float = 0.004)
+- `ScratchOff`: Overlapping diagonal zig-zag strokes scrub across the outgoing image like a silver lottery scratch-off ticket, leaving brushed foil flakes along ragged edges as the incoming image is revealed. Params: brushSize (float = 0.2), roughness (float = 0.55), foilColor (vec4 = vec4(0.84, 0.86, 0.9, 1))
+- `ScreenPrintWipe`: A squeegee sweeps back and forth across the frame four times, pushing a bead of ink ahead of its blade and printing the incoming image one halftone ink at a time, yellow, magenta, cyan then black, slightly out of register and streaky, until the layers settle into register and the dots melt into the full picture. Params: dots (float = 70), misregistration (float = 0.01), grit (float = 0.5)
+- `ScrollWaves`: Rows of flat waves in navy, teal and foam swell across the outgoing picture, neighboring rows rolling opposite ways; their crests curl up into scrolls while the incoming picture opens inside every wave, until only drops of foam are left. Params: rows (float = 1.8), roll (float = 5.5), foam (vec4 = vec4(1, 0.97, 0.9, 1)), deep (vec4 = vec4(0.08, 0.2, 0.52, 1)), shallow (vec4 = vec4(0.1, 0.66, 0.72, 1))
+- `SequinStroke`: The picture becomes a field of overlapping reversible sequins; an unseen hand strokes across it in three sweeps from top to bottom, and the sequins under its round tip turn over in the direction of the stroke with a glint, showing the incoming picture on their backs, while those just outside each sweep lift and fall back. Params: rows (float = 16), sparkle (float = 1)
+- `ShadowPlay`: The incoming picture is a shadow caster between three colored lamps and the outgoing picture: its shadow arrives huge, blurred and split into colored fringes, shrinks and sharpens into one crisp gray shadow on the outgoing picture, then front light catches the caster and it lights up in color, bright parts first. Params: softness (float = 1)
+- `ShardPush`: Large triangles tile the frame and in each one the incoming image pushes the outgoing one out toward a corner, neighbors sliding in different directions, until the pieces line up. Params: size (float = 0.62), angle (float = 14), stagger (float = 0.4), shadow (float = 0.5)
+- `Shatter`: The outgoing image cracks like a pane of glass from an impact point, then its shards break loose from the impact outward, tumbling in 3D and falling away with gravity to reveal the incoming image behind. Params: center (vec2 = vec2(0.5, 0.5)), shards (float = 6), gravity (float = 1), seed (float = 0)
+- `Shoal`: The outgoing picture turns out to be a dense shoal of silvery fish, every fish carrying its patch of it; startled, they dart, flash and turn round in a wave from the middle outward, and their other flank is the incoming picture, which swims still and smooths flat. Params: rows (float = 8), shine (float = 0.7), startle (float = 0.6)
+- `Shockwave`: A diagonal shockwave breaks the outgoing image into tiny falling glass tiles. Each tile slips away with a brief chromatic split and neon edge glow, revealing the incoming image beneath it.. Params: tileSize (float = 0.035), scatter (float = 0.85), diagonal (float = 0.9), prism (float = 0.65), glow (float = 0.75)
+- `ShoreWash`: A thin sheet of water runs up over the outgoing image like the last of a wave on a beach, its lobed front edged with bubbly foam; it slows, stops just past the far edge and drains back, leaving the incoming image wet and glossy as it dries. Params: direction (vec2 = vec2(0, 1)), foam (float = 0.7), refraction (float = 0.02), water (vec4 = vec4(0.1, 0.6, 0.62, 0.4))
+- `Shred`: The outgoing image is cut into paper strips that drop away at uneven speeds, tilting as they fall, revealing the incoming image. Params: strips (int = 20), stagger (float = 0.4), tilt (float = 0.1), shadow (float = 0.5)
+- `ShutterWipe`: A camera's focal-plane shutter fires across the frame, seen through the camera's gate: thin metal blades fan down from a tight stack above it until they overlap over the whole frame, then keep running down and stack below it, uncovering the incoming image from the top. Params: blades (int = 5), tilt (float = 0.06), gate (float = 0.035), color (vec4 = vec4(0.09, 0.09, 0.1, 1))
+- `Simmer`: The outgoing picture comes to the boil like thick hot paint: glossy domes swell all over it and burst with a crater, a ring and a little jet, and each burst lets the incoming picture spill out and spread until the surface settles. Params: density (float = 3.6), gloss (float = 0.7)
+- `SimpleFlip`: The outgoing image flips around the vertical axis into the incoming one
+- `SimpleZoom`: Zooms into the outgoing image, then fades to the incoming one. Params: zoom_quickness (float = 0.8), center (vec2 = vec2(0.5, 0.5))
+- `SimpleZoomOut`: The incoming image zooms out into place while fading in. Params: zoom_quickness (float = 0.8), fade (bool = true), center (vec2 = vec2(0.5, 0.5))
+- `SketchDissolve`: The outgoing image fades back to blank paper while the incoming one is drawn on it in pencil, outlines first and then hatching in the shadows, before its shading and colors fill in until the picture is complete. Params: lineWidth (float = 1.5), edges (float = 1), hatching (float = 0.6), paper (vec4 = vec4(0.96, 0.94, 0.89, 1)), ink (vec4 = vec4(0.16, 0.16, 0.2, 1))
+- `SkiTracks`: A row of unseen skiers drops into the outgoing picture from the top and carves linked S-turns down it, throwing up puffs of powder at every turn; each carve cuts a groove with a bright snow lip and the incoming picture at its bottom, and the tracks widen as they age until the whole slope is tracked out. Params: spacing (float = 0.26), powder (float = 0.8), snow (vec4 = vec4(0.96, 0.97, 1, 1)), shade (vec4 = vec4(0.55, 0.64, 0.82, 1))
+- `SkyLanterns`: The outgoing picture rounds into a paper lantern lit warmly from inside and drifts off into the dusk over the incoming picture, while little lanterns made of the same picture rise on both sides; as the last ones float away, day breaks on the incoming picture. Params: dusk (float = 0.85), glow (float = 0.8), flame (vec3 = vec3(1, 0.66, 0.28))
+- `SlashSplit`: A bright blade stroke slashes diagonally across the outgoing image with a flash, then the two cut halves slip along the cut in opposite directions and fly off the frame, casting soft shadows on the incoming image beneath. Params: angle (float = 25), separation (float = 0.06), flash (vec4 = vec4(1, 0.96, 0.88, 1)), shadow (vec4 = vec4(0, 0, 0, 0.45))
+- `SlideAwayRight`: The outgoing image slides to the right, uncovering a crossfade to the incoming one
+- `SlideProjector`: A slide projector changes slides: the outgoing picture is jerked up out of the frame, blurring as it leaves the focal plane, the bare lamp flickers on the screen for an instant, then the incoming picture drops in from the top, bounces and hunts for focus before it sharpens. Params: bounce (float = 0.5), defocus (float = 0.5), flicker (float = 0.5), lampColor (vec4 = vec4(1, 0.95, 0.84, 1))
+- `Slides`: The outgoing image slides out, or the incoming one slides in, toward an edge, a corner or the center. Params: type (int = 0), In (bool = false)
+- `SlidingGrid`: Black lines slide in from the edges over the outgoing image and divide it into panels whose shapes sink, tone after tone, into flat colors; the lines keep shifting, the panels widening and narrowing, while the incoming image's colors pour across them, then its shapes surface out of the colors and the lines slide out. Params: thickness (float = 0.016), lineColor (vec4 = vec4(0.04, 0.04, 0.04, 1)), shift (float = 0.7), vivid (float = 0.8)
+- `Slipstream`: The outgoing image settles into flowing bands of its flat tones; a pale and a dark disc of the incoming image's colors glide past each other, the bands parting around them and taking the incoming colors in their wake, then the bands reshape into the incoming image. Params: lanes (float = 1), radius (float = 0.19), vivid (float = 1.5)
+- `SlitScan`: A bright vertical slit sweeps across the frame like classic slit-scan photography, freezing stretched time-ribbons of the outgoing image behind it while unrolling the incoming image. Params: ribbonWidth (float = 0.24), slitGlow (float = 0.75)
+- `SlitStretch`: The outgoing image is a sheet cut with rows of staggered slits that is pulled from both ends: it lengthens, the slits open into diamonds and the strands between them twist and thin out like expanded metal until only the incoming image is left behind. Params: size (float = 0.16), stretch (float = 1.6), shading (float = 0.7), neck (float = 0.8), horizontal (bool = false)
+- `SlitThread`: A slit is cut across the middle of the outgoing image and the incoming image is pulled down through it from behind, bulging the old picture above the slit, then swings back up in front of it to cover the frame. Params: sheet (float = 0.84), depth (float = 0.8)
+- `SlotReels`: The frame is cut into vertical reels that spin downward like drums, motion-blurred with speed, carrying the outgoing image then the incoming one, and stop one after another from left to right with a small mechanical bounce. Params: reels (int = 5), blur (float = 0.6), stagger (float = 0.45), bounce (float = 0.5), separator (vec4 = vec4(0.04, 0.04, 0.05, 1))
+- `SmokeDissolve`: Billowing smoke drifts in across the outgoing image, with lit tops, darker folds and wispy edges, and thickens until it covers the frame; as it thins out and drifts away, the incoming image shows through. Params: direction (vec2 = vec2(0.5, 0.1)), scale (float = 2.5), spread (float = 0.4), softness (float = 0.5), color (vec4 = vec4(0.86, 0.86, 0.88, 1))
+- `SnakeBlockWipe`: Blocks switch to the incoming image one at a time, row after row from the top (or column after column from the left), each line running the opposite way to the one before, like a snake winding across the frame. Params: grid (ivec2 = ivec2(8, 6)), vertical (bool = false), smoothness (float = 0.5)
+- `Snap`: The outgoing image spans the frame like a plank held at its sides: it sags in the middle under its own weight, a jagged crack runs up from the bottom, and the two halves snap apart, swing down around their outer top corners and drop out of the frame, revealing the incoming image under their shadow. Params: sag (float = 0.12), jaggedness (float = 0.035), shadow (vec4 = vec4(0, 0, 0, 0.5))
+- `Snapshot`: A camera flash freezes the outgoing image into a printed photo with a white border, which shrinks, tilts and drops out of the frame, revealing the incoming image behind it. Params: tilt (float = 0.35), border (float = 0.04), flash (float = 0.85), shadow (float = 0.45), borderColor (vec4 = vec4(0.96, 0.94, 0.89, 1))
+- `SnowballFight`: Snowballs are thrown at the outgoing picture from behind the viewer: each one shrinks onto its target, bursts into a ragged white pack with a puff of powder, clings and creeps for a moment, then drops off and crumbles away, leaving the incoming picture underneath, darker and wet where the snow was until it dries. Params: rows (float = 3.5), wetness (float = 0.5), snowColor (vec4 = vec4(0.96, 0.97, 1, 1))
+- `Snowflake`: A six-armed paper snowflake is cut out of the outgoing picture: the rest of the sheet drops away around it, its punched holes fall out, and the snowflake, still made of the picture, hangs by a thin tab from the top edge, swings and turns, then tears loose and falls, revealing the incoming picture. Params: size (float = 0.47)
+- `Soak`: A drop of water lands on the outgoing image as if it were a sheet of paper: a wet stain with a dark tide line spreads from it, the soaked paper turns see-through and cockles, sags into a bowl under its weight, then tears out in the middle and drops away, and the ragged hole follows the stain out to the edges onto the incoming image. Params: center (vec2 = vec2(0.45, 0.55)), seeThrough (float = 0.3), sag (float = 0.6)
+- `SoapDrop`: A drop of soap touches the outgoing image, which floats on water like a skin: the skin rushes away from the drop and piles up into a glossy, wrinkled rim that is shoved out of the frame, leaving the incoming image under clear, rippling water. Params: center (vec2 = vec2(0.42, 0.56)), crumple (float = 0.8)
+- `SoapFilm`: The outgoing picture becomes a reflection on a soap film stretched across the frame: rainbow interference bands swirl over it in slow eddies that carry the reflection round with them, and as the film drains thin from the top it turns clear in patches, revealing the incoming picture behind it. Params: swirl (float = 0.4), iridescence (float = 0.8)
+- `Somersault`: A tiny square of the incoming picture pops up in the outgoing one, then flips over its corner again and again, each flip landing a bigger square beside the last, so the squares spiral out like a Fibonacci tiling until the last huge flip covers the frame. Params: lines (float = 0.85), lineColor (vec4 = vec4(1, 1, 1, 1)), glow (float = 0.25)
+- `SourceSink`: The incoming image wells up from one point as a round bubble while the outgoing one streams away along curved field lines and drains into a second point, both pictures flowing like a field between two charges. Params: source (vec2 = vec2(0.1, 0.5)), sink (vec2 = vec2(0.9, 0.5)), flow (float = 1.4), swirl (float = 0), shading (float = 0.6)
+- `SparkCurtain`: A waterfall firework is lit along the top of the outgoing picture: the fuse catches in the middle and burns out to both sides, a curtain of golden sparks pours down over the frame, and the picture behind turns into the incoming one before the last sparks fall away. Params: density (float = 0.6), streak (float = 0.5), hotColor (vec4 = vec4(1, 0.9, 0.62, 1)), coolColor (vec4 = vec4(1, 0.42, 0.08, 1))
+- `Sparkler`: A crackling sparkler writes a looping joined-up line across the outgoing image; its glowing trail shows the incoming image, and the written loops swell and merge behind the spitting tip until they fill the frame. Params: loops (float = 5), sparks (float = 1), sparkColor (vec4 = vec4(1, 0.78, 0.4, 1))
+- `SpectralTrails`: The image whirls round and zooms while each color of the spectrum lives at a slightly different moment, red leading and violet trailing, so everything drags rainbow streaks; the swap itself runs through the spectrum, and the colors lock back into white light as the incoming image settles. Params: lag (float = 0.38), turn (float = 0.5), zoom (float = 1.5), vividness (float = 0.7)
+- `Spectrum`: The outgoing picture is squeezed into a slit of light that a prism spreads out into a rainbow across the whole frame; then the rainbow is gathered back into white light, and it is the incoming picture. Params: saturation (float = 0.85), slit (float = 0.2), bow (float = 0.6)
+- `SpeedLines`: Comic-style speed lines shoot in from the edges of the frame toward a focus point as the outgoing image punches in; at the peak it cuts to the incoming image, which settles back as the lines retract to the edges. Params: center (vec2 = vec2(0.5, 0.5)), lineColor (vec4 = vec4(1, 1, 1, 1)), density (float = 110), focus (float = 0.35), zoom (float = 0.12)
+- `Sphere`: The outgoing image wraps itself onto a shaded ball that shrinks and rolls away, revealing the incoming image under its shadow. Params: direction (vec2 = vec2(1, 0)), size (float = 0.3), shading (float = 0.6), shadow (float = 0.5)
+- `SpinningTop`: The outgoing image curls round into a spinning top standing on its point, which whirls faster and faster with its picture streaking round it, wobbles, then skitters off out of the frame, uncovering the incoming image under its shadow. Params: wobble (float = 0.5), turns (float = 7)
+- `SpiralBlockWipe`: Square blocks switch to the incoming image one after another along a rectangular spiral, from the border inward or from the center outward. Params: grid (ivec2 = ivec2(8, 6)), inward (bool = true), clockwise (bool = true), smoothness (float = 0.05)
+- `SpiralLines`: The outgoing picture is redrawn as one continuous spiral line winding inward on paper, thick in its darks and thin in its lights; the line thins to a hairline spiral from the center out, swells again into the shapes of the incoming picture and spreads back into the full photo. Params: strokes (float = 44), winding (float = 4), ink (vec4 = vec4(0.09, 0.1, 0.17, 1)), paper (vec4 = vec4(0.96, 0.94, 0.89, 1))
+- `SpiralWipe`: A spiral arm winds out from the center and widens to reveal the incoming image. Params: turns (float = 3), smoothness (float = 0.05), clockwise (bool = true), center (vec2 = vec2(0.5, 0.5))
+- `SplatterWipe`: Splats of paint land one after another, each popping in with a spiky outline, flung droplets and a few drips running down, revealing the incoming image until they cover the frame. Params: splats (float = 4), spikiness (float = 0.6), droplets (float = 0.6), drips (float = 0.5), rim (float = 0.5), seed (float = 3)
+- `SplitDiopter`: A cinema split-diopter lens seam slides across the frame with one side razor sharp and the other in dreamy optical defocus, swapping focus onto the incoming image as the refracting glass edge sweeps past. Params: blurStrength (float = 0.026), seamWidth (float = 0.06), angle (float = 0.12)
+- `SplitFlap`: The frame becomes a split-flap board: in each cell the top half of the outgoing image flips down on a hinge across the middle, cell after cell, its back bringing the bottom half of the incoming image. Params: size (ivec2 = ivec2(8, 6)), stagger (float = 0.6), randomness (float = 0.3), flaps (int = 1), gap (float = 0.004), perspective (float = 0.35), shading (float = 0.4), background (vec4 = vec4(0, 0, 0, 1))
+- `SplitSlideInHorizontal`: The incoming image slides in as two halves moving horizontally in opposite directions. Params: reverse (bool = false)
+- `SplitSlideInOutHorizontal`: The halves of both images slide horizontally in opposite directions, out and in at once. Params: reverse (bool = false)
+- `SplitSlideInOutVertical`: The halves of both images slide vertically in opposite directions, out and in at once. Params: reverse (bool = false)
+- `SplitSlideInVertical`: The incoming image slides in as two halves moving vertically in opposite directions. Params: reverse (bool = false)
+- `SplitSlideOutHorizontal`: The outgoing image slides out as two halves moving horizontally in opposite directions. Params: reverse (bool = false)
+- `SplitSlideOutVertical`: The outgoing image slides out as two halves moving vertically in opposite directions. Params: reverse (bool = false)
+- `SpotlightWipe`: The stage lights go down on the outgoing image and a soft oval spotlight searches across it along a curved path, comes to rest and lights the incoming image inside it, then widens until the stage lights come back up on the incoming image. Params: center (vec2 = vec2(0.5, 0.5)), size (float = 0.3), darkness (float = 0.85), warmth (vec3 = vec3(1, 0.93, 0.8))
+- `SquaresWipe`: Squares grow along a diagonal sweep to reveal the incoming image. Params: squares (ivec2 = ivec2(10, 10)), direction (vec2 = vec2(1, -0.5)), smoothness (float = 1.6)
+- `Squeeze`: The outgoing image is squeezed into a line with color separation, revealing the incoming one. Params: colorSeparation (float = 0.04)
+- `StarTrails`: The outgoing image starts to turn around a pole like the night sky in a long exposure: its lights leave trails that lengthen into concentric arcs over the smeared image, their colors change to those of the incoming image along the arcs, and the trails catch up into the sharp incoming image. Params: turn (float = 1), density (float = 1), glow (float = 1), pole (vec2 = vec2(0.5, 0.58))
+- `StarWipe`: A growing star reveals the incoming image. Params: border_thickness (float = 0.01), star_rotation (float = 0.75), border_color (vec4 = vec4(1, 1, 1, 1)), star_center (vec2 = vec2(0.5, 0.5))
+- `StaticFade`: Cuts to the incoming image halfway, hidden behind a burst of TV static. Params: n_noise_pixels (float = 200), static_luminosity (float = 0.8)
+- `StaticWipe`: A wipe from top to bottom with a band of TV static at its edge. Params: u_transitionUpToDown (bool = true), u_max_static_span (float = 0.5)
+- `Steamroll`: The incoming picture arrives wound on a heavy roller that rolls across the outgoing one from left to right, pressing it down and bunching it up in its shadow just ahead of its contact line, and lays the incoming picture down flat behind it as it unrolls. Params: radius (float = 0.15), press (float = 0.7)
+- `StereoViewer`: Both images shrink into rounded cards that swap, like a stereo viewer toy. Params: zoom (float = 0.88), corner_radius (float = 0.22)
+- `StickySplit`: The outgoing image is pulled apart down the middle like melted cheese: the halves part slowly while the picture between them stretches into a gooey web, which opens into glossy strings that thin out, sag and snap one by one, until the halves slide off and leave the incoming image. Params: strings (float = 20), sag (float = 0.7), gloss (float = 0.7), seed (float = 0)
+- `StippleDissolve`: Breaks the image down into fine pen-and-ink stipple dots on warm paper that scatter and regroup into the incoming image's stippling before full tone fills back in. Params: stippleDensity (float = 110), inkColor (vec4 = vec4(0.1, 0.08, 0.07, 1)), paperColor (vec4 = vec4(0.96, 0.93, 0.86, 1))
+- `StopMotion`: The outgoing image is a paper cutout that jerks off the frame in choppy stop-motion steps, with a tiny new tilt and offset each step and a drop shadow, while the incoming cutout jerks in the same way and lands. Params: steps (int = 12), jitter (float = 0.5), shadow (float = 0.5), backColor (vec4 = vec4(0.8, 0.71, 0.56, 1)), rimColor (vec4 = vec4(0.97, 0.96, 0.93, 1))
+- `Stratify`: The outgoing image separates by its own brightness like oil and water: its light shapes float up out of the frame as one cut-out layer while its dark shapes sink down as another, both keeping their outlines and casting soft shadows, revealing the incoming image between them. Params: shadow (float = 0.5), softness (float = 0.04)
+- `Streamgraph`: The outgoing picture turns into the stacked layers of an area chart: wavy streams of the incoming picture swell up between its layers and squeeze them thinner while the layer borders undulate like live data, until the incoming streams fill the frame. Params: swell (float = 0.9), line (float = 0.012), lineColor (vec4 = vec4(0.97, 0.96, 0.93, 1))
+- `StretchSlide`: The outgoing image stretches out long as it shoots away to one side, pulling in the incoming one squashed behind it, which overshoots and springs back to its shape. Params: direction (vec2 = vec2(-1, 0)), stretch (float = 0.6), bounce (float = 0.6)
+- `StripDatamoshGlitch`: A datamosh glitch: torn strips, chroma shifts and scan noise drag the outgoing image into the incoming one. Params: strength (float = 1), horizontalBars (float = 42), verticalSlits (float = 18), tear (float = 0.18), chroma (float = 0.032), residue (float = 0.62), noiseAmount (float = 0.16), scanAmount (float = 0.13), flashAmount (float = 0.2)
+- `StrobeToss`: The incoming image is tossed in as a small card that flies along an arc over the outgoing image and lands full frame, lit by a strobe: every flash freezes a crisp copy of the card where it was, so a trail of pictures records its flight. Params: flashes (int = 7), pop (float = 0.5), dim (float = 0.35), border (vec4 = vec4(0.96, 0.95, 0.92, 1))
+- `Subdivide`: The outgoing image is cut in quick beats like a sheet under a guillotine, each piece cut again across its longer side at its own uneven point and pushed apart into floating cards, then the cards flip over one by one to the incoming image and the cuts close back in reverse order. Params: gap (float = 0.05), shadow (float = 0.5), background (vec4 = vec4(0.8, 0.8, 0.78, 1))
+- `SunDisc`: The outgoing image's tones draw together into nested flat discs around its brightest place, like a paper sun; the sun swings over the frame to where the incoming image is brightest, taking its colors from the heart outward, then the incoming image spreads from the sun to the corners. Params: size (float = 1), vivid (float = 1.4)
+- `Supergraphic`: The outgoing image's flat tones straighten into one big S of parallel stripes that slowly turns; round-headed stripes of the incoming image's colors race along the S, each at its own start, then the stripes bend into the incoming image. Params: stripe (float = 1), vivid (float = 1.5)
+- `Swap`: The two images swap places in 3D, with a floor reflection. Params: reflection (float = 0.4), perspective (float = 0.2), depth (float = 3)
+- `Swell`: Points of light all over the outgoing image swell into flat, crisp discs of their own colors, the brightest first and on top, until it is a pile of big soft-colored confetti; the incoming image's lights swell up through them, and inside each one the sharp picture swells in turn until it fills the frame. Params: radius (float = 0.11), order (float = 0.6)
+- `Swim`: The outgoing image turns into a fish and swims out of the frame head first: its body narrows into a forked tail, a bending wave runs from its head to its tail and swings wider beat by beat, lighting and shading its flanks as it bends and driving it faster until it is gone, revealing the incoming image under its soft shadow. Params: swing (float = 0.12), beats (float = 2.5), taper (float = 0.65), shading (float = 0.7)
+- `Swirl`: The image twists into a round swirl around the center that peaks mid-way, where the outgoing image dissolves into the incoming one, then untwists. Params: strength (float = 1), radius (float = 0.9), center (vec2 = vec2(0.5, 0.5))
+- `Tableau`: The outgoing image parts like a theater tableau curtain: each half is drawn up and out toward its top corner, opening a high rounded arch while the fabric gathers into pleats fanning toward the corners, then the two swags fly up out of the frame. Params: folds (float = 6), shading (float = 0.7), hitch (float = 0.6)
+- `TangentMotionBlur`: The outgoing image is flung away along a curve with motion blur
+- `ThreeInks`: The outgoing image is reduced to three flat inks that overprint, light and dark, warm and cool, green and purple; one after another their shapes snap into a slanted plane, a disc and a band, which glide and turn through each other while they take the incoming image's colors, then break one after another into its shapes. Params: vivid (float = 1), size (float = 1)
+- `TidalBands`: From one corner on, the outgoing image's shapes comb out into bold wavy stripes of its own flat colors that stream steadily across the frame; the stripes take the incoming image's colors one after another, then pile up into its shapes from the same corner on. Params: stripes (float = 2.2), swing (float = 0.12), vivid (float = 1.4)
+- `TigerEye`: The outgoing image turns into the silky, wavy fibers of a polished stone; as the stone tilts, a band of light travels along the bends of the fibers, which show the incoming image once it has passed, and smooth into it. Params: strength (float = 1), fibers (float = 62)
+- `TileBlast`: The outgoing image breaks into square tiles that blast toward the viewer from a point, the nearest ones first, each one tumbling and growing in perspective as it flies out past the frame, uncovering the incoming image behind them. Params: rows (int = 6), center (vec2 = vec2(0.5, 0.5)), spin (float = 0.6), shading (float = 0.6)
+- `TileConveyor`: Gaps open between the tiles of the outgoing image over a track that winds through every tile; the tiles glide along it like a train, the outgoing ones leaving at the bottom right while the incoming ones enter at the bottom left and wind through the frame until they settle in place. Params: order (int = 2), gap (float = 0.26), shading (float = 0.6), tray (vec4 = vec4(0.11, 0.11, 0.13, 1)), track (vec4 = vec4(0.62, 0.6, 0.55, 1))
+- `TileRings`: The image is cut into tiles that ride concentric rectangular rings like the dials of a combination lock: the rings turn a quarter of the way round in alternating directions, the tiles turning the corners like links of a chain, then the tiles flip over to the incoming image in a ripple running round each ring, and the rings turn back until every tile clicks home. Params: rings (int = 3), stagger (float = 0.15), shadow (float = 0.5), backColor (vec4 = vec4(0.1, 0.1, 0.11, 1))
+- `TileShuffle`: The frame is cut into tiles that swap places in pairs, round after round along the rows then along the columns, one tile of each pair lifting to swing over the other with a soft shadow; each tile turns to the incoming image during one of its swaps, so the incoming picture arrives scrambled and the last rounds sort it out. Params: tiles (int = 5), gap (float = 0.05), shadow (float = 0.55), tray (vec4 = vec4(0.07, 0.07, 0.08, 1))
+- `TilesWave`: The incoming image is revealed tile by tile in a diagonal wave. Params: tileCount (ivec2 = ivec2(8, 8)), flipX (bool = true), flipY (bool = false)
+- `Tinsel`: The outgoing image becomes a shimmering tinsel curtain of thin vertical strands swung by a breeze; each strand twists half a turn on its own, glinting as it turns edge-on, the twist climbing from the bottom ends to the top, until every strand shows the incoming image on its back. Params: strands (float = 90), sway (float = 0.5), glintColor (vec4 = vec4(1, 0.95, 0.85, 1))
+- `Toggles`: The picture becomes a grid of cards; pressing a card turns it over together with its four neighbours in a plus shape, some cards flipping back to the outgoing picture on the way, until eight presses later every card shows the incoming picture. Params: flip (float = 0.08), background (vec4 = vec4(0.06, 0.06, 0.07, 1))
+- `TonalHills`: The outgoing image slumps from the sky down into layered hills of its own flat colors; as the view travels over them, the hills turn one after another, from the farthest to the nearest, into those of the incoming image, which then grows out of the ground up to the sky. Params: waves (float = 0.04), travel (float = 1), vivid (float = 1.4)
+- `ToneBurst`: The brightest parts of the outgoing image burst into flat vivid color, and a run of five colors pours down through its tones from light to dark; the contours bend into the shapes of the incoming image, whose lights open first and whose shadows close the run. Params: color1 (vec4 = vec4(1, 0.86, 0.3, 1)), color2 (vec4 = vec4(1, 0.42, 0.3, 1)), color3 (vec4 = vec4(0.86, 0.16, 0.5, 1)), color4 (vec4 = vec4(0.36, 0.16, 0.62, 1)), color5 (vec4 = vec4(0.1, 0.5, 0.75, 1)), spread (float = 0.3), softness (float = 0.03)
+- `TopBottom`: The outgoing image shrinks away upward while the incoming one slides in from the bottom
+- `Torsion`: Twisting waves run out from the center, each ring of the outgoing image rocking against the next until its shapes stretch into circles of flame-like tongues; the incoming image comes in along the rings, which widen until they meet, and the rocking dies down on it. Params: rings (float = 5), turn (float = 0.7)
+- `Treemap`: Thin gutters split the outgoing picture into a treemap of tiles; in each tile a block of the incoming picture grows in from one side and squeezes the old one out while the tile borders slide into a new layout, until the incoming picture fills every tile and the gutters close. Params: gutter (float = 0.016), gutterColor (vec4 = vec4(0.97, 0.96, 0.93, 1))
+- `Trellis`: The image is painted on slats pinned together like an expanding garden trellis: pulled open, they scissor on their pins, diamonds open between them onto the incoming image, and the lattice stretches wider while its slats thin out and vanish. Params: bars (float = 11), pinColor (vec4 = vec4(0.98, 0.76, 0.32, 1))
+- `TriangleFlip`: The image is cut into a mosaic of triangles that turn over in perspective in a wave spreading from a point, each one rolling away from it about one of its three axes, catching a glint of light and casting a soft shadow, and showing its part of the incoming image on its back. Params: rows (int = 6), center (vec2 = vec2(0, 1)), stagger (float = 0.75), shading (float = 0.6)
+- `TripleMatch`: The outgoing picture becomes a board of square tiles; groups of three tiles in a row flash and pop, the tiles above drop into the gaps with a little bounce and tiles of the incoming picture fall in from the top, round after round, until the board is all incoming picture. Params: flash (float = 0.8), boardColor (vec4 = vec4(0.07, 0.07, 0.09, 1))
+- `TruchetWipe`: A grid of square tiles, each holding two quarter-circle arcs, links into long winding paths; starting from the middle and spreading outward, the paths are drawn as thin lines of the incoming image, then thicken into bands with a dark outline and a soft shadow until they merge over the whole frame. Params: cells (float = 8), outline (float = 0.6), spread (float = 0.75)
+- `Tumble`: The outgoing image is thrown away like a rigid card, tumbling end over end with a slight spin as it flies off into the distance in perspective, its darker back showing on every flip and its soft shadow shrinking on the incoming image behind it. Params: flips (float = 2), spin (float = 0.15), direction (vec2 = vec2(0, 0.3)), perspective (float = 0.6), shading (float = 0.7)
+- `Tunnel`: The camera flies down a tunnel lined with the outgoing image toward the incoming one, which opens at its far end and grows to fill the frame. Params: speed (float = 6), twist (float = 0.5)
+- `TvLostSignal`: A crossfade with drifting tracking lines and tearing, like a TV losing its signal
+- `TvRoll`: The outgoing image rolls faster and faster, like an old TV losing its vertical hold, then the roll slows down and locks on the incoming image. Params: rolls (int = 3), barHeight (float = 0.12), barColor (vec4 = vec4(0, 0, 0, 1))
+- `TvStatic`: Cuts to full-screen TV static, then to the incoming image. Params: offset (float = 0.05)
+- `TvTurnOff`: The outgoing image collapses into a glowing line and a dot, like an old TV turned off, then the incoming image powers on from the dot. Params: color (vec4 = vec4(0, 0, 0, 1)), glow (float = 1)
+- `TwinDragons`: The grains of the outgoing image join in pairs, and the pairs in pairs, each time growing into a bigger dragon-shaped patch of flat color with the same ragged outline at every size, until a few huge interlocked dragons fill the frame; they are repainted along their own curl and split back down into the incoming image. Params: cells (float = 120), vividness (float = 0.6)
+- `Umbrella`: Seen from above, an umbrella made of the incoming picture pops open over the outgoing one: a furled star of pleats spins as its ribs spread and stretch the fabric into taut shaded panels with a scalloped hem and a soft shadow, then the canopy rises toward the camera and flattens out to fill the frame. Params: ribs (int = 8), shading (float = 0.7), spin (float = 1.6), metal (vec4 = vec4(0.8, 0.78, 0.74, 1))
+- `Unbox`: The incoming image is tossed in folded up as an open card box, its middle the floor and its borders the walls, lands with a small bounce after its shadow, then its walls fall open flat one pair after the other, each with a bounce, until the unfolded sheet covers the frame. Params: depth (float = 0.22), perspective (float = 0.6), shading (float = 0.6), paper (vec4 = vec4(0.93, 0.91, 0.86, 1))
+- `Undercover`: The incoming picture turns up tiny inside the outgoing one, wearing its colors so that no edge shows; it hops closer, crouches, hops again and leaps into the whole frame, then drops the disguise as its true colors spread from the middle. Params: size (float = 0.34), bounce (float = 0.5)
+- `Undulate`: Waves run along the contours of the outgoing image as if every tone were swaying on its own beat; the contours bend to the shapes of the incoming image, which takes over crest by crest as the waves calm down. Params: swing (float = 0.1), waves (float = 18)
+- `UndulatingBurnOut`: A circle with a wavy edge burns out from the center to reveal the incoming image. Params: smoothness (float = 0.03), center (vec2 = vec2(0.5, 0.5)), color (vec4 = vec4(0, 0, 0, 1))
+- `Unstack`: The outgoing image is a stack of horizontal bands with the incoming image stacked on top of it, out of frame: bands are yanked out sideways one at a time in a shuffled order, and each time everything above drops into the gap with a small bounce, so the incoming image comes down into the frame in beats. Params: bands (int = 6), bounce (float = 0.5), slot (vec4 = vec4(0.1, 0.095, 0.09, 1))
+- `Unstir`: The outgoing picture is a liquid that whirls stir one after another, stretching it into curls, ribbons and fine marbled filaments; the filaments take the colors of the incoming picture and the stirring undoes itself, curl by curl, until the incoming picture is whole. Params: stir (float = 7), size (float = 0.28)
+- `Vaporize`: The outgoing image goes up in smoke: from one side, the picture itself turns to vapour that rises over what is still intact, curls into wisps and pales as it thins out, revealing the incoming image underneath. Params: direction (vec2 = vec2(0, 1)), rise (float = 0.4), swirl (float = 0.6), color (vec4 = vec4(0.92, 0.92, 0.94, 1))
+- `Venn`: Three translucent colored circles pop onto the outgoing picture one after another and slide together into a Venn diagram; where all three overlap the incoming picture shows, and that middle lens swells until it fills the frame. Params: tint (float = 0.65), color1 (vec4 = vec4(1, 0.25, 0.6, 1)), color2 (vec4 = vec4(0.2, 0.95, 0.5, 1)), color3 (vec4 = vec4(0.3, 0.45, 1, 1))
+- `VerticalClose`: The incoming image closes in from the left and right edges toward the middle
+- `VerticalOpen`: The incoming image opens from a line in the middle toward the left and right edges
+- `VhsTracking`: Tape-tracking bands of white snow roll down the frame, tearing the lines around them, with smeared color, wobbling lines, a jittering strip at the bottom and a dropout flash, as the incoming image is recorded over the outgoing one under the densest band. Params: bands (int = 3), noise (float = 0.6), bleed (float = 0.5), wobble (float = 0.5)
+- `Viewfinder`: Classic SLR camera viewfinder overlays appear as the central split-prism shifts out of alignment and snaps sharply into focus on the incoming image before the HUD fades away. Params: prismRadius (float = 0.14), prismShift (float = 0.042), hudColor (vec4 = vec4(0.95, 0.97, 0.92, 1))
+- `ViscousFingers`: The incoming image is pushed into the outgoing one like air into oil squeezed between two glass plates: a bubble grows into a few rounded fingers that keep splitting in two at their tips, shoving the old picture aside into thin glossy threads, until the fingers swell and close the last gaps. Params: center (vec2 = vec2(0.5, 0.5)), fingers (int = 5)
+- `Vortex`: The outgoing image breaks into hundreds of small squares that a tornado carries away along a spiral around the center, from the eye outward, uncovering the incoming image. Params: grid (int = 24), center (vec2 = vec2(0.5, 0.5)), spin (float = 1), randomness (float = 0.2)
+- `WallFlyby`: The camera pulls back and tilts: the outgoing image turns out to be one rounded card on an endless slanted wall of both images, whose columns glide in opposite directions; the view flies across the wall, straightens up and lands on an incoming card that fills the frame. Params: tilt (float = 22), pullBack (float = 2.3), gutter (float = 0.05), wallColor (vec4 = vec4(0.93, 0.92, 0.89, 1))
+- `WarpSpeed`: The camera jumps to light speed: star streaks shoot out from the center and stretch longer and longer while the outgoing image is pulled into a radial smear, then after a flash the incoming image emerges from the center as the streaks shrink back. Params: center (vec2 = vec2(0.5, 0.5)), streaks (float = 160), streakColor (vec4 = vec4(0.78, 0.88, 1, 1)), strength (float = 0.6), flash (float = 0.5)
+- `WaterDrop`: A drop falls into the image like into still water: round ripples spread out from where it hits, bending the image with glints on their slopes, the incoming image shows up inside the leading ripple, and the water calms down. Params: amplitude (float = 30), speed (float = 30), center (vec2 = vec2(0.5, 0.5)), refraction (float = 0.015), highlight (float = 0.5)
+- `WaterWindow`: Seen from under water, the surface mirrors the outgoing picture everywhere except in a trembling round window where the light gets through, and there the whole incoming picture is crammed; waves tear the rim of the window into drifting islands as it widens until the surface is all open and calm. Params: waves (float = 1), dispersion (float = 0.035), tint (float = 0.6)
+- `WatercolorDissolve`: The outgoing image is washed off into wet paper, then the incoming one is painted in watercolor: pale washes spread first, blooming where the paint is still wet and drying with darker edges and grainy pigment, then deeper glazes go on, darkest tones first, until the picture is complete. Params: edges (float = 0.6), blooms (float = 0.5), granulation (float = 0.5), paper (vec4 = vec4(0.98, 0.96, 0.92, 1))
+- `WaterfallWipe`: Blocks of the incoming image pour down from above the frame column after column, like a waterfall: in each column they fall one behind the other, land with a small bounce and stack up from the bottom, casting soft shadows on the outgoing image until the stack fills the frame. Params: columns (int = 10), stagger (float = 0.45), bounce (float = 0.5), shadow (float = 0.5), reverse (bool = false)
+- `WaveTessellate`: Interlocking undulating wave-shaped tiles morph out of the outgoing image's grid, with alternating tiles sliding and flipping smoothly into the incoming image before flattening out. Params: tiles (float = 6), waveAmp (float = 0.16)
+- `WaveWipe`: A breaking wave crashes across the frame, its lip curling over in front of its face and throwing foam and spray ahead, its shadow darkening the outgoing image; the incoming image is left behind it, tinted and bent by the water, clearing as the wave passes. Params: direction (vec2 = vec2(1, 0)), curl (float = 0.3), foam (float = 0.6), refraction (float = 0.04), water (vec4 = vec4(0.05, 0.36, 0.46, 0.75)), foamColor (vec4 = vec4(1, 1, 1, 1))
+- `WedgeWipe`: Two hands sweep away from each other around the center, opening a widening wedge that reveals the incoming image. Params: angle (float = 0), smoothness (float = 0.01), center (vec2 = vec2(0.5, 0.5))
+- `WhipPan`: A fast camera pan that streaks both images with motion blur, the incoming one arriving from the opposite side. Params: direction (vec2 = vec2(-1, 0)), blur (float = 0.4)
+- `WhipSpin`: The camera rolls faster and faster around the center of the frame, streaking the outgoing image in a spin blur, then the incoming one takes over mid-spin and slows to a stop. Params: turns (float = 1), blur (float = 0.5), chroma (float = 0.6), zoom (float = 0.25), center (vec2 = vec2(0.5, 0.5))
+- `WhipTilt`: The camera tilts fast from the outgoing image to the incoming one, set edge to edge at an angle above it, streaking both in perspective with a vertical motion blur. Params: down (bool = false), blur (float = 0.5), chroma (float = 0.5), perspective (float = 0.7)
+- `Whirl`: Squares open one inside another out of the middle of the frame, each turned a little more than the last and showing one of the two images in turn, as small and as turned as the square itself, so their corners wind into spiral arms; they keep growing until the last one straightens up into the whole incoming image. Params: squares (float = 7), twist (float = 0.3), shadow (float = 0.5)
+- `Whirlwind`: A whirlwind crosses the frame from left to right: it winds the outgoing image into a spiral around its eye and draws it inward as it passes, and leaves the incoming image in its wake, which unwinds and straightens out behind it. Params: turns (float = 1.6), size (float = 0.32)
+- `Whittle`: Straight cuts are scored across the outgoing image one after another, and each time the piece beyond the cut lifts and slides away along it, whittling the image down to a small polygon that slides off last and uncovers the incoming image. Params: cuts (int = 5), score (vec4 = vec4(1, 0.97, 0.9, 0.85)), shadow (vec4 = vec4(0, 0, 0, 0.45))
+- `Wind`: A ragged left-to-right wipe, as if the image was blown away by the wind. Params: size (float = 0.2), reversed (bool = false)
+- `WindowBlinds`: A crossfade through horizontal window blinds
+- `WindowSlices`: The incoming image appears through vertical slices that widen. Params: count (float = 10), smoothness (float = 0.5)
+- `Woodcut`: Carves the outgoing image into bold black-and-cream linocut gouge strokes following image contours, morphs into the incoming woodcut, and floods back with full color. Params: carveDensity (float = 54), inkColor (vec4 = vec4(0.08, 0.06, 0.05, 1)), paperColor (vec4 = vec4(0.95, 0.91, 0.82, 1))
+- `Wormhole`: A small glass-like sphere opens in the outgoing picture and bends the scene around it, with the incoming world visible inside; the camera falls through its mouth and comes out into the incoming picture. Params: swirl (float = 0.5), ring (float = 0.6)
+- `Wrench`: The outgoing picture is a tray of stuck tiles that is wrenched: its two ends twist against each other in 3D while cracks run out along the joints, it snaps back flat, and the loosened tiles tip out one after another and fall out of the frame, uncovering the incoming picture. Params: rows (int = 4), twist (float = 0.75), shading (float = 0.6)
+- `XorSquares`: Small squares in flat colors of the incoming image run out along diagonals, double into bigger squares, then bigger ones, the same motif repeating at every size all over the frame, and the image itself follows with the same march. Params: cells (float = 32), spacing (float = 0.5)
+- `XorWipe`: Discs grow one after another from five points across the frame and every disc edge flips what it passes over, so crescents and lenses of the two images alternate until the last disc sweeps the frame onto the incoming image. Params: rim (float = 0.06)
+- `ZoomInCircles`: Concentric rings of the outgoing image zoom at different speeds before revealing the incoming one
+- `ZoomInOut`: Zooms into the outgoing image until it blurs into a flat color, then out to the incoming one
+- `ZoomWipeLeft`: Zooms into the outgoing image, then the incoming one wipes in from right to left. Params: zoom_quickness (float = 0.8)
+- `ZoomWipeRight`: Zooms into the outgoing image, then the incoming one wipes in from left to right. Params: zoom_quickness (float = 0.8)
