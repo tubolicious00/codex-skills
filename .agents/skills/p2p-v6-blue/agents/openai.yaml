@@ -1,0 +1,4 @@
+interface:
+  display_name: "Point to Point V6 Blue"
+  short_description: "Navy survey reels with grayscale photography and diagrams"
+  default_prompt: "Use $p2p-v6-blue to create a Point to Point reel on a fixed navy base with black-and-white photography."

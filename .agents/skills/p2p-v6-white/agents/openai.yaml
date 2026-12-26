@@ -1,0 +1,4 @@
+interface:
+  display_name: "Point to Point V6 White"
+  short_description: "White survey reels with grayscale photography and diagrams"
+  default_prompt: "Use $p2p-v6-white to create a Point to Point reel on fixed white paper with black-and-white photography."

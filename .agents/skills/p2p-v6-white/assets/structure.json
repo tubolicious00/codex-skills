@@ -1,0 +1,407 @@
+[
+  {
+    "at": 0.0,
+    "layout": "visual",
+    "paper": true,
+    "section": "",
+    "transition": "cut",
+    "swipe": 1.3,
+    "beats": [
+      [
+        0,
+        "",
+        "",
+        0,
+        236,
+        834,
+        "hook"
+      ],
+      [
+        1.3,
+        "",
+        "",
+        0.42,
+        158,
+        405
+      ],
+      [
+        2.8,
+        "",
+        "",
+        0,
+        236,
+        834,
+        "hook"
+      ]
+    ],
+    "art": {},
+    "shots": []
+  },
+  {
+    "at": 4.23,
+    "layout": "visual",
+    "paper": true,
+    "section": "",
+    "transition": "zoom",
+    "swipe": null,
+    "beats": [
+      [
+        0,
+        "",
+        "",
+        1,
+        151,
+        397
+      ]
+    ],
+    "art": {},
+    "shots": []
+  },
+  {
+    "at": 6.83,
+    "layout": "visual",
+    "paper": true,
+    "section": "",
+    "transition": "slam",
+    "swipe": null,
+    "beats": [
+      [
+        0,
+        "",
+        "",
+        0,
+        284,
+        990,
+        "answer"
+      ]
+    ],
+    "art": {},
+    "shots": []
+  },
+  {
+    "at": 8.04,
+    "layout": "visual",
+    "paper": true,
+    "section": "",
+    "transition": "zoom",
+    "swipe": null,
+    "beats": [
+      [
+        0,
+        "",
+        "",
+        0.62,
+        134,
+        405
+      ],
+      [
+        1.61,
+        "",
+        "",
+        0.41,
+        101,
+        412
+      ],
+      [
+        3.04,
+        "",
+        "",
+        0,
+        217,
+        532,
+        "band"
+      ]
+    ],
+    "art": {},
+    "shots": []
+  },
+  {
+    "at": 12.3,
+    "layout": "visual",
+    "paper": true,
+    "section": "",
+    "transition": "zoom",
+    "swipe": null,
+    "beats": [
+      [
+        0,
+        "",
+        "",
+        0.53,
+        144,
+        396,
+        "third",
+        "",
+        1.07
+      ]
+    ],
+    "art": {},
+    "shots": []
+  },
+  {
+    "at": 14.16,
+    "layout": "visual",
+    "paper": true,
+    "section": "",
+    "transition": "slam",
+    "swipe": null,
+    "beats": [
+      [
+        0,
+        "",
+        "",
+        0.45,
+        164,
+        388
+      ]
+    ],
+    "art": {},
+    "shots": []
+  },
+  {
+    "at": 15.98,
+    "layout": "visual",
+    "paper": true,
+    "section": "",
+    "transition": "zoom",
+    "swipe": null,
+    "beats": [
+      [
+        0,
+        "",
+        "",
+        0.75,
+        119,
+        397
+      ]
+    ],
+    "art": {},
+    "shots": []
+  },
+  {
+    "at": 18.08,
+    "layout": "visual",
+    "paper": true,
+    "section": "",
+    "transition": "slam",
+    "swipe": null,
+    "beats": [
+      [
+        0,
+        "",
+        "",
+        0.62,
+        95,
+        411
+      ]
+    ],
+    "art": {},
+    "shots": []
+  },
+  {
+    "at": 20.37,
+    "layout": "visual",
+    "paper": true,
+    "section": "",
+    "transition": "zoom",
+    "swipe": 1.02,
+    "beats": [
+      [
+        0,
+        "",
+        "",
+        0.77,
+        137,
+        357,
+        "tail",
+        "",
+        1.28
+      ]
+    ],
+    "art": {},
+    "shots": []
+  },
+  {
+    "at": 22.72,
+    "layout": "visual",
+    "paper": true,
+    "section": "",
+    "transition": "zoom",
+    "swipe": null,
+    "beats": [
+      [
+        0,
+        "",
+        "",
+        0.46,
+        90,
+        417
+      ],
+      [
+        1.59,
+        "",
+        "",
+        0.4,
+        146,
+        396
+      ]
+    ],
+    "art": {},
+    "shots": []
+  },
+  {
+    "at": 26.04,
+    "layout": "visual",
+    "paper": true,
+    "section": "",
+    "transition": "zoom",
+    "swipe": null,
+    "beats": [
+      [
+        0,
+        "",
+        "",
+        1.05,
+        115,
+        395
+      ],
+      [
+        2.15,
+        "",
+        "",
+        0.32,
+        102,
+        406
+      ]
+    ],
+    "art": {},
+    "shots": []
+  },
+  {
+    "at": 30.1,
+    "layout": "visual",
+    "paper": true,
+    "section": "",
+    "transition": "zoom",
+    "swipe": null,
+    "beats": [
+      [
+        0,
+        "",
+        "",
+        0.86,
+        160,
+        407
+      ],
+      [
+        1.61,
+        "",
+        "",
+        0.56,
+        132,
+        410
+      ]
+    ],
+    "art": {},
+    "shots": []
+  },
+  {
+    "at": 33.82,
+    "layout": "visual",
+    "paper": true,
+    "section": "",
+    "transition": "slam",
+    "swipe": null,
+    "beats": [
+      [
+        0,
+        "",
+        "",
+        0.61,
+        155,
+        394
+      ]
+    ],
+    "art": {},
+    "shots": []
+  },
+  {
+    "at": 35.4,
+    "layout": "visual",
+    "paper": true,
+    "section": "",
+    "transition": "zoom",
+    "swipe": 1.01,
+    "beats": [
+      [
+        0,
+        "",
+        "",
+        0.15,
+        140,
+        413
+      ],
+      [
+        1.01,
+        "",
+        "",
+        0.38,
+        165,
+        412
+      ]
+    ],
+    "art": {},
+    "shots": []
+  },
+  {
+    "at": 38.0,
+    "layout": "visual",
+    "paper": true,
+    "section": "",
+    "transition": "slam",
+    "swipe": null,
+    "beats": [
+      [
+        0,
+        "",
+        "",
+        0.52,
+        118,
+        398
+      ]
+    ],
+    "art": {},
+    "shots": []
+  },
+  {
+    "at": 39.51,
+    "layout": "visual",
+    "paper": true,
+    "section": "",
+    "transition": "zoom",
+    "swipe": null,
+    "beats": [
+      [
+        0,
+        "",
+        "",
+        0.78,
+        147,
+        402
+      ]
+    ],
+    "art": {},
+    "shots": []
+  },
+  {
+    "at": 41.5,
+    "layout": "end",
+    "paper": true,
+    "section": "",
+    "transition": "zoom",
+    "swipe": null,
+    "beats": [],
+    "art": {},
+    "shots": []
+  }
+]
