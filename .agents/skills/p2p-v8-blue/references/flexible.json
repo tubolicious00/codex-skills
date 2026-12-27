@@ -1,0 +1,463 @@
+[
+  {
+    "seconds": 2.5,
+    "section": "THE VIEW",
+    "mood": "hook",
+    "paper": "auto",
+    "lines": [
+      [
+        "A drone flying overhead",
+        "sees your roof."
+      ]
+    ],
+    "shots": [
+      {
+        "kind": "photo",
+        "style": "lens",
+        "subject": "mapping drone",
+        "action": "lift the drone over the site",
+        "view": "low three quarter",
+        "motion": {
+          "main": {
+            "phrase": "A drone flying overhead",
+            "highlight": "lift the drone over the site"
+          },
+          "field": {
+            "phrase": "sees your roof.",
+            "highlight": "open the hillside view"
+          }
+        },
+        "field": "hillside neighborhood with roofs and lanes",
+        "mask": true,
+        "travel": {
+          "x": 40,
+          "y": -58,
+          "zoom": 9,
+          "turn": 1
+        }
+      }
+    ],
+    "timing": [
+      {
+        "size": 101
+      }
+    ]
+  },
+  {
+    "seconds": 3,
+    "section": "THE QUESTION",
+    "mood": "stakes",
+    "paper": "auto",
+    "lines": [
+      [
+        "Can it also see",
+        "your boundary?"
+      ]
+    ],
+    "shots": [
+      {
+        "kind": "photo",
+        "style": "lens",
+        "subject": "short fence panel",
+        "action": "sweep along the fence",
+        "view": "side",
+        "motion": {
+          "main": {
+            "phrase": "Can it also see",
+            "highlight": "sweep along the fence"
+          },
+          "focus": {
+            "phrase": "your boundary?",
+            "highlight": "tighten on last post",
+            "sfx": "click"
+          }
+        },
+        "travel": {
+          "x": -68,
+          "y": -25,
+          "zoom": 10
+        },
+        "pivot": [
+          0.53,
+          0.59
+        ],
+        "focus": [
+          0.75,
+          0.69
+        ]
+      }
+    ],
+    "timing": [
+      {
+        "size": 100
+      }
+    ]
+  },
+  {
+    "seconds": 1.6,
+    "section": "THE ANSWER",
+    "mood": "reveal",
+    "paper": "auto",
+    "lines": [
+      [
+        "",
+        "No."
+      ]
+    ],
+    "shots": [
+      {
+        "kind": "type",
+        "style": "dial",
+        "motion": {
+          "main": {
+            "phrase": "No.",
+            "highlight": "isolate the answer",
+            "sfx": "hit"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "seconds": 3,
+    "section": "THE PHOTO",
+    "mood": "explain",
+    "paper": "auto",
+    "lines": [
+      [
+        "An aerial photo shows",
+        "where fences stand."
+      ]
+    ],
+    "shots": [
+      {
+        "kind": "photo",
+        "style": "lens",
+        "subject": "survey plan held at one corner",
+        "action": "tilt the folded plan",
+        "view": "overhead",
+        "motion": {
+          "main": {
+            "phrase": "An aerial photo shows",
+            "highlight": "tilt the folded plan"
+          },
+          "partner": {
+            "phrase": "where fences stand.",
+            "highlight": "bring in the fence"
+          },
+          "link1": {
+            "phrase": "where fences stand.",
+            "highlight": "connect plan to post",
+            "delay": 0.24
+          }
+        },
+        "travel": {
+          "x": 44,
+          "y": -34,
+          "zoom": 5,
+          "turn": 7
+        },
+        "partner": "@s02-photo1",
+        "partnerTravel": {
+          "x": -50,
+          "y": -10,
+          "zoom": 4,
+          "turn": 0
+        },
+        "links": [
+          {
+            "mode": "dash",
+            "from": [
+              0.71,
+              0.58
+            ],
+            "to": [
+              0.25,
+              0.71
+            ]
+          }
+        ]
+      }
+    ],
+    "timing": [
+      {
+        "size": 86
+      }
+    ]
+  },
+  {
+    "seconds": 3.5,
+    "section": "THE PLAN",
+    "mood": "proof",
+    "paper": "auto",
+    "lines": [
+      [
+        "The line on your plan",
+        "could be elsewhere."
+      ]
+    ],
+    "shots": [
+      {
+        "kind": "map",
+        "field": "residential block from directly above",
+        "plot": [
+          [
+            0.23,
+            0.18
+          ],
+          [
+            0.82,
+            0.26
+          ],
+          [
+            0.74,
+            0.67
+          ],
+          [
+            0.2,
+            0.74
+          ]
+        ],
+        "links": [
+          {
+            "from": [
+              0.08,
+              0.9
+            ],
+            "to": [
+              0.23,
+              0.18
+            ]
+          }
+        ],
+        "motion": {
+          "main": {
+            "phrase": "The line on your plan",
+            "highlight": "draw the plan outline"
+          },
+          "field": {
+            "phrase": "The line on your plan",
+            "highlight": "drift across rooftops"
+          },
+          "link1": {
+            "phrase": "could be elsewhere.",
+            "highlight": "show the offset point",
+            "sfx": "click"
+          }
+        }
+      }
+    ],
+    "timing": [
+      {
+        "size": 88
+      }
+    ]
+  },
+  {
+    "seconds": 3,
+    "section": "THE RECORD",
+    "mood": "proof",
+    "paper": "auto",
+    "lines": [
+      [
+        "A surveyor first",
+        "checks the records,"
+      ]
+    ],
+    "shots": [
+      {
+        "kind": "photo",
+        "style": "lens",
+        "subject": "field engineer holding a clipboard",
+        "action": "lean toward the field book",
+        "view": "profile",
+        "motion": {
+          "main": {
+            "phrase": "A surveyor first",
+            "highlight": "lean toward the field book"
+          }
+        },
+        "travel": {
+          "x": 70,
+          "y": -20,
+          "zoom": 6
+        },
+        "gl": "PullBack"
+      }
+    ],
+    "timing": [
+      {
+        "size": 87
+      }
+    ]
+  },
+  {
+    "seconds": 3.4,
+    "section": "THE GROUND",
+    "mood": "clarity",
+    "paper": "auto",
+    "lines": [
+      [
+        "looks for markers,",
+        "and measures"
+      ],
+      [
+        "the distances",
+        "between them."
+      ]
+    ],
+    "shots": [
+      {
+        "kind": "photo",
+        "style": "lens",
+        "subject": "concrete survey marker",
+        "action": "push toward the stamped center",
+        "view": "oblique",
+        "motion": {
+          "main": {
+            "phrase": "looks for markers,",
+            "highlight": "push toward the stamped center"
+          }
+        },
+        "gl": "WallZoom",
+        "travel": {
+          "y": -25,
+          "zoom": 11
+        }
+      }
+    ],
+    "timing": [
+      {
+        "at": 0
+      },
+      {
+        "at": 1.7,
+        "size": 98
+      }
+    ]
+  },
+  {
+    "seconds": 3.5,
+    "section": "THE CHECK",
+    "mood": "solution",
+    "paper": "auto",
+    "lines": [
+      [
+        "That tells you",
+        "how those points"
+      ],
+      [
+        "",
+        "fit together."
+      ]
+    ],
+    "shots": [
+      {
+        "kind": "photo",
+        "style": "lens",
+        "subject": "total station on a tripod",
+        "action": "approach the eyepiece",
+        "view": "side",
+        "motion": {
+          "main": {
+            "phrase": "how those points",
+            "highlight": "approach the eyepiece"
+          },
+          "partner": {
+            "phrase": "fit together.",
+            "highlight": "bring prism in"
+          },
+          "link1": {
+            "phrase": "fit together.",
+            "highlight": "meet the prism",
+            "delay": 0.25,
+            "sfx": "click"
+          }
+        },
+        "partner": "survey prism pole",
+        "partnerTravel": {
+          "x": -75,
+          "y": -21,
+          "zoom": 3
+        },
+        "travel": {
+          "x": 51,
+          "y": -9,
+          "zoom": 6
+        },
+        "links": [
+          {
+            "from": [
+              0.65,
+              0.27
+            ],
+            "to": [
+              0.5,
+              0.15
+            ]
+          }
+        ]
+      }
+    ],
+    "timing": [
+      {
+        "at": 0,
+        "size": 92
+      },
+      {
+        "at": 1.9,
+        "size": 109
+      }
+    ]
+  },
+  {
+    "seconds": 3,
+    "section": "BEFORE BUILDING",
+    "mood": "relief",
+    "paper": "auto",
+    "lines": [
+      [
+        "Before you build,",
+        "ask a surveyor"
+      ],
+      [
+        "to help you",
+        "verify the line."
+      ]
+    ],
+    "shots": [
+      {
+        "kind": "photo",
+        "subject": "@s02-photo1",
+        "field": "@s01-field1",
+        "style": "window",
+        "mask": true,
+        "travel": {
+          "x": -47,
+          "y": -58,
+          "zoom": 8
+        },
+        "motion": {
+          "main": {
+            "phrase": "Before you build,",
+            "highlight": "raise the fence panel"
+          },
+          "field": {
+            "phrase": "verify the line.",
+            "highlight": "reveal the neighborhood"
+          }
+        }
+      }
+    ],
+    "timing": [
+      {
+        "at": 0,
+        "size": 101
+      },
+      {
+        "at": 1.5,
+        "size": 93
+      }
+    ]
+  }
+]

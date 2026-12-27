@@ -1,0 +1,4 @@
+interface:
+  display_name: "Point to Point V8 White"
+  short_description: "White P2P reels with animated plans and timed narration"
+  default_prompt: "Use $p2p-v8-white to make a Point to Point reel on fixed white with original 2D demonstrations, moving monochrome photos, Fenrir and music that stops before the logo."

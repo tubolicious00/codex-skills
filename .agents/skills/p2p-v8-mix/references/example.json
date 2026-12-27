@@ -1,0 +1,754 @@
+[
+  {
+    "scene": 1,
+    "section": "CORNER CHECK",
+    "lines": [
+      [
+        "",
+        "Here."
+      ],
+      [
+        "Check the",
+        "corner."
+      ],
+      [
+        "",
+        "Here."
+      ]
+    ],
+    "shots": [
+      {
+        "kind": "photo",
+        "motion": {
+          "main": {
+            "phrase": "Here.",
+            "highlight": "the survey pin marks the suspected corner"
+          },
+          "field": {
+            "phrase": "Here.",
+            "highlight": "the landscape locates the observation"
+          },
+          "label": {
+            "phrase": "Here.",
+            "highlight": "identify the first observation",
+            "delay": 0.23,
+            "sfx": "click"
+          }
+        },
+        "subject": "driven steel corner pin with an orange flag",
+        "style": "dial",
+        "dx": 75,
+        "dy": 60,
+        "scale": 0.81,
+        "view": "three-quarter low angle",
+        "action": "the survey pin marks the suspected corner",
+        "field": "rice fields below a mountain ridge",
+        "mask": true,
+        "label": "CHECK  /  01"
+      },
+      {
+        "kind": "photo",
+        "motion": {
+          "main": {
+            "phrase": "corner.",
+            "highlight": "a sight passes through the eyepiece"
+          },
+          "field": {
+            "phrase": "Check the",
+            "highlight": "the landscape locates the observation"
+          }
+        },
+        "subject": "surveyor looking through a tripod instrument",
+        "style": "plain",
+        "view": "three-quarter low angle",
+        "action": "a sight passes through the eyepiece",
+        "field": "@s01-field1",
+        "mask": false
+      },
+      {
+        "kind": "photo",
+        "motion": {
+          "main": {
+            "phrase": "Here.",
+            "highlight": "the same flag marks the second check"
+          },
+          "field": {
+            "phrase": "Here.",
+            "highlight": "the landscape locates the observation"
+          },
+          "label": {
+            "phrase": "Here.",
+            "highlight": "identify the repeat observation",
+            "delay": 0.23,
+            "sfx": "click"
+          }
+        },
+        "subject": "@s01-photo1",
+        "style": "dial",
+        "dx": 50,
+        "dy": 47,
+        "scale": 0.84,
+        "field": "@s01-field1",
+        "mask": true,
+        "label": "CHECK  /  02"
+      }
+    ]
+  },
+  {
+    "scene": 2,
+    "section": "THE QUESTION",
+    "lines": [
+      [
+        "Does that mean",
+        "it’s right?"
+      ]
+    ],
+    "shots": [
+      {
+        "kind": "photo",
+        "motion": {
+          "main": {
+            "phrase": "Does that mean",
+            "highlight": "the pupil sits at the sight center"
+          },
+          "ghost": {
+            "phrase": "it’s right?",
+            "highlight": "the question echoes behind the eye"
+          },
+          "focus": {
+            "phrase": "it’s right?",
+            "highlight": "reticle closes over the pupil"
+          }
+        },
+        "subject": "torn paper strip framing an intent eye",
+        "style": "dial",
+        "view": "straight on",
+        "focus": [
+          0.51,
+          0.5
+        ],
+        "action": "the pupil sits at the sight center",
+        "ghost": "RIGHT?"
+      }
+    ]
+  },
+  {
+    "scene": 3,
+    "section": "THE ANSWER",
+    "lines": [
+      [
+        "",
+        "No."
+      ]
+    ],
+    "shots": [
+      {
+        "kind": "type",
+        "motion": {
+          "main": {
+            "phrase": "No.",
+            "highlight": "short answer expands inside the dial"
+          },
+          "field": {
+            "phrase": "No.",
+            "highlight": "the landscape locates the observation"
+          }
+        },
+        "style": "dial",
+        "field": "@s01-field1",
+        "mask": true
+      }
+    ]
+  },
+  {
+    "scene": 4,
+    "section": "STARTING POINT",
+    "lines": [
+      [
+        "Start at the",
+        "wrong pin,"
+      ],
+      [
+        "and you repeat",
+        "the same error."
+      ],
+      [
+        "",
+        "Twice."
+      ]
+    ],
+    "shots": [
+      {
+        "kind": "rulers",
+        "motion": {
+          "main": {
+            "phrase": "Start at the",
+            "highlight": "register all observations on one grid"
+          },
+          "field": {
+            "phrase": "Start at the",
+            "highlight": "the landscape locates the observation"
+          },
+          "row1": {
+            "phrase": "Start at the",
+            "highlight": "known reference length",
+            "delay": 0.32
+          },
+          "row2": {
+            "phrase": "wrong pin,",
+            "highlight": "shift second start right",
+            "delay": 0.06,
+            "sfx": "click"
+          },
+          "row3": {
+            "phrase": "Twice.",
+            "highlight": "repeat the same offset",
+            "delay": 0.06,
+            "sfx": "click"
+          }
+        },
+        "rulers": [
+          {
+            "start": 0,
+            "span": 0.68,
+            "value": "20 m"
+          },
+          {
+            "start": 0.19,
+            "span": 0.68,
+            "value": "20 m"
+          },
+          {
+            "start": 0.19,
+            "span": 0.68,
+            "value": "20 m"
+          }
+        ],
+        "fieldMode": "aerial",
+        "field": "overhead orchard with an access lane",
+        "mask": false
+      }
+    ]
+  },
+  {
+    "scene": 5,
+    "section": "FIELDWORK",
+    "lines": [
+      [
+        "So how do",
+        "surveyors",
+        "check?"
+      ]
+    ],
+    "shots": [
+      {
+        "kind": "photo",
+        "motion": {
+          "main": {
+            "phrase": "surveyors",
+            "highlight": "fingers turn the focusing wheel"
+          },
+          "field": {
+            "phrase": "So how do",
+            "highlight": "the landscape locates the observation"
+          }
+        },
+        "subject": "crew member adjusting a focus wheel",
+        "style": "dial",
+        "dy": 116,
+        "view": "three-quarter low angle",
+        "action": "fingers turn the focusing wheel",
+        "field": "@s01-field1",
+        "mask": true
+      }
+    ]
+  },
+  {
+    "scene": 6,
+    "section": "FIELDWORK",
+    "lines": [
+      [
+        "They look for",
+        "evidence."
+      ]
+    ],
+    "shots": [
+      {
+        "kind": "photo",
+        "motion": {
+          "main": {
+            "phrase": "evidence.",
+            "highlight": "stamped center becomes visible"
+          },
+          "ghost": {
+            "phrase": "They look for",
+            "highlight": "echo the object of the search"
+          }
+        },
+        "subject": "brass reference disc in a weathered base",
+        "style": "lens",
+        "view": "three-quarter low angle",
+        "action": "stamped center becomes visible",
+        "ghost": "EVIDENCE"
+      }
+    ]
+  },
+  {
+    "scene": 7,
+    "section": "CONTROL",
+    "lines": [
+      [
+        "They inspect",
+        "nearby marks"
+      ]
+    ],
+    "shots": [
+      {
+        "kind": "photo",
+        "motion": {
+          "main": {
+            "phrase": "nearby marks",
+            "highlight": "the monument rises above the grass"
+          },
+          "field": {
+            "phrase": "They inspect",
+            "highlight": "the landscape locates the observation"
+          }
+        },
+        "subject": "mossy control monument",
+        "style": "window",
+        "view": "three-quarter low angle",
+        "action": "the monument rises above the grass",
+        "field": "@s01-field1",
+        "mask": true
+      }
+    ]
+  },
+  {
+    "scene": 8,
+    "section": "CONTROL",
+    "lines": [
+      [
+        "and check their",
+        "recorded positions."
+      ]
+    ],
+    "shots": [
+      {
+        "kind": "photo",
+        "motion": {
+          "main": {
+            "phrase": "and check their",
+            "highlight": "enlarge the same marker for inspection"
+          },
+          "focus": {
+            "phrase": "recorded positions.",
+            "highlight": "align center of brass pin",
+            "delay": 0.18,
+            "sfx": "click"
+          }
+        },
+        "subject": "@s07-photo1",
+        "style": "plain",
+        "scale": 1.13,
+        "focus": [
+          0.5,
+          0.32
+        ]
+      }
+    ]
+  },
+  {
+    "scene": 9,
+    "section": "SETUP",
+    "lines": [
+      [
+        "They set up",
+        "the instrument",
+        "and level it."
+      ]
+    ],
+    "shots": [
+      {
+        "kind": "photo",
+        "motion": {
+          "main": {
+            "phrase": "They set up",
+            "highlight": "tribrach sits over the station"
+          }
+        },
+        "subject": "total station on leveling base",
+        "style": "dial",
+        "view": "three-quarter low angle",
+        "action": "tribrach sits over the station"
+      },
+      {
+        "kind": "photo",
+        "motion": {
+          "main": {
+            "phrase": "and level it.",
+            "highlight": "the bubble settles inside the circle"
+          }
+        },
+        "subject": "instrument bubble level",
+        "style": "lens",
+        "view": "three-quarter low angle",
+        "action": "the bubble settles inside the circle"
+      }
+    ]
+  },
+  {
+    "scene": 10,
+    "section": "ORIENTATION",
+    "lines": [
+      [
+        "Then they aim",
+        "at a known point"
+      ],
+      [
+        "to check the",
+        "direction."
+      ]
+    ],
+    "shots": [
+      {
+        "kind": "photo",
+        "motion": {
+          "main": {
+            "phrase": "Then they aim",
+            "highlight": "operator aims across open ground"
+          },
+          "field": {
+            "phrase": "Then they aim",
+            "highlight": "the landscape locates the observation"
+          },
+          "partner": {
+            "phrase": "at a known point",
+            "highlight": "align the second target"
+          },
+          "link1": {
+            "phrase": "direction.",
+            "highlight": "beam touches the prism center",
+            "sfx": "click"
+          }
+        },
+        "subject": "@s01-photo2",
+        "style": "plain",
+        "partner": "survey prism on striped pole",
+        "action": "prism faces the instrument",
+        "view": "straight on",
+        "links": [
+          {
+            "from": [
+              0.82,
+              0.19
+            ],
+            "to": [
+              0.5,
+              0.23
+            ],
+            "angle": 0.39,
+            "name": "SIGHT LINE"
+          }
+        ],
+        "field": "@s01-field1",
+        "mask": false
+      }
+    ]
+  },
+  {
+    "scene": 11,
+    "section": "SECOND POSITION",
+    "lines": [
+      [
+        "They check the",
+        "same corner"
+      ],
+      [
+        "from a",
+        "second spot."
+      ]
+    ],
+    "shots": [
+      {
+        "kind": "map",
+        "motion": {
+          "main": {
+            "phrase": "They check the",
+            "highlight": "trace the surveyed parcel"
+          },
+          "field": {
+            "phrase": "They check the",
+            "highlight": "the landscape locates the observation"
+          },
+          "link1": {
+            "phrase": "same corner",
+            "highlight": "first sight reaches the corner",
+            "sfx": "click"
+          },
+          "link2": {
+            "phrase": "second spot.",
+            "highlight": "second sight meets the same point",
+            "sfx": "click"
+          }
+        },
+        "plot": [
+          [
+            0.48,
+            0.16
+          ],
+          [
+            0.86,
+            0.27
+          ],
+          [
+            0.77,
+            0.62
+          ],
+          [
+            0.39,
+            0.51
+          ]
+        ],
+        "fieldMode": "aerial",
+        "site": "@s09-photo1",
+        "links": [
+          {
+            "from": [
+              0.14,
+              0.86
+            ],
+            "to": [
+              0.48,
+              0.16
+            ],
+            "name": "A"
+          },
+          {
+            "from": [
+              0.86,
+              0.86
+            ],
+            "to": [
+              0.48,
+              0.16
+            ],
+            "name": "B"
+          }
+        ],
+        "field": "@s04-field1",
+        "mask": false
+      }
+    ]
+  },
+  {
+    "scene": 12,
+    "section": "COMPARE",
+    "lines": [
+      [
+        "How far",
+        "apart"
+      ],
+      [
+        "are the two",
+        "results?"
+      ]
+    ],
+    "shots": [
+      {
+        "kind": "gap",
+        "motion": {
+          "main": {
+            "phrase": "How far",
+            "highlight": "first observation defines the center"
+          },
+          "reading": {
+            "phrase": "apart",
+            "highlight": "second pin shows separation"
+          },
+          "limit": {
+            "phrase": "are the two",
+            "highlight": "sweep the tolerance ring"
+          },
+          "label": {
+            "phrase": "results?",
+            "highlight": "name the observed condition",
+            "delay": 0.17
+          }
+        },
+        "offset": [
+          0.62,
+          -0.36
+        ],
+        "label": "WITHIN LIMIT"
+      }
+    ]
+  },
+  {
+    "scene": 13,
+    "section": "COMPARE",
+    "lines": [
+      [
+        "If the gap is",
+        "too wide,"
+      ]
+    ],
+    "shots": [
+      {
+        "kind": "gap",
+        "motion": {
+          "main": {
+            "phrase": "If the gap is",
+            "highlight": "first observation defines the center"
+          },
+          "reading": {
+            "phrase": "If the gap is",
+            "highlight": "second pin shows separation",
+            "delay": 0.31
+          },
+          "limit": {
+            "phrase": "too wide,",
+            "highlight": "sweep the tolerance ring",
+            "sfx": "hit"
+          },
+          "label": {
+            "phrase": "too wide,",
+            "highlight": "name the observed condition",
+            "delay": 0.17
+          }
+        },
+        "offset": [
+          1.7,
+          -0.22
+        ],
+        "label": "EXCESS"
+      }
+    ]
+  },
+  {
+    "scene": 14,
+    "section": "VERIFY",
+    "lines": [
+      [
+        "they check",
+        "the setup"
+      ],
+      [
+        "and measure",
+        "again."
+      ]
+    ],
+    "shots": [
+      {
+        "kind": "photo",
+        "motion": {
+          "main": {
+            "phrase": "the setup",
+            "highlight": "read back the setup notes"
+          },
+          "field": {
+            "phrase": "they check",
+            "highlight": "the landscape locates the observation"
+          }
+        },
+        "subject": "surveyor with a field notebook",
+        "style": "dial",
+        "view": "three-quarter low angle",
+        "action": "read back the setup notes",
+        "field": "@s01-field1",
+        "mask": true
+      },
+      {
+        "kind": "photo",
+        "motion": {
+          "main": {
+            "phrase": "again.",
+            "highlight": "repeat the observation from the tripod"
+          },
+          "field": {
+            "phrase": "and measure",
+            "highlight": "the landscape locates the observation"
+          }
+        },
+        "subject": "@s01-photo2",
+        "style": "dial",
+        "field": "@s01-field1",
+        "mask": true
+      }
+    ]
+  },
+  {
+    "scene": 15,
+    "section": "REVIEW",
+    "lines": [
+      [
+        "That helps catch",
+        "a mistake"
+      ]
+    ],
+    "shots": [
+      {
+        "kind": "photo",
+        "motion": {
+          "main": {
+            "phrase": "a mistake",
+            "highlight": "house sits inside the marked lot"
+          },
+          "trace": {
+            "phrase": "a mistake",
+            "highlight": "trace the visible front boundary"
+          }
+        },
+        "subject": "house on a cutaway plot",
+        "style": "dial",
+        "view": "three-quarter low angle",
+        "action": "house sits inside the marked lot",
+        "trace": [
+          [
+            0.11,
+            0.68
+          ],
+          [
+            0.72,
+            0.86
+          ],
+          [
+            0.88,
+            0.59
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "scene": 16,
+    "section": "REVIEW",
+    "lines": [
+      [
+        "before it reaches",
+        "your plan."
+      ]
+    ],
+    "shots": [
+      {
+        "kind": "photo",
+        "motion": {
+          "main": {
+            "phrase": "your plan.",
+            "highlight": "pencil meets the drawn corner"
+          },
+          "field": {
+            "phrase": "before it reaches",
+            "highlight": "the landscape locates the observation"
+          }
+        },
+        "subject": "hand with pencil on a rolled plan",
+        "style": "window",
+        "view": "overhead",
+        "action": "pencil meets the drawn corner",
+        "field": "@s04-field1",
+        "mask": true
+      }
+    ]
+  }
+]

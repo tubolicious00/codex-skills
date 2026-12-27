@@ -1,0 +1,241 @@
+{
+  "hooks": [
+    {
+      "line": "Could your bedroom cross the property line?",
+      "visual": "Lift the roof and trace a line across the bed",
+      "reason": "The cost becomes personal on frame one"
+    },
+    {
+      "line": "Would you move a stake or a wall?",
+      "visual": "Slide a stake beside a fixed wall",
+      "reason": "Strong cost comparison with a later reveal"
+    },
+    {
+      "line": "Is that fence in the right place?",
+      "visual": "Reveal the line behind a fence",
+      "reason": "Familiar object with less immediate emotion"
+    }
+  ],
+  "selected": 1,
+  "scenes": [
+    {
+      "seconds": 2.7,
+      "section": "THE BEDROOM",
+      "mood": "hook",
+      "say": "Could your bedroom cross the property line?",
+      "copy": [
+        "Could your bedroom",
+        "cross the property line?"
+      ],
+      "shot": {
+        "kind": "proof",
+        "demo": "bedroom",
+        "layout": "plan",
+        "camera": [
+          [
+            0,
+            -12,
+            1
+          ],
+          [
+            10,
+            14,
+            1.075
+          ]
+        ]
+      },
+      "edit": "detail",
+      "marks": {
+        "roof": "your",
+        "line": {
+          "phrase": "cross",
+          "sfx": "trace",
+          "detail": "Boundary cuts through the bed",
+          "offset": 0.46
+        },
+        "conflict": "property"
+      }
+    },
+    {
+      "seconds": 3.5,
+      "section": "THE FENCE",
+      "mood": "stakes",
+      "say": "Even a solid fence can be in the wrong place.",
+      "copy": [
+        "a solid fence",
+        "the wrong place."
+      ],
+      "shot": {
+        "kind": "photo",
+        "subject": "old masonry fence with an offset post",
+        "layout": "wide",
+        "view": "side",
+        "action": "track across the posts",
+        "field": "hillside residential lane at sunrise",
+        "mid": "roofline with a row of mature palms",
+        "camera": "reveal",
+        "depth": {
+          "far": 0.25,
+          "mid": 0.62,
+          "blur": 2,
+          "shadow": true
+        }
+      },
+      "edit": "context",
+      "marks": {}
+    },
+    {
+      "seconds": 2.7,
+      "section": "THE COST",
+      "mood": "warning",
+      "say": "Moving a finished wall costs money.",
+      "copy": [
+        "Moving a finished wall",
+        "costs money."
+      ],
+      "shot": {
+        "kind": "photo",
+        "subject": "@s02-photo1",
+        "layout": "detail",
+        "view": "side",
+        "action": "push toward masonry",
+        "camera": "carry"
+      },
+      "edit": "same",
+      "marks": {}
+    },
+    {
+      "seconds": 2.1,
+      "section": "THE PAUSE",
+      "mood": "reveal",
+      "say": "So pause before construction.",
+      "copy": [
+        "pause before construction."
+      ],
+      "shot": {
+        "kind": "type",
+        "layout": "impact",
+        "camera": "locked"
+      },
+      "edit": "impact",
+      "marks": {}
+    },
+    {
+      "seconds": 4.8,
+      "section": "THE CHECK",
+      "mood": "explain",
+      "say": "Ask a licensed geodetic engineer to check the boundary on site.",
+      "copy": [
+        "a licensed geodetic engineer",
+        "check the boundary"
+      ],
+      "shot": {
+        "kind": "photo",
+        "subject": "geodetic engineer at a total station",
+        "layout": "compare",
+        "view": "side",
+        "action": "sight the target",
+        "partner": "prism on a survey pole",
+        "interaction": "aim",
+        "field": "@s02-field1",
+        "camera": "push",
+        "links": [
+          {
+            "from": [
+              0.71,
+              0.28
+            ],
+            "to": [
+              0.51,
+              0.18
+            ]
+          }
+        ]
+      },
+      "edit": "reveal",
+      "marks": {
+        "link1": {
+          "phrase": "check",
+          "sfx": "latch",
+          "detail": "Beam reaches prism",
+          "offset": 0.25
+        }
+      }
+    },
+    {
+      "seconds": 3.4,
+      "section": "THE PLAN",
+      "mood": "proof",
+      "say": "Then compare that line with your house plan.",
+      "copy": [
+        "compare that line",
+        "your house plan."
+      ],
+      "shot": {
+        "kind": "custom",
+        "layout": "sequence",
+        "draw": "measure",
+        "params": {
+          "label": "SITE CHECK"
+        },
+        "camera": "track"
+      },
+      "edit": "evidence",
+      "marks": {
+        "arrive": {
+          "phrase": "line",
+          "sfx": "click",
+          "detail": "Tape reaches the end mark",
+          "offset": 0.25
+        }
+      }
+    },
+    {
+      "seconds": 4.1,
+      "section": "THE CHOICE",
+      "mood": "solution",
+      "say": "A stake can move before the concrete goes in.",
+      "copy": [
+        "A stake can move",
+        "before the concrete"
+      ],
+      "shot": {
+        "kind": "proof",
+        "demo": "stake",
+        "layout": "quiet",
+        "camera": "settle"
+      },
+      "edit": "compare",
+      "marks": {
+        "move": {
+          "phrase": "move",
+          "sfx": "stake",
+          "detail": "Seat the peg",
+          "offset": 0.48
+        },
+        "fix": "goes in"
+      }
+    },
+    {
+      "seconds": 3.2,
+      "section": "READY TO BUILD",
+      "mood": "relief",
+      "say": "Build with confidence. Book your survey.",
+      "copy": [
+        "Book your survey."
+      ],
+      "shot": {
+        "kind": "photo",
+        "subject": "completed family home with shaded entry",
+        "layout": "portrait",
+        "view": "side",
+        "action": "rise toward the front door",
+        "field": "@s02-field1",
+        "camera": "reveal",
+        "style": "arch"
+      },
+      "edit": "relief",
+      "marks": {}
+    }
+  ]
+}
