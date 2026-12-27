@@ -1,0 +1,4 @@
+interface:
+  display_name: "Point to Point V7 White"
+  short_description: "White P2P reels with moving photos and scene-based music"
+  default_prompt: "Use $p2p-v7-white to create a 30–60 second Point to Point reel on fixed white with moving grayscale photos, reference-style zooms, Fenrir and one adaptive music track that ends before the logo."

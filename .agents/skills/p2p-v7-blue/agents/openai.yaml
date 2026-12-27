@@ -1,0 +1,4 @@
+interface:
+  display_name: "Point to Point V7 Blue"
+  short_description: "Midnight blue P2P reels with moving photos and scored scenes"
+  default_prompt: "Use $p2p-v7-blue to create a 30–60 second Point to Point reel on fixed blue with moving grayscale photos, reference-style zooms, Fenrir and one adaptive music track that ends before the logo."

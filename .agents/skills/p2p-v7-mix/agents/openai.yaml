@@ -1,0 +1,4 @@
+interface:
+  display_name: "Point to Point V7 Mix"
+  short_description: "Blue and white P2P reels with moving photos and music"
+  default_prompt: "Use $p2p-v7-mix to create a 30–60 second Point to Point reel on story-driven blue and white backgrounds with moving grayscale photos, reference-style zooms, Fenrir and one adaptive music track that ends before the logo."
